@@ -3,6 +3,8 @@
   "galleries": {
     "geologic-devonian": [
       "devonian-catskill",
+      "devonian-orcadie-lake",
+      "devonian-cleveland-dunkleosteus",
       "devonian-rhynie",
       "devonian-gogo",
       "devonian-miguasha",
@@ -11,6 +13,8 @@
     ],
     "geologic-paleozoic": [
       "cambrian-emu",
+      "permian-irati-mesosaurs",
+      "permian-saiwan-shoal",
       "ordovician-ice",
       "silurian-cooksonia",
       "devonian-catskill",
@@ -18,6 +22,8 @@
       "permian-zechstein"
     ],
     "17th-century": [
+      "war-17c-magdeburg",
+      "life-17c-padua",
       "century-17-amsterdam",
       "century-17-london",
       "century-17-isfahan",
@@ -26,6 +32,8 @@
       "century-17-edo"
     ],
     "anthropologic-early-modern-period": [
+      "war-17c-magdeburg",
+      "life-18c-jaipur",
       "century-17-amsterdam",
       "century-17-london",
       "century-17-isfahan",
@@ -34,6 +42,8 @@
       "century-17-edo"
     ],
     "anthropologic-modern-era": [
+      "war-20c-pozieres",
+      "life-18c-jaipur",
       "century-17-amsterdam",
       "century-17-benin",
       "century-17-edo",
@@ -43,6 +53,8 @@
     ],
     "geologic-holocene": [
       "holocene-anatolia",
+      "holocene-takarkori-wetland",
+      "holocene-one-tree-reef",
       "holocene-orkney",
       "holocene-mazama",
       "holocene-kuk",
@@ -51,6 +63,8 @@
     ],
     "climatic-holocene-interglacial": [
       "holocene-anatolia",
+      "holocene-takarkori-wetland",
+      "holocene-one-tree-reef",
       "holocene-orkney",
       "holocene-mazama",
       "holocene-kuk",
@@ -58,6 +72,8 @@
       "holocene-doggerland"
     ],
     "archeological-stone-age": [
+      "stone-jebel-sahaba",
+      "stone-kilianstaedten",
       "pleistocene-sangiran",
       "pleistocene-dordogne",
       "holocene-doggerland",
@@ -66,6 +82,8 @@
       "neolithic-bylany"
     ],
     "archeological-neolithic": [
+      "stone-barnenez-building",
+      "stone-kilianstaedten",
       "holocene-anatolia",
       "neolithic-jericho",
       "neolithic-choirokoitia",
@@ -74,6 +92,8 @@
       "neolithic-bylany"
     ],
     "anthropologic-prehistory": [
+      "stone-jebel-sahaba",
+      "stone-kilianstaedten",
       "pleistocene-sangiran",
       "pleistocene-yukon",
       "pleistocene-dordogne",
@@ -82,6 +102,8 @@
       "neolithic-jiahu"
     ],
     "15th-century": [
+      "war-15c-constantinople",
+      "life-15c-mainz",
       "century-15-venice",
       "century-15-lubeck",
       "century-15-cusco",
@@ -90,6 +112,8 @@
       "century-15-djenne"
     ],
     "anthropologic-late-middle-ages": [
+      "war-15c-constantinople",
+      "life-15c-mainz",
       "century-15-venice",
       "century-15-lubeck",
       "century-15-cusco",
@@ -98,6 +122,8 @@
       "century-15-djenne"
     ],
     "anthropologic-middle-ages": [
+      "war-12c-hattin",
+      "life-15c-mainz",
       "early-medieval-ravenna",
       "early-medieval-hedeby",
       "medieval-chartres",
@@ -106,6 +132,8 @@
       "century-15-venice"
     ],
     "anthropologic-recorded-history": [
+      "war-bronze-kadesh",
+      "life-1c-xuanquan",
       "bronze-ur",
       "classical-pompeii",
       "medieval-trogir",
@@ -115,6 +143,8 @@
     ],
     "geologic-phanerozoic": [
       "cambrian-emu",
+      "eocene-sage-creek-brontothere",
+      "pleistocene-pukaki-ice",
       "devonian-catskill",
       "permian-zechstein",
       "jurassic-morrison",
@@ -122,13 +152,19 @@
       "holocene-anatolia"
     ],
     "climatic-little-ice-age": [
-      "century-17-river"
+      "century-17-river",
+      "little-ice-age-glacier-bay",
+      "little-ice-age-franz-josef"
     ],
     "archeological-western-european-neolithic": [
+      "stone-barnenez-building",
+      "stone-kilianstaedten",
       "holocene-orkney"
     ],
     "geologic-jurassic": [
       "jurassic-morrison",
+      "jurassic-daxishan-anchiornis",
+      "jurassic-slottsmoya-pliosaur",
       "jurassic-dorset",
       "jurassic-solnhofen",
       "jurassic-skye",
@@ -137,6 +173,8 @@
     ],
     "geologic-mesozoic": [
       "triassic-san-giorgio",
+      "triassic-burgersdorp-cynognathus",
+      "jurassic-daxishan-anchiornis",
       "triassic-ischigualasto",
       "jurassic-morrison",
       "jurassic-skye",
@@ -145,6 +183,8 @@
     ],
     "geologic-pleistocene": [
       "pleistocene-yukon",
+      "pleistocene-pukaki-ice",
+      "pleistocene-mungo-lunette",
       "pleistocene-labrea",
       "pleistocene-darling-downs",
       "pleistocene-dordogne",
@@ -153,12 +193,16 @@
     ],
     "climatic-last-glacial-maximum": [
       "pleistocene-yukon",
+      "pleistocene-pukaki-ice",
+      "pleistocene-mungo-lunette",
       "pleistocene-labrea",
       "pleistocene-dordogne",
       "pleistocene-denmark"
     ],
     "climatic-last-glacial-period": [
       "pleistocene-yukon",
+      "pleistocene-pukaki-ice",
+      "pleistocene-mungo-lunette",
       "pleistocene-labrea",
       "pleistocene-darling-downs",
       "pleistocene-dordogne",
@@ -166,6 +210,8 @@
     ],
     "climatic-quaternary-glaciation": [
       "pleistocene-sangiran",
+      "pleistocene-pukaki-ice",
+      "pleistocene-mungo-lunette",
       "pleistocene-darling-downs",
       "pleistocene-yukon",
       "pleistocene-dordogne",
@@ -174,6 +220,8 @@
     ],
     "geologic-quaternary": [
       "pleistocene-sangiran",
+      "pleistocene-pukaki-ice",
+      "holocene-one-tree-reef",
       "pleistocene-darling-downs",
       "pleistocene-yukon",
       "pleistocene-denmark",
@@ -182,6 +230,8 @@
     ],
     "geologic-cenozoic": [
       "eocene-messel",
+      "eocene-sage-creek-brontothere",
+      "holocene-takarkori-wetland",
       "eocene-whale-valley",
       "pleistocene-darling-downs",
       "pleistocene-yukon",
@@ -189,18 +239,26 @@
       "holocene-anatolia"
     ],
     "archeological-upper-paleolithic": [
+      "stone-lascaux-pigments",
+      "stone-jebel-sahaba",
       "pleistocene-dordogne"
     ],
     "archeological-paleolithic": [
+      "stone-dmanisi-flaking",
+      "stone-boxgrove",
       "pleistocene-dordogne",
       "pleistocene-sangiran"
     ],
     "archeological-lower-paleolithic": [
+      "stone-dmanisi-flaking",
+      "stone-boxgrove",
       "pleistocene-sangiran"
     ],
     "geologic-hadean": [
       "hadean-meteors",
       "hadean-impact-plume",
+      "hadean-young-moon",
+      "hadean-white-vents",
       "hadean-lava",
       "hadean-shore",
       "hadean-acasta",
@@ -209,6 +267,8 @@
       "hadean-sediment"
     ],
     "archeological-bronze-age": [
+      "war-bronze-kadesh",
+      "bronze-uluburun",
       "bronze-knossos",
       "bronze-mohenjo",
       "bronze-giza",
@@ -218,6 +278,8 @@
     ],
     "geologic-cretaceous": [
       "cretaceous-hell-creek",
+      "cretaceous-kem-kem-spinosaur",
+      "cretaceous-dinosaur-cove",
       "cretaceous-yixian",
       "cretaceous-seaway",
       "cretaceous-gobi",
@@ -225,6 +287,8 @@
       "cretaceous-antarctica"
     ],
     "anthropologic-classical-antiquity": [
+      "war-1c-jerusalem",
+      "life-4bce-pnyx",
       "classical-pompeii",
       "classical-delphi",
       "classical-hadrian",
@@ -233,25 +297,37 @@
       "classical-petra"
     ],
     "1st-century": [
+      "war-1c-jerusalem",
+      "life-1c-xuanquan",
       "classical-pompeii",
       "classical-meroe",
       "classical-petra"
     ],
     "4th-century-bce": [
+      "war-4bce-trapezus",
+      "life-4bce-pnyx",
       "classical-delphi"
     ],
     "2nd-century": [
+      "war-2c-dacia",
+      "life-2c-ostia",
       "classical-hadrian"
     ],
     "anthropologic-late-antiquity": [
+      "war-4c-coche",
+      "life-4c-lateran",
       "classical-split",
       "early-medieval-ravenna"
     ],
     "4th-century": [
+      "war-4c-coche",
+      "life-4c-lateran",
       "classical-split"
     ],
     "geologic-archean": [
       "archean-isua",
+      "eoarchean-isua-iron-sea",
+      "mesoarchean-keonjhar-fans",
       "archean-dresser",
       "archean-s2",
       "archean-tumbiana",
@@ -259,18 +335,26 @@
       "archean-witwatersrand"
     ],
     "geologic-eoarchean": [
-      "archean-isua"
+      "archean-isua",
+      "eoarchean-isua-iron-sea",
+      "eoarchean-saglek-tonalites"
     ],
     "geologic-paleoarchean": [
       "archean-dresser",
+      "paleoarchean-strelley-reef",
+      "paleoarchean-moodies-tidal-flat",
       "archean-s2"
     ],
     "geologic-neoarchean": [
       "archean-tumbiana",
+      "neoarchean-ventersdorp-rain",
+      "neoarchean-campbellrand-crystals",
       "archean-abitibi"
     ],
     "geologic-cambrian": [
       "cambrian-chengjiang",
+      "cambrian-fortune-burrows",
+      "cambrian-marjum-medusae",
       "cambrian-burgess",
       "cambrian-sirius",
       "cambrian-emu",
@@ -280,6 +364,8 @@
     "geologic-carboniferous": [
       "carboniferous-arthropleura",
       "carboniferous-hylonomus",
+      "carboniferous-east-kirkton-lake",
+      "carboniferous-bear-gulch-falcatus",
       "carboniferous-joggins",
       "carboniferous-mendip",
       "carboniferous-mazon",
@@ -289,6 +375,8 @@
     ],
     "geologic-eocene": [
       "eocene-messel",
+      "eocene-stenkul-swamp",
+      "eocene-sage-creek-brontothere",
       "eocene-whale-valley",
       "eocene-fossil-lake",
       "eocene-antarctica",
@@ -297,6 +385,8 @@
     ],
     "geologic-paleogene": [
       "eocene-messel",
+      "eocene-stenkul-swamp",
+      "eocene-sage-creek-brontothere",
       "eocene-whale-valley",
       "eocene-fossil-lake",
       "eocene-antarctica",
@@ -304,16 +394,24 @@
       "eocene-pakistan"
     ],
     "archeological-european-mesolithic": [
+      "stone-starcarr-antler",
+      "stone-tybrind-boat",
       "holocene-doggerland"
     ],
     "archeological-mesolithic": [
+      "stone-starcarr-antler",
+      "stone-tybrind-boat",
       "holocene-doggerland"
     ],
     "geologic-mesoarchean": [
-      "archean-witwatersrand"
+      "archean-witwatersrand",
+      "mesoarchean-keonjhar-fans",
+      "mesoarchean-pongola-ice"
     ],
     "geologic-triassic": [
       "triassic-chinle",
+      "triassic-luoping",
+      "triassic-burgersdorp-cynognathus",
       "triassic-ischigualasto",
       "triassic-san-giorgio",
       "triassic-ghost-ranch",
@@ -321,6 +419,8 @@
       "triassic-lagoon-shore"
     ],
     "anthropologic-high-middle-ages": [
+      "war-13c-hakata",
+      "life-12c-angkor-stone",
       "medieval-trogir",
       "medieval-chartres",
       "medieval-provins",
@@ -329,6 +429,8 @@
       "medieval-kilwa"
     ],
     "13th-century": [
+      "war-13c-hakata",
+      "life-13c-murano",
       "medieval-trogir",
       "medieval-chartres",
       "medieval-provins",
@@ -336,10 +438,14 @@
       "medieval-kilwa"
     ],
     "12th-century": [
+      "war-12c-hattin",
+      "life-12c-angkor-stone",
       "medieval-angkor"
     ],
     "geologic-permian": [
       "permian-capitan",
+      "permian-irati-mesosaurs",
+      "permian-saiwan-shoal",
       "permian-wuda",
       "permian-texas",
       "permian-karoo",
@@ -347,6 +453,8 @@
       "permian-siberia"
     ],
     "19th-century": [
+      "war-19c-balaklava",
+      "life-19c-valentia",
       "century-19-paris",
       "century-19-manchester",
       "century-19-zagreb",
@@ -355,6 +463,8 @@
       "century-19-new-york"
     ],
     "anthropologic-late-modern-period": [
+      "war-19c-balaklava",
+      "life-19c-valentia",
       "century-19-paris",
       "century-19-manchester",
       "century-19-zagreb",
@@ -364,6 +474,8 @@
     ],
     "geologic-ediacaran": [
       "ediacaran-mistaken",
+      "ediacaran-lantian",
+      "ediacaran-shibantan",
       "ediacaran-nilpena",
       "ediacaran-nama",
       "ediacaran-charnwood",
@@ -373,6 +485,8 @@
     "geologic-cryogenian": [
       "cryogenian-tropical-glacier",
       "cryogenian-sea-glacier",
+      "cryogenian-franklin",
+      "cryogenian-trezona",
       "cryogenian-garvellach",
       "cryogenian-elatina",
       "cryogenian-namibia",
@@ -381,6 +495,8 @@
       "cryogenian-officer"
     ],
     "anthropologic-early-middle-ages": [
+      "war-10c-maldon",
+      "life-8c-nara",
       "early-medieval-aachen",
       "early-medieval-ravenna",
       "early-medieval-hedeby",
@@ -389,21 +505,31 @@
       "early-medieval-changan"
     ],
     "9th-century": [
+      "war-9c-paris",
+      "life-9c-folio",
       "early-medieval-aachen",
       "early-medieval-hedeby",
       "early-medieval-kairouan"
     ],
     "6th-century": [
+      "war-6c-rome",
+      "life-6c-hagia",
       "early-medieval-ravenna"
     ],
     "10th-century": [
+      "war-10c-maldon",
+      "life-10c-azahara",
       "early-medieval-jelling"
     ],
     "8th-century": [
+      "war-8c-changan",
+      "life-8c-nara",
       "early-medieval-changan"
     ],
     "geologic-ordovician": [
       "ordovician-fezouata",
+      "ordovician-canelas-giants",
+      "ordovician-lockne-resurge",
       "ordovician-cincinnati",
       "ordovician-estonia",
       "ordovician-ice",
@@ -412,6 +538,8 @@
     ],
     "geologic-silurian": [
       "silurian-gotland",
+      "silurian-dobs-graptolites",
+      "silurian-ridgemount-eurypterid",
       "silurian-waukesha",
       "silurian-cooksonia",
       "silurian-chongqing",
@@ -420,6 +548,8 @@
     ],
     "geologic-proterozoic": [
       "cryogenian-garvellach",
+      "cryogenian-franklin",
+      "ediacaran-lantian",
       "cryogenian-officer",
       "cryogenian-namibia",
       "ediacaran-mistaken",
@@ -428,6 +558,8 @@
     ],
     "geologic-neoproterozoic": [
       "cryogenian-garvellach",
+      "cryogenian-franklin",
+      "ediacaran-lantian",
       "cryogenian-officer",
       "cryogenian-namibia",
       "ediacaran-mistaken",
@@ -435,11 +567,19 @@
       "ediacaran-nama"
     ],
     "18th-century": [
+      "war-18c-quebec",
+      "life-18c-jaipur",
       "18c-iron-bridge",
       "18c-nihonbashi"
     ],
     "20th-century": [
+      "war-20c-pozieres",
+      "war-20c-aldwych",
       "20c-nyc-subway",
+      "20c-berlin-airlift"
+    ],
+    "anthropologic-contemporary-modern-period": [
+      "war-contemporary-sarajevo",
       "20c-berlin-airlift"
     ]
   },
@@ -4572,6 +4712,2193 @@
         "1440": {
           "bytes": 220324,
           "sha256": "3572b2c5e6f6f14392d4523c3f2f05f642654964d81bb37c6f3754eb23f69318"
+        }
+      }
+    },
+    "hadean-young-moon": {
+      "title": "A closer Moon",
+      "place": "Early Earth, location unknown",
+      "date": "About 4.45 billion years ago",
+      "year": -4450000000,
+      "alt": "A small but unusually large crescent Moon hangs above a bare ridge in daylight.",
+      "caption": "Models of tidal evolution put the early Moon much closer to Earth. Its size in the sky and the landscape beneath it are approximations.",
+      "primaryPeriod": "geologic-hadean",
+      "source": {
+        "title": "Farhat et al., Resonant tidal evolution of the Earth–Moon distance",
+        "url": "https://doi.org/10.1051/0004-6361/202243445"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 1156,
+          "sha256": "7a5ab4854ec73454c05157dc282b5c1c6cb48b8facab2f0b0d679a4eac6af5bf"
+        },
+        "640": {
+          "bytes": 9560,
+          "sha256": "0d2f78d452b93e7f99c72102e895a860a273ade50dfc93c164a7b922ccb3698e"
+        },
+        "1440": {
+          "bytes": 47386,
+          "sha256": "5c1ef769b9ea3d52efdcbdc49b79f33e31a48b169f0f8d1298dafbcd60383300"
+        }
+      }
+    },
+    "hadean-white-vents": {
+      "title": "Warm water through rock",
+      "place": "Early ocean, location unknown",
+      "date": "About 4.42 billion years ago",
+      "year": -4420000000,
+      "alt": "Faint shimmer rises from several pale mineral mounds on a dark rocky seabed.",
+      "caption": "Interactions between seawater and mantle rock could have sustained hydrothermal vents on early Earth. This scene uses geochemical models and modern vents as a guide.",
+      "primaryPeriod": "geologic-hadean",
+      "source": {
+        "title": "Sleep, Bird and Pope, Hadean seawater and serpentinization model",
+        "url": "https://doi.org/10.1098/rstb.2011.0129"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 3590,
+          "sha256": "505b33350c6a1ceca5a52156ded8dbc5837f62d7db18688408bed6d6c7388aa5"
+        },
+        "640": {
+          "bytes": 34180,
+          "sha256": "f2a364005ed23c09716f643ebe31f4b95f94f45a3e2a029c8ed8c1d22260f282"
+        },
+        "1440": {
+          "bytes": 178462,
+          "sha256": "4c454413e8a4d6b71b8cff92ddbdce6f9761ebe85909cf78520a04260c7a66f7"
+        }
+      }
+    },
+    "eoarchean-isua-iron-sea": {
+      "title": "Iron settles from seawater",
+      "place": "Isua setting, present-day southwest Greenland",
+      "date": "About 3.77 billion years ago",
+      "year": -3770000000,
+      "alt": "Fine rust-brown particles collect in streaks on a dark seabed.",
+      "caption": "The Isua rocks preserve some of Earth’s oldest layered iron-rich deposits. Geochemical studies trace their iron to ancient seawater, although the reactions that made it settle are still debated.",
+      "primaryPeriod": "geologic-eoarchean",
+      "source": {
+        "title": "Nutman et al., Isua iron formation and WGS84 field positions",
+        "url": "https://doi.org/10.1016/j.gsf.2017.02.008"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 1900,
+          "sha256": "65cf553c4be917f579689ca80385adae3f1d5a51e91e23230cc70bf3b61174fd"
+        },
+        "640": {
+          "bytes": 23198,
+          "sha256": "9a115c0651e47e9950e2ebc94aae465f7458d014aff1388aaddc54538f7c7323"
+        },
+        "1440": {
+          "bytes": 131764,
+          "sha256": "5eefcaa8a9c6a957b145eecabbed168f4e051eaeff812b13735f0f6188935e1b"
+        }
+      }
+    },
+    "eoarchean-saglek-tonalites": {
+      "title": "Pale rock in an early outcrop",
+      "place": "Saglek setting, present-day northern Labrador",
+      "date": "About 3.75 billion years ago",
+      "year": -3750000000,
+      "alt": "Pale coarse rock breaks into slabs across an uneven, bare rise.",
+      "caption": "Tonalitic rocks in the Saglek Block record the formation and alteration of early continental crust. The ancient exposure and the shape of the land surface are inferred.",
+      "primaryPeriod": "geologic-eoarchean",
+      "source": {
+        "title": "Sałacińska et al., Uivak Gneiss crystallization events",
+        "url": "https://link.springer.com/article/10.1007/s00531-019-01677-y"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 9108,
+          "sha256": "4f875e46c44c2346be70291511085f4b3081acb5f232d2105ff1ecd742b99705"
+        },
+        "640": {
+          "bytes": 85596,
+          "sha256": "1ae1f3b363157de10545ac584879c02e1161faa19d17f339903d949b229b69a1"
+        },
+        "1440": {
+          "bytes": 448420,
+          "sha256": "1ee6ba07c1740f558f2c5c703f616148d16b8193ebefa9519473f2a328bf0c31"
+        }
+      }
+    },
+    "paleoarchean-strelley-reef": {
+      "title": "A reef built by microbial mats",
+      "place": "Strelley Pool setting, present-day Western Australia",
+      "date": "About 3.426 billion years ago",
+      "year": -3426000000,
+      "alt": "Low conical and domed mounds cover a patch of shallow carbonate seabed.",
+      "caption": "The Strelley Pool rocks preserve several shapes of stromatolites. Their distribution records a shallow marine reef formed about 3.43 billion years ago.",
+      "primaryPeriod": "geologic-paleoarchean",
+      "source": {
+        "title": "Allwood et al., Early Archean Strelley Pool stromatolite reef",
+        "url": "https://www.nature.com/articles/nature04764"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6148,
+          "sha256": "ba9530961f9fca27c6ca39b26f93878cb3b677e50835e4fd5faff6433a67f4cb"
+        },
+        "640": {
+          "bytes": 55502,
+          "sha256": "19c789b976dd16f0a52f3fd8ba4257af7ced4cdb4fee758d33feddbcf230f3cc"
+        },
+        "1440": {
+          "bytes": 234490,
+          "sha256": "bf6b7f60a49c8722d4fffe8e21a9ece72c1d52a75902bf5587b5428c96d0e7a4"
+        }
+      }
+    },
+    "paleoarchean-moodies-tidal-flat": {
+      "title": "The tide leaves wet sand",
+      "place": "Moodies setting, present-day Barberton region",
+      "date": "About 3.22 billion years ago",
+      "year": -3220000000,
+      "alt": "Thin water drains through firmer patches of sand and dark microbial mats.",
+      "caption": "The Moodies Group preserves tidal sediments and finely textured microbial mats. The rocks record an early coast repeatedly flooded and exposed by the tide.",
+      "primaryPeriod": "geologic-paleoarchean",
+      "source": {
+        "title": "Homann et al., Microbial life and biogeochemical cycling on land 3.22 Ga",
+        "url": "https://www.nature.com/articles/s41561-018-0190-9"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 5762,
+          "sha256": "2ac6e7f723a12f38310053dd6bc5a87a66f1c5e14b6d9affddc478ba4db5130a"
+        },
+        "640": {
+          "bytes": 52366,
+          "sha256": "15308ff6894a9e9131f21ac01d25be8e8f65d95e077b9fc94497671cbc5eff93"
+        },
+        "1440": {
+          "bytes": 248096,
+          "sha256": "de51ee5f2deaf3b80ca5a8884aaee360c5690da17d0344e511c14a3438cefe3c"
+        }
+      }
+    },
+    "mesoarchean-keonjhar-fans": {
+      "title": "Sediment spreads at a continental margin",
+      "place": "Keonjhar setting, present-day Odisha",
+      "date": "About 3 billion years ago",
+      "year": -3000000000,
+      "alt": "Braided streams spread stony sediment across a broad bare fan toward a misty coast.",
+      "caption": "Keonjhar Quartzite records sediment carried by alluvial fans and streams into shallow coastal water. The beds preserve a continental margin around three billion years ago.",
+      "primaryPeriod": "geologic-mesoarchean",
+      "source": {
+        "title": "Keonjhar Quartzite field study, Alluvial fan to shallow marine sedimentation",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0301926820305519"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6870,
+          "sha256": "8a678fa16dbc27c0ecaa78d3c5bd63fbc206a86b03995a6b321b7049de5f972b"
+        },
+        "640": {
+          "bytes": 70580,
+          "sha256": "b1efa6999ce2bc0eab30272666350888af72dcd27db936c530c9bf4301db2296"
+        },
+        "1440": {
+          "bytes": 387628,
+          "sha256": "a4070dbdfff51d73370f492ec42ef702bfd2c9388a41fc5270bfeec8c24e8d9b"
+        }
+      }
+    },
+    "mesoarchean-pongola-ice": {
+      "title": "Evidence of an early glaciation",
+      "place": "Pongola setting, present-day KwaZulu-Natal",
+      "date": "About 2.9 billion years ago",
+      "year": -2900000000,
+      "alt": "A small ice front and drifting fragments stand beyond an otherwise open, rocky basin.",
+      "caption": "Rock fragments and oxygen isotopes in the Mozaan Group support an early glacial interpretation. How extensive that glaciation was remains uncertain.",
+      "primaryPeriod": "geologic-mesoarchean",
+      "source": {
+        "title": "Bindeman and Hofmann, Evidence of glaciation and Klipwal field samples",
+        "url": "https://www.geochemicalperspectivesletters.org/article2319/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6338,
+          "sha256": "cede6e527b308c0d2ba7a0eed32912d4c2b9f5bffb11863de5fecb996e39d43e"
+        },
+        "640": {
+          "bytes": 57446,
+          "sha256": "2888af38a569d905bc8dda6cf9f3845a8247c41a2aec8af6e56ce9fc5c558ada"
+        },
+        "1440": {
+          "bytes": 299512,
+          "sha256": "cb0b98a25919d6026ee7f883db4c0538f6f774222f192768362ba7f7f56cd66a"
+        }
+      }
+    },
+    "neoarchean-ventersdorp-rain": {
+      "title": "Drops in fresh ash",
+      "place": "Ventersdorp setting, present-day Northern Cape",
+      "date": "About 2.7 billion years ago",
+      "year": -2700000000,
+      "alt": "Rain dimples a finely rippled patch of wet volcanic ash.",
+      "caption": "Fine pits preserved in Ventersdorp volcanic ash have been interpreted as raindrop impressions. They preserve details of rain on an exposed surface about 2.7 billion years ago.",
+      "primaryPeriod": "geologic-neoarchean",
+      "source": {
+        "title": "Som et al., Ventersdorp raindrop imprints and supplement describing the field site",
+        "url": "https://faculty.washington.edu/dcatling/Som2012_Raindrop_Imprints_incl_Suppl.pdf"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6326,
+          "sha256": "cbf972853e7e42205e482100f93976237c190c0f216653856798baeadfd82799"
+        },
+        "640": {
+          "bytes": 57286,
+          "sha256": "37e4900c012a0c75b797325ddf618bf7cfc318da86e98223d32f0fda7882f1ea"
+        },
+        "1440": {
+          "bytes": 261454,
+          "sha256": "b8a0f0515f18ecd818ac6598d190fded55b2eb081d2dacf821072549832a6d2e"
+        }
+      }
+    },
+    "neoarchean-campbellrand-crystals": {
+      "title": "Crystals growing on the seafloor",
+      "place": "Campbellrand setting, present-day Northern Cape",
+      "date": "About 2.54 billion years ago",
+      "year": -2540000000,
+      "alt": "Small cream-colored mineral fans sit between darker layered deposits in shallow water.",
+      "caption": "In the Campbellrand–Malmani rocks, shapes left by aragonite show that some carbonate crystallized directly on the seafloor. The mineral growth helped build the platform.",
+      "primaryPeriod": "geologic-neoarchean",
+      "source": {
+        "title": "Sumner and Grotzinger, Primary carbonate precipitation on the Campbellrand–Malmani Platform",
+        "url": "https://escholarship.org/uc/item/4fw6h03c"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6664,
+          "sha256": "6b632aee0a1fa092feadf6d3a7759ec75555efe427673abfd08816f9074869c2"
+        },
+        "640": {
+          "bytes": 56368,
+          "sha256": "29f28dce238e0a2b55bd7b0083df5447ed668eda31eb5dd71d6cce4e07b9c261"
+        },
+        "1440": {
+          "bytes": 231162,
+          "sha256": "a52b43a68ba5d303761cebe125e3d55668934f4b4c0cd6b882387d85c1e07912"
+        }
+      }
+    },
+    "cryogenian-franklin": {
+      "title": "Flood basalts on Laurentia",
+      "place": "Natkusiak region, present-day Arctic Canada",
+      "date": "About 719 million years ago",
+      "year": -719000000,
+      "alt": "A low black lava front crosses an open plain toward a shallow drainage channel.",
+      "caption": "Preserved Natkusiak basalt flows record a major volcanic episode near the beginning of the Cryogenian. The lavas erupted in a low-latitude part of ancient Laurentia.",
+      "primaryPeriod": "geologic-cryogenian",
+      "source": {
+        "title": "Geological Survey of Canada, Natkusiak volcanic stratigraphy",
+        "url": "https://publications.gc.ca/collections/collection_2013/rncan-nrcan/M44-2013-16-eng.pdf"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 4888,
+          "sha256": "a279e8e79df2581fb1d65a11c262e6a86b989a246a025faf3bbd385b85c325be"
+        },
+        "640": {
+          "bytes": 51420,
+          "sha256": "4e75ae9d94b8d2e4196283298b20fd7b34f7b17d80337532049889e800e630fa"
+        },
+        "1440": {
+          "bytes": 287884,
+          "sha256": "0e5ba5529002c2f459d2916ba6ffa7215bcc2f923662dff202c9a02020412b51"
+        }
+      }
+    },
+    "cryogenian-trezona": {
+      "title": "Ridges on a deep seafloor",
+      "place": "Trezona setting, present-day South Australia",
+      "date": "About 643 million years ago",
+      "year": -643000000,
+      "alt": "Small ridged microbial mounds rise above dark sediment in dim water.",
+      "caption": "The Trezona Formation preserves sharp-crested stromatolites. Their shapes and sediment layers record microbial growth in deeper water between major Cryogenian glaciations.",
+      "primaryPeriod": "geologic-cryogenian",
+      "source": {
+        "title": "Hood et al., Deep-water cuspate stromatolites",
+        "url": "https://doi.org/10.1111/gbi.12479"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 3614,
+          "sha256": "17d32ac543473653a0d1cff358fe583f0ca973dbb86dc70b0c4389cdc739cd17"
+        },
+        "640": {
+          "bytes": 38198,
+          "sha256": "cb0505f6b7f38ac7f6e3e74e6130d97bd464ea8892f050648642c138f8fe8e32"
+        },
+        "1440": {
+          "bytes": 185244,
+          "sha256": "79f9bd98145f84de22f31b3059c9cca4cdb040e8af8d4b01a1c2596401b75716"
+        }
+      }
+    },
+    "ediacaran-lantian": {
+      "title": "Algae on a quiet seafloor",
+      "place": "Lantian region, present-day Anhui",
+      "date": "About 602 million years ago",
+      "year": -602000000,
+      "alt": "Small straplike algae spread from holdfasts on a dark muddy seafloor.",
+      "caption": "The Lantian shales preserve centimeter-scale algae with differentiated blades and holdfasts. Dating places this community near 602 million years ago.",
+      "primaryPeriod": "geologic-ediacaran",
+      "source": {
+        "title": "Yang et al., Lantian biota age, locality and fossils",
+        "url": "https://doi.org/10.1130/G49734.1"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 2410,
+          "sha256": "37d083219a952e3fed10f12fe628e0d627ccc47fb91589149a5622e108d5ab89"
+        },
+        "640": {
+          "bytes": 26922,
+          "sha256": "58401a068fd14712c2bb1b309582cc1a084ea1b2caf96005f31990406efdb578"
+        },
+        "1440": {
+          "bytes": 128556,
+          "sha256": "ea86208c6d7a8be7621f9ff45fe8380c217f1c30b128b0d9e7a589fe8ea5ed45"
+        }
+      }
+    },
+    "ediacaran-shibantan": {
+      "title": "A trail in the sediment",
+      "place": "Shibantan setting, present-day Hubei",
+      "date": "About 545 million years ago",
+      "year": -545000000,
+      "alt": "A small segmented animal leaves a winding groove across dark underwater sediment.",
+      "caption": "Shibantan fossils preserve a segmented animal called Yilingia alongside the trail it made. The association places recognizable animal movement in the late Ediacaran.",
+      "primaryPeriod": "geologic-ediacaran",
+      "source": {
+        "title": "Chen et al., Yilingia body fossil and associated trace",
+        "url": "https://www.nature.com/articles/s41586-019-1522-7"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 4514,
+          "sha256": "2030e323a511c2b60deefb91475164bc485c1043254d5d42de386a3bb6b2e15d"
+        },
+        "640": {
+          "bytes": 39294,
+          "sha256": "d95a5d2c349b8ab700329de5241198fe72c8ad72a3785f6ad49d2fbe4c3beccb"
+        },
+        "1440": {
+          "bytes": 167852,
+          "sha256": "a0534f78dcc3c8278712ef27754976406a4a5c325739e426ea4b9e0d34234355"
+        }
+      }
+    },
+    "cambrian-fortune-burrows": {
+      "title": "Tracks beneath the sand",
+      "place": "Fortune Head setting, present-day Newfoundland",
+      "date": "About 536 million years ago",
+      "year": -536000000,
+      "alt": "Shallow grooves branch across a patch of silty seafloor with no animal visible.",
+      "caption": "Burrows including Treptichnus mark the earliest Cambrian beds at Fortune Head. Branching traces record behavior even where the animals that made them left no preserved bodies.",
+      "primaryPeriod": "geologic-cambrian",
+      "source": {
+        "title": "International Commission on Stratigraphy, Fortunian global boundary",
+        "url": "https://stratigraphy.org/gssps/fortunian"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 3356,
+          "sha256": "19eb767377e9049d20ef1e67776a21c39c4260398990a39ed31d295ea38fe88e"
+        },
+        "640": {
+          "bytes": 40918,
+          "sha256": "611463992ab2f4afe0aa4f8c1772bac21d7da4ca30745008b6a90b2cb70a90d3"
+        },
+        "1440": {
+          "bytes": 210540,
+          "sha256": "82a02710da81d6216b096542942622df6bef8088adeb5131d430b19997792ecb"
+        }
+      }
+    },
+    "cambrian-marjum-medusae": {
+      "title": "Stalked animals on the seafloor",
+      "place": "Marjum setting, present-day Utah",
+      "date": "About 500 million years ago",
+      "year": -500000000,
+      "alt": "Several small cup-shaped animals stand on slender stalks above a muddy seafloor.",
+      "caption": "Marjum fossils once described as jellyfish have been reinterpreted as animals that lived attached to the seafloor. The fossil cups preserve rows of fine structures along their sides.",
+      "primaryPeriod": "geologic-cambrian",
+      "source": {
+        "title": "Lerosey-Aubril et al., Reinterpreting the Marjum fossils as stalked dinomischids",
+        "url": "https://doi.org/10.1080/14772019.2025.2545834"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 2780,
+          "sha256": "f04351793cba0045bc7e763bd3383d3f8b2d2ba3ec95076607ed6817fed1ce41"
+        },
+        "640": {
+          "bytes": 28884,
+          "sha256": "4bfac807f622df3142f8dd8544a8e2833fb379b45d9b347f3956dc366aa8d535"
+        },
+        "1440": {
+          "bytes": 136492,
+          "sha256": "713ff389c4c271cf66134c5655a169f72df88a48132e90943878cc8cb532c966"
+        }
+      }
+    },
+    "ordovician-canelas-giants": {
+      "title": "Giant trilobites on the seafloor",
+      "place": "Canelas setting, present-day northern Portugal",
+      "date": "About 465 million years ago",
+      "year": -465000000,
+      "alt": "Several broad, large trilobites gather over slate-gray underwater sediment.",
+      "caption": "Canelas fossils include some of the largest known trilobites. Many occur in groups, though the reasons they gathered are still being studied.",
+      "primaryPeriod": "geologic-ordovician",
+      "source": {
+        "title": "International Union of Geological Sciences, Canelas trilobites and quarry coordinates",
+        "url": "https://iugs-geoheritage.org/geoheritage_sites/middle-ordovician-giant-trilobites-of-canelas-quarry/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 4150,
+          "sha256": "f80900256471e572242633abc81b80cf95102d29939c360da948a52ebe79ec3a"
+        },
+        "640": {
+          "bytes": 41376,
+          "sha256": "6a5f3d9dd08f7054b3210bfef096da73a8f3eded1e4e5f7c14fb57110e82541e"
+        },
+        "1440": {
+          "bytes": 210252,
+          "sha256": "df6ab4e24f00760a3c913c8992c6109a9e08d7c6739c7211b1111375a2fe714a"
+        }
+      }
+    },
+    "ordovician-lockne-resurge": {
+      "title": "Seawater returns to a crater",
+      "place": "Lockne setting, present-day central Sweden",
+      "date": "About 458 million years ago",
+      "year": -458000000,
+      "alt": "Turbid water sweeps through fresh rock debris near the edge of an underwater crater.",
+      "caption": "At Lockne, an asteroid struck an Ordovician sea. Rock fragments and eroded channels record seawater rushing back across the crater rim.",
+      "primaryPeriod": "geologic-ordovician",
+      "source": {
+        "title": "Ormö et al., Lockne marine impact ejecta and ca. 458 Ma age",
+        "url": "https://doi.org/10.1029/2023JE007777"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 2776,
+          "sha256": "9e0881da5a24cb2aaa96c69cbd8be980366cf9de4496160c9b4da7f934e960e1"
+        },
+        "640": {
+          "bytes": 25014,
+          "sha256": "ac7b2d13955c101072f6899eec933276fe102fdac448e5b9bfee807bd9444e19"
+        },
+        "1440": {
+          "bytes": 133906,
+          "sha256": "ca9e4c6f86f4e3c33532090d5ce601ec998162c41ddb7169faca7da3bd8e7ecc"
+        }
+      }
+    },
+    "silurian-dobs-graptolites": {
+      "title": "Drifting graptolite colonies",
+      "place": "Dob’s Linn setting, present-day Scotland",
+      "date": "About 442 million years ago",
+      "year": -442000000,
+      "alt": "Two tiny forked colonies drift in dark open water above an offshore slope.",
+      "caption": "The shale at Dob’s Linn preserves graptolites whose appearances help define the beginning of the Silurian. Living colonies of these animals drifted in the water column.",
+      "primaryPeriod": "geologic-silurian",
+      "source": {
+        "title": "International Commission on Stratigraphy, Rhuddanian boundary at Dob’s Linn",
+        "url": "https://stratigraphy.org/gssps/rhuddanian"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 960,
+          "sha256": "b6c862e089c93c08e8419de7b1e89fa164c80829e63aa871891c800b986cec46"
+        },
+        "640": {
+          "bytes": 6188,
+          "sha256": "b44d0ff33abb299d3e933bc96b804a84338e177fd438642f973ad89924973c29"
+        },
+        "1440": {
+          "bytes": 28594,
+          "sha256": "3de4537421427c3ab0a60cdc9cd51a6644b2485bd8e049ce66d54b2792dd8401"
+        }
+      }
+    },
+    "silurian-ridgemount-eurypterid": {
+      "title": "A sea scorpion swims",
+      "place": "Ridgemount setting, present-day Ontario",
+      "date": "About 420 million years ago",
+      "year": -420000000,
+      "alt": "A flat-bodied sea scorpion pushes off from pale sediment with two broad swimming paddles.",
+      "caption": "At Ridgemount, paddle-shaped marks record how sea scorpions moved through shallow water near the bed. Fossils preserve the paddles themselves.",
+      "primaryPeriod": "geologic-silurian",
+      "source": {
+        "title": "Vrazo et al., Eurypterid swimming traces and Ridgemount coordinates",
+        "url": "https://doi.org/10.1111/pala.12336"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 3498,
+          "sha256": "7e5946a0c4b09011584808c97517dccd5b3fb6c43face74444228bb3248a0442"
+        },
+        "640": {
+          "bytes": 34936,
+          "sha256": "0cda58cabc5581ff2e9b326277ede9411a8951c5b5a6f1a54a366d0809f58ba5"
+        },
+        "1440": {
+          "bytes": 163158,
+          "sha256": "f6ae8008bbabe03ae969e07134bb9ceeec3357457a6260f87b7b5b5c8154e2d8"
+        }
+      }
+    },
+    "devonian-orcadie-lake": {
+      "title": "Wind across Lake Orcadie",
+      "place": "Lake Orcadie setting, present-day northern Scotland",
+      "date": "About 388 million years ago",
+      "year": -388000000,
+      "alt": "Wind makes small waves on a broad lake edged by mud and low plants.",
+      "caption": "The Achanarras fish beds formed in a deep freshwater lake. Thin alternating layers record changes between wet and dry seasons.",
+      "primaryPeriod": "geologic-devonian",
+      "source": {
+        "title": "JNCC, Achanarras field locality and Lake Orcadie sediments",
+        "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-351.pdf"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 4450,
+          "sha256": "3a3fb2f18f9746e2d3f543b9485c9e1a04a0fc39c381f0fccf3cc29ddc2984f8"
+        },
+        "640": {
+          "bytes": 37496,
+          "sha256": "18ee9378b9a3fbe99599da58f310716a8afcd30c49e8f4778b20c58777b03063"
+        },
+        "1440": {
+          "bytes": 182896,
+          "sha256": "5e7eb15a07e02c8c13fe7325df224adcd556da4df01e07a2d7495e1448e1e792"
+        }
+      }
+    },
+    "devonian-cleveland-dunkleosteus": {
+      "title": "Dunkleosteus in a dark sea",
+      "place": "Cleveland Shale setting, present-day northeastern Ohio",
+      "date": "About 361 million years ago",
+      "year": -361000000,
+      "alt": "A large armored fish passes in profile through dim water.",
+      "caption": "The Cleveland Shale preserves Dunkleosteus and many other fishes from a Late Devonian sea. Estimates of the armored predator’s body length depend on comparisons with related fishes.",
+      "primaryPeriod": "geologic-devonian",
+      "source": {
+        "title": "Cleveland Museum of Natural History, Cleveland Shale fish collection and habitat",
+        "url": "https://www.cmnh.org/science-conservation-collections/science/earth-sciences/projects/saving-a-lost-ecosystem"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 2720,
+          "sha256": "1a098ad1d62d401f6e5b4fa165b1c53ca8e449e8077c877da636fd42c8f20a12"
+        },
+        "640": {
+          "bytes": 24432,
+          "sha256": "746a1e3001a566f8376c79d9ac433d70d3e5097e232d92c3e07c8257e89e87bc"
+        },
+        "1440": {
+          "bytes": 133862,
+          "sha256": "b676a46e0267fb5d50d97529b07139ece96724a3154a8a39fe3bbc95b2887599"
+        }
+      }
+    },
+    "carboniferous-east-kirkton-lake": {
+      "title": "A lake beside volcanoes",
+      "place": "East Kirkton setting, present-day West Lothian",
+      "date": "Early Carboniferous, about 335 million years ago",
+      "year": -335000000,
+      "alt": "A small long-bodied animal pauses near the edge of a shallow lake.",
+      "caption": "East Kirkton sediments record a lake near active volcanism. Its fossils include small early land vertebrates as well as aquatic organisms.",
+      "primaryPeriod": "geologic-carboniferous",
+      "source": {
+        "title": "JNCC, East Kirkton lake deposits, fossil fauna and grid reference",
+        "url": "https://geoguide.scottishgeologytrust.org/p/gcr16/gcr16_eastkirkton"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6450,
+          "sha256": "3e61ec4da4fa0404912efac1cf674eecc165a6cabdac33f4896367bbf279df32"
+        },
+        "640": {
+          "bytes": 57494,
+          "sha256": "9a0d6aa748997301825607ee63a00ec15a3bc7209acbdad73bace95d36520f36"
+        },
+        "1440": {
+          "bytes": 263610,
+          "sha256": "14ca70659f5bbc61475f85abb574c81b56f4ee12f9ec3b2b9bfae17cacd589f1"
+        }
+      }
+    },
+    "carboniferous-bear-gulch-falcatus": {
+      "title": "A small shark in a sheltered bay",
+      "place": "Bear Gulch setting, present-day Montana",
+      "date": "About 324 million years ago",
+      "year": -324000000,
+      "alt": "A slim fish with a curved forward spine swims above rippled sediment.",
+      "caption": "Bear Gulch limestone preserves an unusually diverse shallow-water fish community. In male Falcatus, a distinctive spine projected forward over the head.",
+      "primaryPeriod": "geologic-carboniferous",
+      "source": {
+        "title": "Lund, Falcatus anatomy from Bear Gulch",
+        "url": "https://doi.org/10.1080/02724634.1985.10011842"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 3068,
+          "sha256": "78308558b773e827059aa9b22796017b957813ba229831c9d9f56d7574260b5e"
+        },
+        "640": {
+          "bytes": 25206,
+          "sha256": "73824bcf238a2ccb6c2f21b68a87fc581adcd53c9b2eac1051ca8ef512df5e4c"
+        },
+        "1440": {
+          "bytes": 112124,
+          "sha256": "9ea07502ec3d9ea34edbf7c00a884aecd1146e523de9028121a3605b02ac15ae"
+        }
+      }
+    },
+    "permian-irati-mesosaurs": {
+      "title": "Mesosaurs in a shallow sea",
+      "place": "What is now the São Gabriel area, Brazil",
+      "date": "About 278 million years ago",
+      "year": -278000000,
+      "alt": "A long-snouted mesosaur swims close to the silty floor of shallow green-brown water.",
+      "caption": "Mesosaur remains and shrimp-like crustaceans occur in the Irati Formation. The beds record a restricted shallow sea that connected southern parts of Gondwana.",
+      "primaryPeriod": "geologic-permian",
+      "source": {
+        "title": "Pazinato and colleagues, Passo do São Borja field coordinates and crustacean taphonomy",
+        "url": "https://doi.org/10.1111/pala.12260"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 3118,
+          "sha256": "a04869b0eea6d4559b3f01d26960b6ce817c620d677ca0ee1bbab9b5ebf5e66e"
+        },
+        "640": {
+          "bytes": 27544,
+          "sha256": "24381490713b034b74f739650db8695a23e59e279455b65ed6bfcb73ce071a51"
+        },
+        "1440": {
+          "bytes": 139080,
+          "sha256": "6250e0e85fc7c9be7c318f984fdc7a29d79a72caf910640622d52a15d4159c77"
+        }
+      }
+    },
+    "permian-saiwan-shoal": {
+      "title": "A sea over former glacial ground",
+      "place": "What is now the Haushi–Huqf region, Oman",
+      "date": "About 293 million years ago",
+      "year": -293000000,
+      "alt": "Ribbed shells and stalked animals sit beneath rippling water on a shallow bank.",
+      "caption": "The Saiwan Formation records the sea advancing over formerly glaciated ground. Brachiopods and crinoids lived on the new shallow seabed.",
+      "primaryPeriod": "geologic-permian",
+      "source": {
+        "title": "Angiolini and colleagues, Gondwanan deglaciation and Saiwan marine transgression",
+        "url": "https://doi.org/10.1016/S0031-0182(03)00315-8"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 5904,
+          "sha256": "80356005b811ba908dc8832d96f521e708f1a0fa0652985ae5f17af71858af5d"
+        },
+        "640": {
+          "bytes": 57414,
+          "sha256": "980b0370bef01239179e33ee740710716ae794c51193fca44b204d683633c0d7"
+        },
+        "1440": {
+          "bytes": 276028,
+          "sha256": "17caaeddfbfcd1b27a93776e65296cdb36ff38d032e0250edd422fcb22c9f283"
+        }
+      }
+    },
+    "triassic-luoping": {
+      "title": "Fish above the Luoping basin",
+      "place": "What is now Luoping, Yunnan, China",
+      "date": "About 244 million years ago",
+      "year": -244000000,
+      "alt": "Several small fish hang in dim green water as a long-bodied animal passes in the distance.",
+      "caption": "Fossils from Luoping preserve a marine community of fish, crustaceans, and reptiles. The community lived during the recovery that followed the end-Permian mass extinction.",
+      "primaryPeriod": "geologic-triassic",
+      "source": {
+        "title": "Hu and colleagues, field and ecological report on the Luoping Biota",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3119007/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 950,
+          "sha256": "d8bf99c869e1a667e12fdf28c6cc695a81415ea0d1b7a7c0685601731ba8101b"
+        },
+        "640": {
+          "bytes": 8866,
+          "sha256": "9bd6d655936c128003c1f02d6736b4b41547cc1b9905fb3fd8c810ac311be594"
+        },
+        "1440": {
+          "bytes": 62230,
+          "sha256": "62a05bf08044bd6a56a9a6264ffa9bece046bec6ba58a833b742f9182a69cdbe"
+        }
+      }
+    },
+    "triassic-burgersdorp-cynognathus": {
+      "title": "A cynodont by a Karoo channel",
+      "place": "What is now Burgersdorp, South Africa",
+      "date": "About 245 million years ago",
+      "year": -245000000,
+      "alt": "A stocky, long-tailed cynodont pauses at the edge of a sandy channel.",
+      "caption": "Cynognathus lived in the southern part of Pangaea. Fossils from the Burgersdorp region occur in floodplain deposits. The color and texture of its skin remain uncertain.",
+      "primaryPeriod": "geologic-triassic",
+      "source": {
+        "title": "Natural History Museum specimen PV R 3761, locality and subzone via iDigBio",
+        "url": "https://portal.idigbio.org/portal/records/1e870df9-0f63-4623-909f-1f1643a0468a"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6932,
+          "sha256": "bfdb7805138c17a72676bb7abc519bf89f2fa9b44432b0397293f55b9c3d841d"
+        },
+        "640": {
+          "bytes": 61228,
+          "sha256": "cf479f4b59a062831d1ff05f8cb632ef628e10bcf5063d78be0749b11d1cda89"
+        },
+        "1440": {
+          "bytes": 280080,
+          "sha256": "b4fe18699495601dee6ae4cf7b05f07e2a20498ef0f1929cd105f7af6e1740c0"
+        }
+      }
+    },
+    "jurassic-daxishan-anchiornis": {
+      "title": "Feathered dinosaurs by the lake",
+      "place": "What is now Jianchang, Liaoning, China",
+      "date": "About 161 million years ago",
+      "year": -161000000,
+      "alt": "A small black-and-white feathered dinosaur picks through leaf litter beside a lake.",
+      "caption": "Fossils at Daxishan preserve Anchiornis and exceptionally fine details of its feathers. Preserved microscopic structures point to patterned plumage with a reddish crest.",
+      "primaryPeriod": "geologic-jurassic",
+      "source": {
+        "title": "Liu and colleagues, Daxishan fossil horizon dates and GPS",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0031018212000314"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 10058,
+          "sha256": "3cb1570558f8c7643c9b3f8ac7a192c37837362ff85b506cec66c06066bcec2b"
+        },
+        "640": {
+          "bytes": 78198,
+          "sha256": "71f5bfddcfcdf8c8604c5824c1e799aba518eb5561d607d4028dad293e82aedf"
+        },
+        "1440": {
+          "bytes": 298496,
+          "sha256": "87b65e4d9658362a3271142c291ceefb3f381d1d0f519ecefdd4a42b7dc25ae3"
+        }
+      }
+    },
+    "jurassic-slottsmoya-pliosaur": {
+      "title": "A pliosaur in northern waters",
+      "place": "What is now Spitsbergen, Svalbard",
+      "date": "About 148 million years ago",
+      "year": -148000000,
+      "alt": "A broad-headed marine reptile with four paddles swims through dim northern water.",
+      "caption": "The Slottsmøya shales preserve a large short-necked marine reptile, Pliosaurus funkei. The locality lay in a high-latitude sea during the Late Jurassic.",
+      "primaryPeriod": "geologic-jurassic",
+      "source": {
+        "title": "Knutsen and colleagues, Pliosaurus funkei type locality and horizon",
+        "url": "https://njg.geologi.no/images/NJG_articles/NJG_2_3_2012_13_Knutsen_etal_Scr.pdf"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 884,
+          "sha256": "ca39b5493184437ec9194b109861aec4836749b38f7502f97cb8d171dc414c73"
+        },
+        "640": {
+          "bytes": 6358,
+          "sha256": "6c333c6d00c2951b771626be2c334f9f34812c64ec23d268bdce0b9a3e0e9bbe"
+        },
+        "1440": {
+          "bytes": 35516,
+          "sha256": "1824bab35d6bad48e21170f3c89a2603454dccddae40588a64f773c4b1f3ddda"
+        }
+      }
+    },
+    "cretaceous-kem-kem-spinosaur": {
+      "title": "A spinosaur on a Kem Kem sandbank",
+      "place": "What is now southeastern Morocco",
+      "date": "About 97 million years ago",
+      "year": -97000000,
+      "alt": "A sail-backed spinosaur stands on a sandbank above a muddy river.",
+      "caption": "The Kem Kem beds record rivers and floodplains with large fish and spinosaurid remains. How often Spinosaurus swam or hunted in deep water remains debated.",
+      "primaryPeriod": "geologic-cretaceous",
+      "source": {
+        "title": "Ibrahim and colleagues, field geology and fauna of the Kem Kem Group",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7188693/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7036,
+          "sha256": "a730d9379a17b5f9c27e5189589b984db3304e5aff4acc18e914b550c49b0e67"
+        },
+        "640": {
+          "bytes": 64356,
+          "sha256": "dfdab43ee47549fe683ba691dec7c05997ec262ee0dd60daf03f8042ac3cad53"
+        },
+        "1440": {
+          "bytes": 345816,
+          "sha256": "c3258a02458aa3bde078958522efa143764bef3a3812349a8ef04b46438ca502"
+        }
+      }
+    },
+    "cretaceous-dinosaur-cove": {
+      "title": "Small dinosaurs in a polar river valley",
+      "place": "What is now southern Victoria, Australia",
+      "date": "About 112 million years ago",
+      "year": -112000000,
+      "alt": "Small dinosaurs move through ferns on a cool, wooded river floodplain.",
+      "caption": "The Dinosaur Cove deposits preserve small plant-eating dinosaurs in a landscape that lay near the South Pole. Seasonal darkness and cool conditions shaped this river valley.",
+      "primaryPeriod": "geologic-cretaceous",
+      "source": {
+        "title": "Herne and colleagues, Slippery Rock field coordinates and fossil deposit sedimentology",
+        "url": "https://www.researchgate.net/publication/311715471_Sedimentological_reappraisal_of_the_Leaellynasaura_amicagraphica_Dinosauria_Ornithopoda_holotype_locality_in_the_Lower_Cretaceous_of_Victoria_Australia_with_taphonomic_implications_for_the_taxon"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7704,
+          "sha256": "3e7718b99979d6c432491e35bdc5fe0f9189bf8139ce62ba7ba18414b9854eb6"
+        },
+        "640": {
+          "bytes": 61234,
+          "sha256": "a4c47456c7f0bc83633e3d905963b7f1407621642265c2654bff95a739cf736a"
+        },
+        "1440": {
+          "bytes": 233542,
+          "sha256": "39f2bcdfdf7cd7f6a19f838fd21a3fcc46423de3915055315085f13697db6969"
+        }
+      }
+    },
+    "eocene-stenkul-swamp": {
+      "title": "Alligators in an Arctic swamp",
+      "place": "What is now Ellesmere Island, Canada",
+      "date": "About 53 million years ago",
+      "year": -53000000,
+      "alt": "An alligator lies among patches of open water and a wooded swamp.",
+      "caption": "Fossils from Ellesmere Island include alligators and plants that grew in the Eocene Arctic. The climate was warm enough for wetlands and forests despite months of winter darkness.",
+      "primaryPeriod": "geologic-eocene",
+      "source": {
+        "title": "Schubert and colleagues, Stenkul Fiord isotopes and the alligator and turtle fossils in the field section",
+        "url": "https://schubertlab.weebly.com/uploads/1/6/8/3/16833266/schubert_et_al_2012_geology.pdf"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 9436,
+          "sha256": "c1ea275219cf1802e21e2c52e823369c0895b020b137a695a995b33c5235b344"
+        },
+        "640": {
+          "bytes": 76742,
+          "sha256": "b6c7ab87ab125c1fcbd5df3aa1f6f2c62990a4fe3b4027269a643715128c3cca"
+        },
+        "1440": {
+          "bytes": 300840,
+          "sha256": "eaede13a6b4428867cc48ce178ff64fa0f9a9e12ab7b151881269d6e181a0c04"
+        }
+      }
+    },
+    "eocene-sage-creek-brontothere": {
+      "title": "Brontotheres on a wooded floodplain",
+      "place": "What is now the North American Great Plains",
+      "date": "About 37 million years ago",
+      "year": -37000000,
+      "alt": "A stocky brontothere stands among trees beside a shallow channel.",
+      "caption": "Brontotheres were large relatives of modern horses and rhinoceroses. Fossils in the Chadron deposits record animals living among streams and floodplain woodland late in the Eocene.",
+      "primaryPeriod": "geologic-eocene",
+      "source": {
+        "title": "Stoffer, USGS preliminary geology of Badlands National Park and Chadron chronology",
+        "url": "https://irma.nps.gov/DataStore/FileSource/Get/2206565?filename=Stoffer_2003_GeologyofBadlandsNationalParkAPreliminaryReport.pdf"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 8678,
+          "sha256": "edff3f4280a999f99c5a91c54a501415ae5edfcad7b087563c700632d2b43daf"
+        },
+        "640": {
+          "bytes": 76432,
+          "sha256": "aad1055a3ce175355197289f028c164213b50a41ffd07d3e801b7b70e2b99542"
+        },
+        "1440": {
+          "bytes": 341720,
+          "sha256": "829e60588db11bace1d0328f52ecfbe49b083da0fbb7b1d208913aabc8b019e7"
+        }
+      }
+    },
+    "pleistocene-pukaki-ice": {
+      "title": "Ice fills the Pukaki valley",
+      "place": "What is now the Pukaki basin, New Zealand",
+      "date": "About 20,300 years BP",
+      "year": -18351,
+      "alt": "Debris-covered ice flows out of a mountain valley toward braided meltwater streams.",
+      "caption": "Moraines around the Pukaki basin record the advance of a valley glacier about 20,000 years ago. The terminus filled part of the basin now occupied by Lake Pukaki.",
+      "primaryPeriod": "geologic-pleistocene",
+      "source": {
+        "title": "Doughty and colleagues, dated Pukaki moraine belts, including 20.27 ± 0.60 ka",
+        "url": "https://pubs.geoscienceworld.org/gsa/geology/article-abstract/43/5/407/131837/Mismatch-of-glacier-extent-and-summer-insolation"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7132,
+          "sha256": "e72ec832b4caa705af29ebc46f297f7ad0f1740cc57b45127dc5da7b03929250"
+        },
+        "640": {
+          "bytes": 67612,
+          "sha256": "db8b4550a22805502b431f08990e115ea12a1eb2978b1dd399e2c5b5417d1490"
+        },
+        "1440": {
+          "bytes": 354468,
+          "sha256": "443a953edacce2932b40b469358a582e4b74c388f08c07f09a67f222debee53c"
+        }
+      }
+    },
+    "pleistocene-mungo-lunette": {
+      "title": "A lake drying at the glacial maximum",
+      "place": "What is now Lake Mungo, Australia",
+      "date": "About 22,500 years BP",
+      "year": -20551,
+      "alt": "Wind blows sand along a dune above a mostly dry clay lake bed.",
+      "caption": "Sediments in the Willandra Lakes record widespread drying during the last glacial maximum. Wind shifted sand and clay from exposed lake beds into dunes.",
+      "primaryPeriod": "geologic-pleistocene",
+      "source": {
+        "title": "Willandra Lakes luminescence and radiocarbon reassessment, including Zanci Unit drying interval",
+        "url": "https://doi.org/10.1016/j.quageo.2025.101678"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 3698,
+          "sha256": "9a85cd7fdb93ebc4b86cfe8d9569fc8c89acde31c851a358825c7d2deb511f74"
+        },
+        "640": {
+          "bytes": 30886,
+          "sha256": "621b68ee97318455ee8c6ea3ceb80e753c86eec61e2318bbf57c80cfa5bd5c5a"
+        },
+        "1440": {
+          "bytes": 167220,
+          "sha256": "9b0d4008c647eb521f6f97728fbbd97148c3d6648451909d9e1176e43556b494"
+        }
+      }
+    },
+    "holocene-takarkori-wetland": {
+      "title": "Water in the central Sahara",
+      "place": "What is now the Tadrart Acacus, Libya",
+      "date": "About 8,500 years BP",
+      "year": -6551,
+      "alt": "Sedges and shallow water occupy a basin beneath a dry sandstone hillside.",
+      "caption": "Fish remains and pollen from Takarkori show that waterways and wetlands existed in parts of the central Sahara during the early Holocene.",
+      "primaryPeriod": "geologic-holocene",
+      "source": {
+        "title": "Van Neer and colleagues, Takarkori fish, Holocene hydrography and field map",
+        "url": "https://doi.org/10.1371/journal.pone.0228588"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6238,
+          "sha256": "0bec5237fb3aca72befbafa943a8403fbc53aa9bd123f02835259d2280495445"
+        },
+        "640": {
+          "bytes": 60546,
+          "sha256": "443170045a6dedfaf0e6284abf13bcc9f81db2c2230c5f4c93c505554fa3ff0d"
+        },
+        "1440": {
+          "bytes": 301612,
+          "sha256": "f820114e460b55bd1ff58b21165f127a954161977957c95c2dab88f6811fb4eb"
+        }
+      }
+    },
+    "holocene-one-tree-reef": {
+      "title": "A young reef in rising seas",
+      "place": "One Tree Reef, southern Great Barrier Reef",
+      "date": "About 6,500 years BP",
+      "year": -4551,
+      "alt": "Muted branching corals grow in shallow blue-green water over pale debris.",
+      "caption": "Cores from One Tree Reef show branching corals building a reef as sea level rose during the Holocene. Its shape and extent were different from those today.",
+      "primaryPeriod": "geologic-holocene",
+      "source": {
+        "title": "One Tree Reef core transects, coordinates and growth stages",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0037073819302088"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 9204,
+          "sha256": "6749f2f5cc8370cbb99e08acab2d49324d5dd20d6de6d3e828bbc8cca35648ca"
+        },
+        "640": {
+          "bytes": 77592,
+          "sha256": "3e76982251e54d000b29dd0f46d1392bdbe9466bdbfcbd32af84ad47acaacad8"
+        },
+        "1440": {
+          "bytes": 309692,
+          "sha256": "fca34503896f9b7afa5c3cca33199cf659207cc621f8343e6a7964d33fed20aa"
+        }
+      }
+    },
+    "little-ice-age-glacier-bay": {
+      "title": "Ice reaches Icy Strait",
+      "place": "Icy Strait, southeastern Alaska",
+      "date": "Around 1750 CE",
+      "year": 1750,
+      "alt": "Gray water and forested slopes frame a broad wall of glacial ice.",
+      "caption": "Around 1750, Glacier Bay’s advancing ice reached Icy Strait. Geological records and Huna Tlingit oral histories preserve different aspects of the glacier’s advance.",
+      "primaryPeriod": "climatic-little-ice-age",
+      "source": {
+        "title": "National Park Service, Glacier Bay glacial history and Lingít cultural memory",
+        "url": "https://www.nps.gov/glba/learn/nature/glacier-bay-s-glacial-history.htm"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 4322,
+          "sha256": "8d9c6c45728f916922467fc55290e5532ae44e92699055c3dc20f9e5d631bddb"
+        },
+        "640": {
+          "bytes": 36420,
+          "sha256": "918418562fbc59d3b31c7c6dbb366796b109670103910d2ac379358c3509f84e"
+        },
+        "1440": {
+          "bytes": 185452,
+          "sha256": "33af19be66bc69659f85307b4a69607d43ab29b88b855c96e1ac49568ad1b65a"
+        }
+      }
+    },
+    "little-ice-age-franz-josef": {
+      "title": "A glacier meets the rainforest",
+      "place": "Waiho Valley, New Zealand",
+      "date": "Around 1600 CE",
+      "year": 1590,
+      "alt": "A glacier ends above dark green forest and a field of gray moraine rubble.",
+      "caption": "Moraines and tree ages show that the Franz Josef Glacier reached a Little Ice Age maximum before about 1600. Temperate rainforest grew close to the ice in the lower valley.",
+      "primaryPeriod": "climatic-little-ice-age",
+      "source": {
+        "title": "McKinzey and colleagues, dated moraine chronology, survey map and glacier coordinates",
+        "url": "https://doi.org/10.1080/03014223.2004.9517774"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 8576,
+          "sha256": "e271a197e75128b1da9a22e69f5fbd6bb84bedac02bd544e623467402cbd9fee"
+        },
+        "640": {
+          "bytes": 87404,
+          "sha256": "a9b60275dfbc0e5e5535a8a1a2b33c3bc09d906ad991085be2b3bb8801b10de9"
+        },
+        "1440": {
+          "bytes": 451192,
+          "sha256": "b85bdd019dc04b08568b9c5949eaa1e6e9e0a931c9cbab808aff52e1c97ce65b"
+        }
+      }
+    },
+    "war-bronze-kadesh": {
+      "title": "In the camp by the Orontes",
+      "place": "Near Kadesh, in present-day Syria",
+      "date": "Around 1275 BCE",
+      "year": -1275,
+      "alt": "A camp worker carries a jar past canvas shelters, a cart, and a horse.",
+      "caption": "Ramesses II’s army met a Hittite force near Kadesh on the Orontes. Egyptian reliefs preserve details of the army’s camp, including tents, carts, and tethered horses. They record the campaign from the pharaoh’s point of view.",
+      "primaryPeriod": "archeological-bronze-age",
+      "source": {
+        "title": "University of Chicago, James Henry Breasted, The Battle of Kadesh and the camp reliefs",
+        "url": "https://storage.lib.uchicago.edu/pres/2008/pres2008-0334.pdf"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 8580,
+          "sha256": "bad7b0ef8965bca6f360f48b59ed01174266482ccf93af4cdc7fd73e85b6043f"
+        },
+        "640": {
+          "bytes": 68654,
+          "sha256": "0f0a61c94dc0b8fbc64695f2385a7a6541fc9cc535b3d4d960f7eebaf5754048"
+        },
+        "1440": {
+          "bytes": 293190,
+          "sha256": "1531290126b3b6c054c7c911c21fffe8dc6a0cf608e12194b1e1e90a4285b735"
+        }
+      }
+    },
+    "war-4bce-trapezus": {
+      "title": "Barley meal after the march",
+      "place": "Outside Trapezus, present-day Trabzon, Türkiye",
+      "date": "400 BCE",
+      "year": -400,
+      "alt": "Two people pass a sack between them as other travelers wait on the coast.",
+      "caption": "After Cyrus’s campaign failed, Greek mercenaries marched through Anatolia to the Black Sea. Xenophon recalled that the people of Trapezus supplied a market and brought barley meal, wine, and cattle.",
+      "primaryPeriod": "4th-century-bce",
+      "source": {
+        "title": "Xenophon, Anabasis 4.8.22–24, Trapezus and the supplies",
+        "url": "https://scriptura.si/works/xenophon-anabasis/10/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 8266,
+          "sha256": "587eafc4471fe1e477b1ab1f0c11f753ef0d4383c4572136590aa386751e7aa1"
+        },
+        "640": {
+          "bytes": 61734,
+          "sha256": "b48935a9d7bf251f179d45b5fd946cf89303e7af07d9bfe0337dba89b88c899a"
+        },
+        "1440": {
+          "bytes": 287458,
+          "sha256": "82876564d2f6497b1ffa34732df719d5a1b4cdd6849d6aca066c5ddf1885a84c"
+        }
+      }
+    },
+    "war-1c-jerusalem": {
+      "title": "A lane in besieged Jerusalem",
+      "place": "Lower Jerusalem",
+      "date": "70 CE",
+      "year": 70,
+      "alt": "A woman holding a basket pauses by a shutter in a narrow stone lane.",
+      "caption": "When Roman forces besieged Jerusalem, hunger spread inside the city. Josephus described residents searching for food behind the walls. Excavations in lower Jerusalem have also found evidence of the fighting on the streets.",
+      "primaryPeriod": "1st-century",
+      "source": {
+        "title": "Tufts Perseus, Josephus, The Jewish War, Book 6, including the siege famine",
+        "url": "https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0526.tlg004.perseus-eng2:6/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7680,
+          "sha256": "c0c6bbd767443657cc0592db7962f990a5c77a6ee1419f40b0c44c01e4172ca3"
+        },
+        "640": {
+          "bytes": 65120,
+          "sha256": "15c83599f03304f4e1c0616c7c3b840f66c0e6f674dca1dddc9c436f68865a6e"
+        },
+        "1440": {
+          "bytes": 325842,
+          "sha256": "639a4e105bd671f072ce408823f441429fdde68abd7e9ae407a4422e3bbd9864"
+        }
+      }
+    },
+    "war-2c-dacia": {
+      "title": "At the end of an uphill march",
+      "place": "Orăștie Mountains, present-day Romania",
+      "date": "106 CE",
+      "year": 106,
+      "alt": "A tired man rests a bundle on the ground while companions unload a mule.",
+      "caption": "Trajan’s forces reached the uplands around the Dacian capital in the second Dacian war. Archaeologists have identified temporary Roman military camps on surrounding ridges. The surviving earthworks locate the advance through the mountains.",
+      "primaryPeriod": "2nd-century",
+      "source": {
+        "title": "Fonte et al., GIS Analysis and Spatial Networking Patterns in Upland Ancient Warfare",
+        "url": "https://www.mdpi.com/2076-3263/11/1/17"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6154,
+          "sha256": "18c90e6087046bc9e57f3f9998547986b03c50a7a8673d19181be7e7e80c9b82"
+        },
+        "640": {
+          "bytes": 47786,
+          "sha256": "3be2175ee2e2ae56d2650468af29b9908484a7d2abb62eecc0048675f31353df"
+        },
+        "1440": {
+          "bytes": 221948,
+          "sha256": "8c51b48da18e06bb19ab44bf2912c0657015ede2790572f51ad6ef9e35d28d49"
+        }
+      }
+    },
+    "war-4c-coche": {
+      "title": "A halt near the Tigris",
+      "place": "Near Coche, on the Tigris in present-day Iraq",
+      "date": "363 CE",
+      "year": 363,
+      "alt": "A thirsty man steadies a clay cup as a companion bends to help pour.",
+      "caption": "Ammianus Marcellinus served in Julian’s campaign against Sasanian Persia. He recalled a halt near Coche where the army rested and replenished its water and food before moving on toward Ctesiphon.",
+      "primaryPeriod": "4th-century",
+      "source": {
+        "title": "Ammianus Marcellinus, Roman History 24.5.3, the rest near Coche",
+        "url": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Ammian/24%2A.html"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7342,
+          "sha256": "073743321d5ee72b57d461b7de97c2baff9caca4fd208a932fcb11bc5f919a98"
+        },
+        "640": {
+          "bytes": 52626,
+          "sha256": "066fc3136fa8a9e0c02ba775f18bc4ec16a2db0f039ac6e69318126cef8f5096"
+        },
+        "1440": {
+          "bytes": 246402,
+          "sha256": "420458da2ef6736b88c87ee4eb4552d878cae3948c7835f6c7d669de7e969e76"
+        }
+      }
+    },
+    "war-6c-rome": {
+      "title": "Milling grain on the Tiber",
+      "place": "Tiber River, Rome",
+      "date": "537 CE",
+      "year": 537,
+      "alt": "People handle grain sacks on the edge of a boat beside a river mill.",
+      "caption": "During the Gothic siege of Rome, the besiegers cut the aqueducts that powered the city's mills. Procopius describes how boats and the current of the Tiber kept some of the grain mills working.",
+      "primaryPeriod": "6th-century",
+      "source": {
+        "title": "Procopius, Wars 5.19, the water supply and boat mills during the siege",
+        "url": "https://adfonteslibrary.org/byz-procopius-wars-2"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7660,
+          "sha256": "0b3f369a80f10a2eb99cb362ac4c5d8e5255cc302a82fa2a9c3e49d51cacdca3"
+        },
+        "640": {
+          "bytes": 63742,
+          "sha256": "a78f14473ac750d6e15419049cdf99b6f9ca9463b68ab7b37f3b618c9760b980"
+        },
+        "1440": {
+          "bytes": 322272,
+          "sha256": "a4ca42d3a2957515c74d434f6de659543af6c19b3a7a677587f214c0781fc1b1"
+        }
+      }
+    },
+    "war-8c-changan": {
+      "title": "Spring in occupied Chang’an",
+      "place": "Chang’an, present-day Xi’an, China",
+      "date": "Spring 757 CE",
+      "year": 757,
+      "alt": "People wait near an earthen wall on a damp street in occupied Chang’an.",
+      "caption": "While rebel forces held the Tang capital, the poet Du Fu wrote about spring growth, war, and his longing for news of his family. His poem records the view of a civilian trapped in the occupied city.",
+      "primaryPeriod": "8th-century",
+      "source": {
+        "title": "Columbia University Asia for Educators, Du Fu’s Spring Gaze and the An Lushan rebellion",
+        "url": "https://www-1.gsb.columbia.edu/special/china_600ce_dufu.htm"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 8650,
+          "sha256": "e709743bded29e357332740a9f7e0a1348aa05e05692d35209ed93abc990f958"
+        },
+        "640": {
+          "bytes": 72170,
+          "sha256": "76407c5f356e561bebac3e2f2c6fab712376c81e8e82af66592f26a00f11f5d2"
+        },
+        "1440": {
+          "bytes": 325974,
+          "sha256": "8762f805196dda1c725e82a5f02161f14f255ec00ed81ebdeaa66d38d19cf407"
+        }
+      }
+    },
+    "war-9c-paris": {
+      "title": "Waiting beside the Seine",
+      "place": "Île de la Cité, Paris",
+      "date": "November 885 CE",
+      "year": 885,
+      "alt": "A man stands near damp timber buildings looking upstream along a gray river.",
+      "caption": "The monk Abbo witnessed the Viking siege of Paris. His poem describes boats in the Seine and the defenders holding the bridges that linked their island city to the banks.",
+      "primaryPeriod": "9th-century",
+      "source": {
+        "title": "Bibliothèque nationale de France, Abbo’s poem of the siege of Paris, Latin 13833",
+        "url": "https://gallica.bnf.fr/ark:/12148/btv1b9067841t"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6482,
+          "sha256": "95a08833b702ef65ebc62445133a83001569d7c270b5eefc35ce8fd388e34411"
+        },
+        "640": {
+          "bytes": 52598,
+          "sha256": "9422c3006d02b6071caa3be7333d1e360c75714e9b8b9c29f224d53bd2297861"
+        },
+        "1440": {
+          "bytes": 243940,
+          "sha256": "1105b8215bb9a3f8fb39cf1bf6e79f5c60cd8b8d66edbce0d18092a0f62e6808"
+        }
+      }
+    },
+    "war-10c-maldon": {
+      "title": "Waiting for the tide to fall",
+      "place": "Blackwater Estuary near Maldon, England",
+      "date": "August 991 CE",
+      "year": 991,
+      "alt": "A man waits on tidal mud as other figures gather near the crossing.",
+      "caption": "An Old English poem describes East Saxons and a Viking force facing each other across a tidal channel. Heritage researchers identify the crossing by Northey Island as the probable setting.",
+      "primaryPeriod": "10th-century",
+      "source": {
+        "title": "National Trust, The Battle of Maldon and probable crossing site, including the Old English poem",
+        "url": "https://heritagerecords.nationaltrust.org.uk/HBSMR/MonRecord.aspx?skin=printerfriendly&uid=MNA108882"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 5424,
+          "sha256": "1268163eeb4497417fc22b4dd8413626c457948861056c59b6cd5186dd36927f"
+        },
+        "640": {
+          "bytes": 45764,
+          "sha256": "1b3e05b7223af6348fa492078deedda420002602857f438901ac31244bdc4c50"
+        },
+        "1440": {
+          "bytes": 227628,
+          "sha256": "4898527976b024c82472d17a6679a7885c35ea57c123b447a93a51dc2b257891"
+        }
+      }
+    },
+    "war-12c-hattin": {
+      "title": "Thirst on the slopes of Hattin",
+      "place": "Lower Galilee, near the Horns of Hattin",
+      "date": "July 1187 CE",
+      "year": 1187,
+      "alt": "Men stop amid dust and dry grass in the glare on a rocky slope.",
+      "caption": "At Hattin, Saladin’s army confronted the forces of the Kingdom of Jerusalem. A near-contemporary Frankish account describes men and horses struggling with heat and thirst during the fighting.",
+      "primaryPeriod": "12th-century",
+      "source": {
+        "title": "Fordham Medieval Sourcebook, Ernoul’s account of the Battle of Hattin",
+        "url": "https://sourcebooks.fordham.edu/source/1187ernoul.asp"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7540,
+          "sha256": "d38c06e9f42ebdae12a96f7a82b3c6fdb6b7845d802851d5edd927761eb554f8"
+        },
+        "640": {
+          "bytes": 57994,
+          "sha256": "5ec35ff63e6475daa4202969bdedf3998252dd1f9f5a1df3383b23de44909604"
+        },
+        "1440": {
+          "bytes": 254392,
+          "sha256": "6baf5f36971a27e6c0881761c2f3cd07678a903dfea7b617dff0267aad93ae5a"
+        }
+      }
+    },
+    "war-13c-hakata": {
+      "title": "Watching the bay at Hakata",
+      "place": "Hakata Bay, Kyushu, Japan",
+      "date": "1281 CE",
+      "year": 1281,
+      "alt": "People stand near a stone shoreline wall watching boats out on the water.",
+      "caption": "Japanese defenders waited at hastily built coastal walls during the second Mongol-led invasion. Takezaki Suenaga, who fought in both invasions, commissioned illustrated scrolls that show the walls, horses, and armor.",
+      "primaryPeriod": "13th-century",
+      "source": {
+        "title": "Princeton University, Scrolls of the Mongol Invasions of Japan, commissioned by Takezaki Suenaga",
+        "url": "https://digital.princeton.edu/mongol-invasions/?a=scrolls"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 4638,
+          "sha256": "cd10c8960084f413c220db69cfaa56ff477319e432f9b3bd5f22e53e4afb0609"
+        },
+        "640": {
+          "bytes": 35536,
+          "sha256": "038b6c1ead01a96963b3b61a383e4ecda9a89ded3845fd770307498c0e0b5d78"
+        },
+        "1440": {
+          "bytes": 163006,
+          "sha256": "613d62cae2c2bc1cf291a32a96542a22b4f5b9b02bfce4e46e5afb2ecf0cddf2"
+        }
+      }
+    },
+    "war-15c-constantinople": {
+      "title": "Before daybreak in the Golden Horn",
+      "place": "Constantinople, present-day Istanbul, Türkiye",
+      "date": "May 21, 1453",
+      "year": 1453,
+      "alt": "Sailors wait in the dark beside ropes and weathered timber.",
+      "caption": "The Venetian ship’s physician Nicolò Barbaro wrote that on May 21, ships approached the harbor before sunrise. Sailors waited aboard as alarm bells rang across besieged Constantinople.",
+      "primaryPeriod": "15th-century",
+      "source": {
+        "title": "Nicolò Barbaro, Diary of the Siege of Constantinople, May 21 entry, translated by John Melville-Jones",
+        "url": "https://deremilitari.org/2016/08/the-siege-of-constantinople-in-1453-according-to-nicolo-barbaro/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 4704,
+          "sha256": "9588ef0221426a74813c1c7fc3a5891bc5661e2816e28f5f45757951aa4e4649"
+        },
+        "640": {
+          "bytes": 30926,
+          "sha256": "7fed7774a2b2dad3187c6e0602e9b8f6b3961fb5f63f4fe6ce4964fa21b0ba7b"
+        },
+        "1440": {
+          "bytes": 136058,
+          "sha256": "484d94c7862bbea16a218debb715cc00324a6bce45cb5cc654abfb2baa77efca"
+        }
+      }
+    },
+    "war-17c-magdeburg": {
+      "title": "As smoke came down the street",
+      "place": "Magdeburg, present-day Germany",
+      "date": "May 20, 1631",
+      "year": 1631,
+      "alt": "People shelter in a doorway as smoke drifts down a street.",
+      "caption": "Imperial and Catholic League forces stormed Magdeburg during the Thirty Years’ War. Otto von Guericke witnessed the sack and described how wind drove the fire through the city.",
+      "primaryPeriod": "17th-century",
+      "source": {
+        "title": "German Historical Institute, Otto von Guericke’s eyewitness account of the Sack of Magdeburg",
+        "url": "https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/a-local-apocalypse-the-sack-of-magdeburg-1631"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 5222,
+          "sha256": "74b0e777bbb20b95443ff70609f1912ffa8aa792cdcb18e24c2b5b6ff0063b81"
+        },
+        "640": {
+          "bytes": 39448,
+          "sha256": "5a4ceadf3257a8c3a3b72483a75bcf2e5efecaccc61d593f27e4dcf79ae85f49"
+        },
+        "1440": {
+          "bytes": 208098,
+          "sha256": "e64f3bfd57b6ebc9100b535c1113ed5ac07012e897264cabfad05726f7ab69f7"
+        }
+      }
+    },
+    "war-18c-quebec": {
+      "title": "A refuge at Québec’s general hospital",
+      "place": "Hôpital-Général de Québec, New France",
+      "date": "September 1759",
+      "year": 1759,
+      "alt": "People crowd into a plain room marked by the disruption of a siege.",
+      "caption": "During the British siege of Québec, civilians fled bombardment to the general hospital. The Augustinian sisters cared for them there and treated wounded people from both armies.",
+      "primaryPeriod": "18th-century",
+      "source": {
+        "title": "City of Québec, the Augustinian Sisters and the hospital’s role during the 1759 siege",
+        "url": "https://www.ville.quebec.qc.ca/en/citoyens/patrimoine/quartiers/saint_roch/interet/hopital_general_et_le_monastere_des_augustines.aspx"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 5548,
+          "sha256": "4e5568ce69aa2a741aa77cea90acb5d7a4881c78d24de28a917b371a7c26acda"
+        },
+        "640": {
+          "bytes": 39774,
+          "sha256": "f2bad1d9c0ccca0eb4c8013693168280f7a36cb41c04a5b803778657e040535b"
+        },
+        "1440": {
+          "bytes": 179964,
+          "sha256": "b66ab9b0cf2a5c0b15cb4c558e9a5e6d582b5ac99b5929e34dc3fdf93430a1f5"
+        }
+      }
+    },
+    "war-19c-balaklava": {
+      "title": "Cargo on Balaklava’s waterfront",
+      "place": "Balaklava Harbor, Crimea",
+      "date": "1855",
+      "year": 1855,
+      "alt": "Workers handle supplies beside boats on a busy military waterfront.",
+      "caption": "Balaklava served as a British supply port during the Crimean War. Roger Fenton’s photographs show the crowded harbor and the people who kept the army supplied.",
+      "primaryPeriod": "19th-century",
+      "source": {
+        "title": "Royal Collection Trust, Roger Fenton’s 1855 photograph of Balaklava looking seaward",
+        "url": "https://www.rct.uk/collection/2500491/balaklava-looking-seawards-the-commandants-house-in-the-foreground"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 8434,
+          "sha256": "2eb30ef10cbeb051d423b520ebabc44832e3b68390fd82b1ea0dc8f1e8cfaae6"
+        },
+        "640": {
+          "bytes": 71634,
+          "sha256": "88af94784d3f69f23e43fb1917086acd68254765b84a18337c232166543931b6"
+        },
+        "1440": {
+          "bytes": 344988,
+          "sha256": "a3f823b2416c5772efe89469c963c122e26f1c364a3345f72596214fa3b7642a"
+        }
+      }
+    },
+    "war-20c-aldwych": {
+      "title": "Waiting underground during the Blitz",
+      "place": "Aldwych Underground station, London",
+      "date": "Autumn 1940",
+      "year": 1940,
+      "alt": "People huddle with bedding and bags on a dim Underground platform.",
+      "caption": "London closed Aldwych station to trains and opened its tunnels as a public air-raid shelter. Families spent hours underground during the Blitz, trying to rest as the bombing continued above.",
+      "primaryPeriod": "20th-century",
+      "source": {
+        "title": "Transport for London Corporate Archives, Aldwych station research guide",
+        "url": "https://tfl.gov.uk/cdn/static/cms/documents/research-guide-no-37-aldwych-station.pdf"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 5050,
+          "sha256": "77ff2e33767c8d9f927d1a22563b8321eb74ffdcbe295b50d8a8f69e4f2e8b42"
+        },
+        "640": {
+          "bytes": 34312,
+          "sha256": "64c6d4f4409a01487e66928775ed58197b11bbbcb7dc65a61a4e2c42054c768d"
+        },
+        "1440": {
+          "bytes": 148756,
+          "sha256": "9cfd92bf852f1b3aa7d75c4ae97dab5467ff8798f175725a30a13133528d782c"
+        }
+      }
+    },
+    "war-contemporary-sarajevo": {
+      "title": "Waiting for water in Sarajevo",
+      "place": "Sarajevo Brewery, Sarajevo, Bosnia and Herzegovina",
+      "date": "January 1993",
+      "year": 1993,
+      "alt": "People queue with plastic containers for water in a battered urban street.",
+      "caption": "During the siege of Sarajevo, residents queued with canisters for water at the brewery. Oral histories describe the long waits, the cold, and the danger of shelling at the water point.",
+      "primaryPeriod": "anthropologic-contemporary-modern-period",
+      "source": {
+        "title": "FAMA Collection, Sarajevo siege oral histories, Mapping a Besieged City: Brewery",
+        "url": "https://famacollection.org/sarajevo/mapping-a-besieged-city-e/ktmsa-4-2"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7276,
+          "sha256": "64fed7a9433d8984f5a17e2e50ef5f4c61ec635582514c770ea9aae344bf2ea3"
+        },
+        "640": {
+          "bytes": 46310,
+          "sha256": "4a05d08f74dfad21c91642ade2f38c4b533e2ec11b6979f685bd37d34b14fa6c"
+        },
+        "1440": {
+          "bytes": 176084,
+          "sha256": "1a9cacfd5bab0fb96d2b9b533af71d707863c11b1f87f7be39594dcb41269351"
+        }
+      }
+    },
+    "life-4bce-pnyx": {
+      "primaryPeriod": "4th-century-bce",
+      "year": -350,
+      "date": "About 350 BCE",
+      "title": "Listening on the Pnyx",
+      "place": "Athens, Greece",
+      "alt": "Men sit and stand on bare sloping ground, facing a speaker below the crest.",
+      "caption": "The Athenian Assembly met on the Pnyx to debate and vote. Excavations found successive arrangements of the meeting place. The shape and size of this gathering are reconstructed.",
+      "source": {
+        "title": "American School of Classical Studies at Athens, Pnyx excavations",
+        "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/148378.pdf"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 9240,
+          "sha256": "192aa97f756319a7e4cf34f574ea0518fe1f7272e7071fd44aa2b99b34c551b3"
+        },
+        "640": {
+          "bytes": 75936,
+          "sha256": "e5ad6a7ac726670bde18a7be1d52d1f2e3bef96f7edcc7ddc42735f72e758077"
+        },
+        "1440": {
+          "bytes": 374224,
+          "sha256": "bd1843a266fa80b1d64ceb3bd07aafce91e8709518865c4f77d4ea0964218f76"
+        }
+      }
+    },
+    "life-1c-xuanquan": {
+      "primaryPeriod": "1st-century",
+      "year": 50,
+      "date": "About 50 CE",
+      "title": "At a Han relay station",
+      "place": "Xuanquan, in present-day Gansu, China",
+      "alt": "A horse is led through an earthen compound while a clerk works with narrow wooden slips.",
+      "caption": "Wooden slips excavated at the Xuanquan relay station record travelers, supplies, and individual horses. The station provided lodging and changed mounts on a route near Dunhuang.",
+      "source": {
+        "title": "Early China, Han administrative documents from Xuanquan",
+        "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/666B24929C9CE263A990C86B493700CE/S0362502824000075a.pdf/calm-at-the-carriage-kills-bandits-protects-the-stables-unique-horse-names-in-excavated-han-administrative-documents-from-xuanquan.pdf"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 5452,
+          "sha256": "2de36ca73e11c5fcf3a340c6391479a7f08c2c88d6f6856ebb427cf0fa24df34"
+        },
+        "640": {
+          "bytes": 48732,
+          "sha256": "07d8006dce462caa5fe25f5d8a3109f3a3648920f9bef7cf444e5e633d83e9d5"
+        },
+        "1440": {
+          "bytes": 249694,
+          "sha256": "6a5527e6b6899ad6e303f4eebc985b9412591b6e30ba1707df3bdc7e16975f5d"
+        }
+      }
+    },
+    "life-2c-ostia": {
+      "primaryPeriod": "2nd-century",
+      "year": 175,
+      "date": "About 175 CE",
+      "title": "Grain at Ostia",
+      "place": "Ostia, Roman Italy",
+      "alt": "Workers carry rough sacks into a porticoed brick-and-tufa courtyard.",
+      "caption": "Ostia’s Grandi Horrea held grain near the port. Storage rooms were arranged around a colonnaded court. Terracotta figures from the site show the port workers who handled sacks.",
+      "source": {
+        "title": "Ostia Antica Archaeological Park, Grandi Horrea",
+        "url": "https://ostiaantica.cultura.gov.it/en/educational-panels-and-maps/larea-del-teatro/grandi-horrea/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7464,
+          "sha256": "c9a288843c877153268176f7abd7d3dd6e770d697be4880f09d5bad56f9f9cb4"
+        },
+        "640": {
+          "bytes": 70918,
+          "sha256": "8659dfc007d1919c3ab7ff4fe7737185fb15d187b5cbef50dd89317689ba5458"
+        },
+        "1440": {
+          "bytes": 388708,
+          "sha256": "11530b05b36ac4bc7eb37b8c589fe9fb3d108fb8281710102a741643b515b2ab"
+        }
+      }
+    },
+    "life-4c-lateran": {
+      "primaryPeriod": "4th-century",
+      "year": 330,
+      "date": "About 330 CE",
+      "title": "Inside the first Lateran basilica",
+      "place": "Rome, Roman Empire",
+      "alt": "Daylight from high windows falls across the columns and stone floor of a basilica.",
+      "caption": "The first Lateran basilica went up during Constantine’s reign. Excavations below it trace the earlier military complex and buildings that occupied the site.",
+      "source": {
+        "title": "Vatican Museums, Excavations of St. John Lateran",
+        "url": "https://www.museivaticani.va/content/museivaticani/en/patrimonio-naturale-archeologico/aree-archeologiche/scavi-di-s--giovanni-in-laterano.html"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 5570,
+          "sha256": "0ba8605d9eab7f48425848f4d7a53f50a3023f466bd5d96e8b429b5336ecbf90"
+        },
+        "640": {
+          "bytes": 44976,
+          "sha256": "cf5b74714eee9200b76644bbeafc4c23b21194bead0ee5775e4ed128f8d60f90"
+        },
+        "1440": {
+          "bytes": 240798,
+          "sha256": "f781e0952fe573012b2f00593ab1d6dee0296786afd311b9c0d24ca7f619a6e4"
+        }
+      }
+    },
+    "life-6c-hagia": {
+      "primaryPeriod": "6th-century",
+      "year": 537,
+      "date": "537 CE",
+      "title": "Light under the new dome",
+      "place": "Constantinople, Byzantine Empire",
+      "alt": "High windows cast light across the newly finished church and its colored marble columns.",
+      "caption": "Justinian’s new Hagia Sophia opened in 537. Its first dome was lower than today’s and collapsed in 558. The rebuilt dome and later additions changed the building seen today.",
+      "source": {
+        "title": "UNESCO, Historic Areas of Istanbul",
+        "url": "https://whc.unesco.org/en/list/356/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 5460,
+          "sha256": "cd251f41810f85e061d3ff3c866edba93cc4925603a0eeb642230599dc311d69"
+        },
+        "640": {
+          "bytes": 42428,
+          "sha256": "43967c1193bdf27b9665fef5c8b6125da7c0639294f5d8f5799adc464c68511f"
+        },
+        "1440": {
+          "bytes": 226926,
+          "sha256": "c6ae511937c30c97c19478aab891cb0668066d4c89fcda92fc1461bd1b734637"
+        }
+      }
+    },
+    "life-8c-nara": {
+      "primaryPeriod": "8th-century",
+      "year": 749,
+      "date": "749 CE",
+      "title": "After the bronze casting",
+      "place": "Nara, Japan",
+      "alt": "Workers look up from timber scaffolding beside an immense bronze figure.",
+      "caption": "The colossal bronze Buddha at Tōdai-ji was cast in stages and completed in 749. The hall and the consecration followed. Several parts of the sculpture visible today are later replacements.",
+      "source": {
+        "title": "Tōdai-ji, History of the temple in the eighth century",
+        "url": "https://www.todaiji.or.jp/en/history/narajidai/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 8158,
+          "sha256": "0f6658a59c1f0fa8d3bddfd7b42eafcbaa110359addff0208b445f51cd87875f"
+        },
+        "640": {
+          "bytes": 62372,
+          "sha256": "794e4117e72f42177950c925c04db1165862174566a59ba409e0e55c3785466d"
+        },
+        "1440": {
+          "bytes": 315916,
+          "sha256": "a0b61c14cda771487f38dbbe12c69505cecd3ad839aa443f7d27c3b02f13f35a"
+        }
+      }
+    },
+    "life-9c-folio": {
+      "primaryPeriod": "9th-century",
+      "year": 850,
+      "date": "About 850",
+      "title": "In a book workshop",
+      "place": "Abbasid lands",
+      "alt": "A scribe works on a wide parchment sheet beside a shallow inkwell.",
+      "caption": "Early Abbasid Qur’an manuscripts were often written on parchment in a carefully spaced angular script. This room and the scribe’s working arrangements are interpretive.",
+      "source": {
+        "title": "Smithsonian National Museum of Asian Art, Ninth-century Qur’an folio F1937.11",
+        "url": "https://asia-archive.si.edu/object/F1937.11/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 4982,
+          "sha256": "27bd7670c8e78f7d0996396637c2412adee92096c4055923559b3f068ca7f667"
+        },
+        "640": {
+          "bytes": 38344,
+          "sha256": "c406c36984e5cede8a2c8933ebee57b6b6c12084ecacd54a0bb83fb0da0ee512"
+        },
+        "1440": {
+          "bytes": 216308,
+          "sha256": "542b891522e005072fc43fdd576b4468840cb63cc1794e8a6229a394b84ccffa"
+        }
+      }
+    },
+    "life-10c-azahara": {
+      "primaryPeriod": "10th-century",
+      "year": 960,
+      "date": "About 960",
+      "title": "Cutting stone for a palace",
+      "place": "Madinat al-Zahra, near Córdoba",
+      "alt": "A stoneworker crouches beside a patterned panel in the shade of a horseshoe arch.",
+      "caption": "The caliphs of Córdoba built Madinat al-Zahra in the tenth century. Its walls and halls preserve finely carved stone panels with vegetal decoration.",
+      "source": {
+        "title": "UNESCO, Caliphate City of Medina Azahara nomination",
+        "url": "https://whc.unesco.org/en/documents/160487"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7490,
+          "sha256": "bbfde654cb2ec85a750d6419c3e2e90c104c911b9b361ea5b088fb03beba0730"
+        },
+        "640": {
+          "bytes": 64892,
+          "sha256": "f945bd4abdde9dfb5f6af1ad3b75045fba50f075102cdfc4cb831e5f28fda990"
+        },
+        "1440": {
+          "bytes": 334360,
+          "sha256": "5c313fafe702eb2e86da048e8d4e941fcb6ba40eeeafcc6756762b0ad169f291"
+        }
+      }
+    },
+    "life-12c-angkor-stone": {
+      "primaryPeriod": "12th-century",
+      "year": 1140,
+      "date": "About 1140",
+      "title": "Carving Angkor Wat",
+      "place": "Angkor, Khmer Empire",
+      "alt": "Carvers work on a sandstone wall next to a length of finished shallow relief.",
+      "caption": "Angkor Wat was built under Suryavarman II. Its sandstone galleries carry long carved scenes. The sequence of work and individual carvers are reconstructed.",
+      "source": {
+        "title": "APSARA National Authority, Angkor Wat",
+        "url": "https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7178,
+          "sha256": "2d032592da2256b4f10b9f1271ac6547637721ec252dc3b2d98f03c04bc7b59c"
+        },
+        "640": {
+          "bytes": 49872,
+          "sha256": "4c67846d7f2e5c6d88c50560dc0c4483f42dabe3919a38ffbdc69a67c77856c0"
+        },
+        "1440": {
+          "bytes": 217782,
+          "sha256": "09ac449fed9dba0e0d88a4d21811ee3b698856de58b71284b0900f69807330df"
+        }
+      }
+    },
+    "life-13c-murano": {
+      "primaryPeriod": "13th-century",
+      "year": 1296,
+      "date": "About 1296",
+      "title": "By a Murano glass furnace",
+      "place": "Murano, Republic of Venice",
+      "alt": "A glassworker holds a long pipe beside a furnace in a brick workshop.",
+      "caption": "The Venetian Republic ordered glass furnaces moved to Murano in 1291. Early Murano glassworkers made vessels for local and overseas markets.",
+      "source": {
+        "title": "Murano Glass Museum, Rooms 1 and 2",
+        "url": "https://museovetro.visitmuve.it/wp-content/uploads/2020/09/SCHEDE-DI-SALA-Museo-del-Vetro-ENG-OK.pdf"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 4842,
+          "sha256": "e53617a3ec6512644365270b9b40c87f77083fca8b28e36942375bd0b89866ce"
+        },
+        "640": {
+          "bytes": 32592,
+          "sha256": "ae8aa05323153043a8ae2e649d8101fbc58e8813d2678527709d81a0861d16d8"
+        },
+        "1440": {
+          "bytes": 148072,
+          "sha256": "1067ed719c758e65e58f68670bf711b3f66dccd2e12eb08eec1b18dfaa3849ce"
+        }
+      }
+    },
+    "life-15c-mainz": {
+      "primaryPeriod": "15th-century",
+      "year": 1455,
+      "date": "About 1455",
+      "title": "A page from the press",
+      "place": "Mainz, Holy Roman Empire",
+      "alt": "A printer lifts a sheet beside a wooden screw press and shallow cases of metal type.",
+      "caption": "Gutenberg and his associates printed their Bible in Mainz around 1455. Movable metal type made it possible to compose and reuse individual letters.",
+      "source": {
+        "title": "City of Mainz, Gutenberg and his time",
+        "url": "https://www.gutenberg.de/en/microsite/gutenberg/zeit/zeitleiste_gutenberg"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7082,
+          "sha256": "0f3f7f7a1f283a98a8b26c0e60be83f1edd1f169145c1fc94a6642e39de88598"
+        },
+        "640": {
+          "bytes": 48844,
+          "sha256": "4db2d86c7cb6d44606e7830f17c97d9bf83d660d7ee536c58bea552bdc5e6862"
+        },
+        "1440": {
+          "bytes": 221178,
+          "sha256": "a5db6585566a7cda43c4c782bcec2910f1b4e473cbb78185623dcce1ea60251d"
+        }
+      }
+    },
+    "life-17c-padua": {
+      "primaryPeriod": "17th-century",
+      "year": 1610,
+      "date": "1610",
+      "title": "A telescope at the window",
+      "place": "Padua, Republic of Venice",
+      "alt": "A narrow telescope points up from a plain window toward the night sky.",
+      "caption": "While teaching in Padua, Galileo turned a small refracting telescope on the sky. In 1610 he published observations of the Moon’s uneven surface and four objects orbiting Jupiter.",
+      "source": {
+        "title": "Museo Galileo, Sidereus Nuncius",
+        "url": "https://www2.museogalileo.it/en/library-and-research-institute/projects/meet-galileo/38-works/464-sidereus-nuncius-the-starry-messenger-1610.html"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 2442,
+          "sha256": "146b0dd8efa9d5bbe95a7b9c3a49c99d204b0de0f04b1da8dc3c5e12bd032df7"
+        },
+        "640": {
+          "bytes": 17836,
+          "sha256": "1fc90e7ad45b90cf6ba0d01b08f2a629e929f8d6c9cfa1bd3c6c09889e8af22f"
+        },
+        "1440": {
+          "bytes": 89818,
+          "sha256": "5b4e5ae5aef4deb4175e5047c1684968356ea61b74a237f037e2ac96f4617edc"
+        }
+      }
+    },
+    "life-18c-jaipur": {
+      "primaryPeriod": "18th-century",
+      "year": 1734,
+      "date": "About 1734",
+      "title": "Measuring the morning shadow",
+      "place": "Jaipur, Rajputana",
+      "alt": "An observer kneels near the masonry scale of a large sunlit instrument.",
+      "caption": "Jai Singh II built the Jaipur observatory in the early eighteenth century. Its large masonry instruments allowed observers to measure the apparent motion of the Sun and other celestial objects.",
+      "source": {
+        "title": "UNESCO, The Jantar Mantar, Jaipur",
+        "url": "https://whc.unesco.org/en/list/1338/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 4834,
+          "sha256": "5427fe98bb909059ad67c416ebd878226ac282d7cfd2d8aca9b3403fcc75ec64"
+        },
+        "640": {
+          "bytes": 38356,
+          "sha256": "d3da09fff95f1484e53b254175608c3d16d0e250a21dacad5e3022d3f99b03d7"
+        },
+        "1440": {
+          "bytes": 198986,
+          "sha256": "2003038d6cd7862baa61ceb72bfea1287817fa1ae0c6e29e6cf8cb50c062850a"
+        }
+      }
+    },
+    "life-19c-valentia": {
+      "primaryPeriod": "19th-century",
+      "year": 1858,
+      "date": "1858",
+      "title": "The cable comes ashore",
+      "place": "Valentia Island, Ireland",
+      "alt": "Workers guide a heavy dark cable from the water toward the rocky bank.",
+      "caption": "The first transatlantic cable reached Valentia Island in 1858, linking Ireland and Newfoundland. It carried messages for only a few weeks before failing.",
+      "source": {
+        "title": "Library of Congress, Laying the Atlantic Cable, Valentia Bay",
+        "url": "https://www.loc.gov/item/93504720/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6950,
+          "sha256": "1c7696a0b9f721b2523888d1f41ea593cc3070c9d5237688d93e3ef9d1baa0d4"
+        },
+        "640": {
+          "bytes": 55958,
+          "sha256": "a5ad4ad6254c4fb907dbafec27f2f02e0e64edb5caace7a624ed58612df20ef6"
+        },
+        "1440": {
+          "bytes": 272802,
+          "sha256": "bef23e7dd62a43b7e46e95bbc4d6e1677f1d778feb34155a7d582c0857e3ff0c"
+        }
+      }
+    },
+    "war-20c-pozieres": {
+      "primaryPeriod": "20th-century",
+      "year": 1916,
+      "date": "August 1916",
+      "title": "In the trench at Pozières",
+      "place": "Pozières, Somme, France",
+      "alt": "Men in muddy uniforms crouch in a chalky trench beneath an uneven line of sandbags.",
+      "caption": "Pozières was fought over during the Battle of the Somme. Photographs and accounts preserved by the Australian War Memorial document troops enduring shellfire, damaged trenches, and repeated reliefs.",
+      "source": {
+        "title": "Australian War Memorial, Fromelles and Pozières",
+        "url": "https://www.awm.gov.au/visit/exhibitions/anzac-voices/fromelles-pozieres"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6036,
+          "sha256": "8227129e89c33db027e3eaaa36430427f57f7785e24ffe3492e623964e4bdb28"
+        },
+        "640": {
+          "bytes": 51042,
+          "sha256": "a52c5658c387112f1a3c062b3dff226dac8bbeb5b8f88e2a784f7c4422c887b8"
+        },
+        "1440": {
+          "bytes": 269976,
+          "sha256": "8246d31e53d1d2a2421986fff94e41e85f57bedec520982f59bc699106d2e191"
+        }
+      }
+    },
+    "stone-dmanisi-flaking": {
+      "primaryPeriod": "archeological-lower-paleolithic",
+      "year": -1800000,
+      "date": "About 1.8 million years ago",
+      "title": "A flake at Dmanisi",
+      "place": "What is now Dmanisi, Georgia",
+      "alt": "A hand holds a chipped stone above a patch of gravel and a few fresh flakes.",
+      "caption": "The oldest levels at Dmanisi preserve simple sharp-edged flakes and stone cores. The date places hominins in the southern Caucasus by roughly 1.8 million years ago.",
+      "source": {
+        "title": "Ferring et al., Earliest human occupations at Dmanisi",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21646521/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 9150,
+          "sha256": "edff3b7e386c1c206c76acefadd42e29c252335d2cedf577100074d9254d7321"
+        },
+        "640": {
+          "bytes": 57948,
+          "sha256": "9f25229d05e005a540aa40f76b4342de92882c96ab8a634679a05c848304ff45"
+        },
+        "1440": {
+          "bytes": 217072,
+          "sha256": "3ce9b555bfb568dd56687fcd65f17114d360b458de5f01e8dbf7163efa2845b1"
+        }
+      }
+    },
+    "stone-boxgrove": {
+      "primaryPeriod": "archeological-lower-paleolithic",
+      "year": -480000,
+      "date": "About 480,000 years ago",
+      "title": "Stone flakes at a waterhole",
+      "place": "What is now Boxgrove, West Sussex",
+      "alt": "Several hominins sit beside chalky ground with fresh flakes scattered nearby.",
+      "caption": "At Boxgrove, flakes that refit into tools and cut marks on horse bones show where hominins worked together near a waterhole. The scene focuses on toolmaking.",
+      "source": {
+        "title": "UCL, The Horse Butchery Site at Boxgrove",
+        "url": "https://www.ucl.ac.uk/social-historical-sciences/publications/2020/aug/horse-butchery-site-lower-palaeolithic-hominin-behaviour-boxgrove-uk"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 5120,
+          "sha256": "2d276843d9102dea63ec29e567a2bbd7405b75964d14553a565f48108154387c"
+        },
+        "640": {
+          "bytes": 33412,
+          "sha256": "8657aa80d94bf9d3ad2eb6a34f46fa16f6bac3a236c780ef927c996bde994a39"
+        },
+        "1440": {
+          "bytes": 165744,
+          "sha256": "56a9c4737d7f7cf2f55ec603ec667dac61c383d05ad21d9e5346c0359e956d73"
+        }
+      }
+    },
+    "stone-lascaux-pigments": {
+      "primaryPeriod": "archeological-upper-paleolithic",
+      "year": -18500,
+      "date": "About 18,500 BCE",
+      "title": "Preparing pigment in a cave",
+      "place": "Lascaux, what is now France",
+      "alt": "A person works with a small stone and dark pigment near a dimly lit cave wall.",
+      "caption": "At Lascaux, artists used pigments including manganese and iron compounds. Archaeologists have found lighting equipment and other traces of using the cave. Individual dates for the figures are uncertain.",
+      "source": {
+        "title": "French Ministry of Culture, Techniques at Lascaux",
+        "url": "https://archeologie.culture.gouv.fr/lascaux/en/techniques"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 3162,
+          "sha256": "46bd23ac9b9681106b9034a40019537686bf0ef5c58fa28bc267c2d8f79ee467"
+        },
+        "640": {
+          "bytes": 29586,
+          "sha256": "2ccc40a4661bd60b570a3df84b8fc97ea03f963fe8d9530cb78e16256a3f41e2"
+        },
+        "1440": {
+          "bytes": 156406,
+          "sha256": "97c8ce77b6d87ddf677e962845dcc9ba78de20524b2b586ce766738d68ae118e"
+        }
+      }
+    },
+    "stone-jebel-sahaba": {
+      "primaryPeriod": "archeological-upper-paleolithic",
+      "year": -14000,
+      "date": "Late Pleistocene, around 14,000 BCE",
+      "title": "Waiting beside the Nile",
+      "place": "Jebel Sahaba, in present-day Sudan",
+      "alt": "Three people look toward the river from the shaded edge of a low bank.",
+      "caption": "The Jebel Sahaba cemetery preserves healed and unhealed injuries, including injuries from projectiles. A renewed study suggests repeated episodes of violence. The people here and the moment they are waiting through are imagined.",
+      "source": {
+        "title": "Crevecoeur et al., New insights on interpersonal violence at Jebel Sahaba",
+        "url": "https://www.nature.com/articles/s41598-021-89386-y"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6710,
+          "sha256": "98fd7888afe93bd1ae2e50e6733e535e7a6b5c6cc8b3af2bad537cda3e0593b7"
+        },
+        "640": {
+          "bytes": 55220,
+          "sha256": "dfde23d37ba8f9fce6790ae4a63fd442372ee8fd5fd97490a0fd54b8355994a2"
+        },
+        "1440": {
+          "bytes": 258546,
+          "sha256": "c1eea02327002ee55b822b58f0fd448dd3e7b79aa8dff728aee66c8e1bb23f7e"
+        }
+      }
+    },
+    "stone-starcarr-antler": {
+      "primaryPeriod": "archeological-european-mesolithic",
+      "year": -9000,
+      "date": "Around 9000 BCE",
+      "title": "Antler work by the lake",
+      "place": "Star Carr, what is now North Yorkshire",
+      "alt": "A person holds an antler skull cap above a damp bank and shallow water.",
+      "caption": "Archaeologists at Star Carr recovered modified red-deer skull caps with antlers. The objects may have been worn, although their precise purpose remains uncertain.",
+      "source": {
+        "title": "Star Carr Archaeology Project, Antler headdresses",
+        "url": "https://www.starcarr.com/headdress.html"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7510,
+          "sha256": "2e33b7f54edd8785a43ad87d8b7d69779251555cb99c38ebb01292b014a1017c"
+        },
+        "640": {
+          "bytes": 57084,
+          "sha256": "be0e125f3c5598307f71d15c9d79330d3da06090dd9ce4e9178616842cd00420"
+        },
+        "1440": {
+          "bytes": 245000,
+          "sha256": "d106f9419d22bbd44d62210ffb5064e1558116c9af52153ab3404bf307907901"
+        }
+      }
+    },
+    "stone-tybrind-boat": {
+      "primaryPeriod": "archeological-european-mesolithic",
+      "year": -5400,
+      "date": "About 5400 BCE",
+      "title": "A dugout in the shallows",
+      "place": "Tybrind Vig, what is now Denmark",
+      "alt": "A person steadies a low wooden dugout in a quiet reed-edged inlet.",
+      "caption": "Excavations at submerged Tybrind Vig recovered dugout boats, paddles, and fishing equipment. They show how people used the sheltered waters of the Late Mesolithic coast.",
+      "source": {
+        "title": "Søren H. Andersen, Denmark: Mesolithic Coastal Landscapes Submerged",
+        "url": "https://doi.org/10.1007/978-3-030-37367-2_3"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7020,
+          "sha256": "9a0dbbb9622928eeb64856b68370dfcea1cc57d6d68e85f40e7b98b71c9e98be"
+        },
+        "640": {
+          "bytes": 55788,
+          "sha256": "d92da595c68f88bfa8c64e48969b55b157a6a00faa77e082e6f30db5e92483e0"
+        },
+        "1440": {
+          "bytes": 226626,
+          "sha256": "cc5867fa5103c7bcb8361992d7368993a8b983b5e2241cf8e408966ee1178dd1"
+        }
+      }
+    },
+    "stone-barnenez-building": {
+      "primaryPeriod": "archeological-western-european-neolithic",
+      "year": -4600,
+      "date": "About 4600 BCE",
+      "title": "Building a stone cairn",
+      "place": "Barnenez, what is now Brittany",
+      "alt": "Workers guide a stone into a low dry-laid wall above a bay.",
+      "caption": "Barnenez’s chambers and passages are enclosed by a huge stone cairn. Archaeology identifies successive phases of building in the fifth millennium BCE. The crew’s arrangement here is reconstructed.",
+      "source": {
+        "title": "French Ministry of Culture, Cairn de Barnenez",
+        "url": "https://www.culture.gouv.fr/rechercher-une-publication-du-ministere-de-la-culture/repertoire-des-informations-publiques/Monuments-nationaux/cairn-de-barnenez?step=288784"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6424,
+          "sha256": "5b46a6bf1e0cc09f1680c4f5ce91524aeae2736cb951576a50fe11a39514e0f0"
+        },
+        "640": {
+          "bytes": 51816,
+          "sha256": "104d6e0b12fbeaa5259ab0ac7fdf45f9156036724b8ef13259b4cef7e44bb263"
+        },
+        "1440": {
+          "bytes": 261450,
+          "sha256": "3f01c356340fda783beae80d005c32f674cac37a9450938d12683f6c5b3d241d"
+        }
+      }
+    },
+    "stone-kilianstaedten": {
+      "primaryPeriod": "archeological-western-european-neolithic",
+      "year": -5050,
+      "date": "About 5050 BCE",
+      "title": "At the edge of a threatened village",
+      "place": "Schöneck-Kilianstädten, what is now Germany",
+      "alt": "People look across a track toward a cluster of timber and clay longhouses.",
+      "caption": "A mass grave at Schöneck-Kilianstädten records collective violence among early farming communities. The archaeological evidence supports an attack, but the people, timing, and village shown are interpretive.",
+      "source": {
+        "title": "Meyer et al., The massacre mass grave of Schöneck-Kilianstädten",
+        "url": "https://doi.org/10.1073/pnas.1504365112"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 6760,
+          "sha256": "3525d18804f9a11a5d3a94328aa1cdb77175a7b72f569f5dd6fc19942d62d9ea"
+        },
+        "640": {
+          "bytes": 58300,
+          "sha256": "fb5e42516a01aa58cd99084977471eeaf75ebeea2655bee7ef791a5ee4095470"
+        },
+        "1440": {
+          "bytes": 274400,
+          "sha256": "337bdea1dc691361c008a77489ad96f55de7e3747d6d3b1bc70a11034e845ec9"
+        }
+      }
+    },
+    "bronze-uluburun": {
+      "primaryPeriod": "archeological-bronze-age",
+      "year": -1300,
+      "date": "About 1300 BCE",
+      "title": "Cargo in a Bronze Age ship",
+      "place": "Off Uluburun, what is now southern Türkiye",
+      "alt": "Crew members work among stacked copper ingots on a low wooden ship.",
+      "caption": "The Uluburun wreck carried copper and tin ingots alongside pottery, glass, and materials from across the eastern Mediterranean. The find preserves one shipment in a wider Bronze Age trading network.",
+      "source": {
+        "title": "Institute of Nautical Archaeology, Uluburun shipwreck excavation",
+        "url": "https://nauticalarch.org/projects/uluburun-late-bronze-age-shipwreck-excavation/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7286,
+          "sha256": "edc1d8b1721e23e37abd8cfa7f66673fc9a9d9a7451a00258e51f15df4e71b6f"
+        },
+        "640": {
+          "bytes": 50640,
+          "sha256": "d16e90a175ecd98669931300c481973324dce6f8ef4382edd4190f4fd5bd473c"
+        },
+        "1440": {
+          "bytes": 239088,
+          "sha256": "db0d6eeb6ca1bf8c771f77c1c2f037027f2ebe70e519282d072822e410841f9b"
         }
       }
     }

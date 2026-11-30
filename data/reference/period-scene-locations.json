@@ -776,6 +776,186 @@
       "iceScope": "Eurasian ice",
       "note": "Global land outline with the DATED-1 most credible Eurasian ice estimate. Ice outside Eurasia is not shown. The global outline does not resolve local river courses or the exact ice margin. BP is measured from 1950.",
       "sha256": "08bb5577361a05c1dd5becef9aaf8071b981b8bb2b54462367d1da301fb3caa5"
+    },
+    "paleomap-535ma": {
+      "ageMa": 535,
+      "source": {
+        "title": "Ádám T. Kocsis and Christopher R. Scotese, PaleoMAP PaleoCoastlines v7.3",
+        "authors": "Ádám T. Kocsis and Christopher R. Scotese",
+        "year": 2023,
+        "url": "https://doi.org/10.5281/zenodo.7994000",
+        "methodUrl": "https://doi.org/10.1016/j.earscirev.2020.103463",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
+      "model": "PALEOMAP v19o_r1c, anchor plate 0",
+      "sha256": "059a806c18c6047800f75f27191a12aab14a2bbc108a5073c2d968a6f352d12a"
+    },
+    "paleomap-500ma": {
+      "ageMa": 500,
+      "source": {
+        "title": "Ádám T. Kocsis and Christopher R. Scotese, PaleoMAP PaleoCoastlines v7.3",
+        "authors": "Ádám T. Kocsis and Christopher R. Scotese",
+        "year": 2023,
+        "url": "https://doi.org/10.5281/zenodo.7994000",
+        "methodUrl": "https://doi.org/10.1016/j.earscirev.2020.103463",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
+      "model": "PALEOMAP v19o_r1c, anchor plate 0",
+      "sha256": "21f6ff114f19778907bfacf17652ce8e9bfd1ab2d3081bcbc9b08d260df10d54"
+    },
+    "paleomap-465ma": {
+      "ageMa": 465,
+      "source": {
+        "title": "Ádám T. Kocsis and Christopher R. Scotese, PaleoMAP PaleoCoastlines v7.3",
+        "authors": "Ádám T. Kocsis and Christopher R. Scotese",
+        "year": 2023,
+        "url": "https://doi.org/10.5281/zenodo.7994000",
+        "methodUrl": "https://doi.org/10.1016/j.earscirev.2020.103463",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
+      "model": "PALEOMAP v19o_r1c, anchor plate 0",
+      "sha256": "fdf15081fcdda6c181186d1ce52d4921880579148951edd8e111c79b4f207601"
+    },
+    "paleomap-440ma": {
+      "ageMa": 440,
+      "source": {
+        "title": "Ádám T. Kocsis and Christopher R. Scotese, PaleoMAP PaleoCoastlines v7.3",
+        "authors": "Ádám T. Kocsis and Christopher R. Scotese",
+        "year": 2023,
+        "url": "https://doi.org/10.5281/zenodo.7994000",
+        "methodUrl": "https://doi.org/10.1016/j.earscirev.2020.103463",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
+      "model": "PALEOMAP v19o_r1c, anchor plate 0",
+      "sha256": "b81543bb431a6a8a838b02ba5fb8659e9e491e06337838f535c458297743d1f1"
+    },
+    "paleomap-420ma": {
+      "ageMa": 420,
+      "source": {
+        "title": "Ádám T. Kocsis and Christopher R. Scotese, PaleoMAP PaleoCoastlines v7.3",
+        "authors": "Ádám T. Kocsis and Christopher R. Scotese",
+        "year": 2023,
+        "url": "https://doi.org/10.5281/zenodo.7994000",
+        "methodUrl": "https://doi.org/10.1016/j.earscirev.2020.103463",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
+      "model": "PALEOMAP v19o_r1c, anchor plate 0",
+      "sha256": "38cdb99c6daf1501fd3b863ae46c75d7fe266ba5f06ee37d535569ba6fac6953"
+    },
+    "paleomap-385ma": {
+      "ageMa": 385,
+      "source": {
+        "title": "Ádám T. Kocsis and Christopher R. Scotese, PaleoMAP PaleoCoastlines v7.3",
+        "authors": "Ádám T. Kocsis and Christopher R. Scotese",
+        "year": 2023,
+        "url": "https://doi.org/10.5281/zenodo.7994000",
+        "methodUrl": "https://doi.org/10.1016/j.earscirev.2020.103463",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
+      "model": "PALEOMAP v19o_r1c, anchor plate 0",
+      "sha256": "002481e554a63a8a238fccec7bf2b2743ea6891004b6e4cda8776b81f33319be"
+    },
+    "paleomap-325ma": {
+      "ageMa": 325,
+      "source": {
+        "title": "Ádám T. Kocsis and Christopher R. Scotese, PaleoMAP PaleoCoastlines v7.3",
+        "authors": "Ádám T. Kocsis and Christopher R. Scotese",
+        "year": 2023,
+        "url": "https://doi.org/10.5281/zenodo.7994000",
+        "methodUrl": "https://doi.org/10.1016/j.earscirev.2020.103463",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
+      "model": "PALEOMAP v19o_r1c, anchor plate 0",
+      "sha256": "1a0cdd7ce9f5c5b3d6bfa9fc9b5562f0e9d1eae8cc6d884855028c6c5939f131"
+    },
+    "paleomap-275ma": {
+      "ageMa": 275,
+      "source": {
+        "title": "Ádám T. Kocsis and Christopher R. Scotese, PaleoMAP PaleoCoastlines v7.3",
+        "authors": "Ádám T. Kocsis and Christopher R. Scotese",
+        "year": 2023,
+        "url": "https://doi.org/10.5281/zenodo.7994000",
+        "methodUrl": "https://doi.org/10.1016/j.earscirev.2020.103463",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
+      "model": "PALEOMAP v19o_r1c, anchor plate 0",
+      "sha256": "43a3f1ebbad4b553be4b084721ddb37b19b3720b64da8c6fa01db6312c950fd2"
+    },
+    "paleomap-245ma": {
+      "ageMa": 245,
+      "source": {
+        "title": "Ádám T. Kocsis and Christopher R. Scotese, PaleoMAP PaleoCoastlines v7.3",
+        "authors": "Ádám T. Kocsis and Christopher R. Scotese",
+        "year": 2023,
+        "url": "https://doi.org/10.5281/zenodo.7994000",
+        "methodUrl": "https://doi.org/10.1016/j.earscirev.2020.103463",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
+      "model": "PALEOMAP v19o_r1c, anchor plate 0",
+      "sha256": "32f2110e9194d66bc88abe3b17bab0dec2c88e76c9f2c96465b11d2eac17aa2d"
+    },
+    "paleomap-160ma": {
+      "ageMa": 160,
+      "source": {
+        "title": "Ádám T. Kocsis and Christopher R. Scotese, PaleoMAP PaleoCoastlines v7.3",
+        "authors": "Ádám T. Kocsis and Christopher R. Scotese",
+        "year": 2023,
+        "url": "https://doi.org/10.5281/zenodo.7994000",
+        "methodUrl": "https://doi.org/10.1016/j.earscirev.2020.103463",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
+      "model": "PALEOMAP v19o_r1c, anchor plate 0",
+      "sha256": "a832802cb13b693b82ae9ef3f97ba6098f2edfcdd0c51179130e41314f6cfeea"
+    },
+    "paleomap-95ma": {
+      "ageMa": 95,
+      "source": {
+        "title": "Ádám T. Kocsis and Christopher R. Scotese, PaleoMAP PaleoCoastlines v7.3",
+        "authors": "Ádám T. Kocsis and Christopher R. Scotese",
+        "year": 2023,
+        "url": "https://doi.org/10.5281/zenodo.7994000",
+        "methodUrl": "https://doi.org/10.1016/j.earscirev.2020.103463",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
+      "model": "PALEOMAP v19o_r1c, anchor plate 0",
+      "sha256": "dc56ef37622ddfde9a0b8ae36f76fcee0888a76e54bd1b800f453ddf32706ac7"
+    },
+    "paleomap-105ma": {
+      "ageMa": 105,
+      "source": {
+        "title": "Ádám T. Kocsis and Christopher R. Scotese, PaleoMAP PaleoCoastlines v7.3",
+        "authors": "Ádám T. Kocsis and Christopher R. Scotese",
+        "year": 2023,
+        "url": "https://doi.org/10.5281/zenodo.7994000",
+        "methodUrl": "https://doi.org/10.1016/j.earscirev.2020.103463",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
+      "model": "PALEOMAP v19o_r1c, anchor plate 0",
+      "sha256": "ccf0b9c03bbaebec0de479dba5408fba13acbc973334085146e0df9a66a27853"
     }
   },
   "locations": {
@@ -3125,6 +3305,1221 @@
         "url": "https://www.thf-berlin.de/en/history-of-location/symbol-of-freedom/airlift"
       },
       "note": "The point locates the airfield where crews unloaded Airlift supplies. The apron view is representative."
+    },
+    "eoarchean-isua-iron-sea": {
+      "anchor": "Iron Mountain banded iron formation, Isua",
+      "precision": "site",
+      "source": {
+        "title": "Nutman et al., Isua iron formation and WGS84 field positions",
+        "url": "https://doi.org/10.1016/j.gsf.2017.02.008"
+      },
+      "map": "present-day",
+      "coordinates": [
+        -49.76102,
+        65.20675
+      ],
+      "note": "The Isua rocks preserve some of Earth’s oldest layered iron-rich deposits. Geochemical studies trace their iron to ancient seawater, although the reactions that made it settle are still debated.",
+      "coordinateKind": "evidence"
+    },
+    "eoarchean-saglek-tonalites": {
+      "anchor": "Saglek Block, near Cape Uivak, northern Labrador",
+      "precision": "region",
+      "source": {
+        "title": "Sałacińska et al., Uivak Gneiss crystallization events",
+        "url": "https://link.springer.com/article/10.1007/s00531-019-01677-y"
+      },
+      "map": "present-day",
+      "coordinates": [
+        -62.57,
+        58.485
+      ],
+      "note": "Tonalitic rocks in the Saglek Block record the formation and alteration of early continental crust. The ancient exposure and the shape of the land surface are inferred.",
+      "coordinateKind": "evidence"
+    },
+    "paleoarchean-strelley-reef": {
+      "anchor": "Trendall section of the Strelley Pool Formation, East Pilbara",
+      "precision": "region",
+      "source": {
+        "title": "Allwood et al., Early Archean Strelley Pool stromatolite reef",
+        "url": "https://www.nature.com/articles/nature04764"
+      },
+      "map": "present-day",
+      "coordinates": [
+        119.31383,
+        -21.18433
+      ],
+      "note": "The Strelley Pool rocks preserve several shapes of stromatolites. Their distribution records a shallow marine reef formed about 3.43 billion years ago.",
+      "coordinateKind": "evidence"
+    },
+    "paleoarchean-moodies-tidal-flat": {
+      "anchor": "Moodies Group coastal deposits, Barberton Greenstone Belt",
+      "precision": "region",
+      "source": {
+        "title": "Homann et al., Microbial life and biogeochemical cycling on land 3.22 Ga",
+        "url": "https://www.nature.com/articles/s41561-018-0190-9"
+      },
+      "map": "present-day",
+      "coordinates": [
+        31.0974,
+        -25.73406
+      ],
+      "note": "The Moodies Group preserves tidal sediments and finely textured microbial mats. The rocks record an early coast repeatedly flooded and exposed by the tide.",
+      "coordinateKind": "evidence"
+    },
+    "mesoarchean-keonjhar-fans": {
+      "anchor": "Keonjhar Quartzite region, western Keonjhar, Odisha",
+      "precision": "region",
+      "source": {
+        "title": "Keonjhar Quartzite field study, Alluvial fan to shallow marine sedimentation",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0301926820305519"
+      },
+      "map": "present-day",
+      "coordinates": [
+        85.5,
+        21.67
+      ],
+      "note": "Keonjhar Quartzite records sediment carried by alluvial fans and streams into shallow coastal water. The beds preserve a continental margin around three billion years ago.",
+      "coordinateKind": "evidence"
+    },
+    "mesoarchean-pongola-ice": {
+      "anchor": "Mozaan strata near Klipwal Mine, Pongola region",
+      "precision": "region",
+      "source": {
+        "title": "Bindeman and Hofmann, Evidence of glaciation and Klipwal field samples",
+        "url": "https://www.geochemicalperspectivesletters.org/article2319/"
+      },
+      "map": "present-day",
+      "coordinates": [
+        31.27,
+        -27.43
+      ],
+      "note": "Rock fragments and oxygen isotopes in the Mozaan Group support an early glacial interpretation. How extensive that glaciation was remains uncertain.",
+      "coordinateKind": "evidence"
+    },
+    "neoarchean-ventersdorp-rain": {
+      "anchor": "Omdraaivlei fossil region near Prieska, Northern Cape",
+      "precision": "region",
+      "source": {
+        "title": "Som et al., Ventersdorp raindrop imprints and supplement describing the field site",
+        "url": "https://faculty.washington.edu/dcatling/Som2012_Raindrop_Imprints_incl_Suppl.pdf"
+      },
+      "map": "present-day",
+      "coordinates": [
+        22.75,
+        -29.7
+      ],
+      "note": "Fine pits preserved in Ventersdorp volcanic ash have been interpreted as raindrop impressions. They preserve details of rain on an exposed surface about 2.7 billion years ago.",
+      "coordinateKind": "evidence"
+    },
+    "neoarchean-campbellrand-crystals": {
+      "anchor": "Boetsap area, Campbellrand–Malmani Platform",
+      "precision": "region",
+      "source": {
+        "title": "Sumner and Grotzinger, Primary carbonate precipitation on the Campbellrand–Malmani Platform",
+        "url": "https://escholarship.org/uc/item/4fw6h03c"
+      },
+      "map": "present-day",
+      "coordinates": [
+        24.33,
+        -28.17
+      ],
+      "note": "In the Campbellrand–Malmani rocks, shapes left by aragonite show that some carbonate crystallized directly on the seafloor. The mineral growth helped build the platform.",
+      "coordinateKind": "evidence"
+    },
+    "cryogenian-franklin": {
+      "anchor": "Natkusiak Formation, Minto Inlier, Victoria Island",
+      "precision": "region",
+      "source": {
+        "title": "Geological Survey of Canada, Natkusiak volcanic stratigraphy",
+        "url": "https://publications.gc.ca/collections/collection_2013/rncan-nrcan/M44-2013-16-eng.pdf"
+      },
+      "map": "present-day",
+      "coordinates": [
+        -116.8,
+        71.6
+      ],
+      "note": "Preserved Natkusiak basalt flows record a major volcanic episode near the beginning of the Cryogenian. The lavas erupted in a low-latitude part of ancient Laurentia.",
+      "coordinateKind": "evidence"
+    },
+    "cryogenian-trezona": {
+      "anchor": "Trezona exposures, Brachina Gorge, Flinders Ranges",
+      "precision": "region",
+      "source": {
+        "title": "Hood et al., Deep-water cuspate stromatolites",
+        "url": "https://doi.org/10.1111/gbi.12479"
+      },
+      "map": "present-day",
+      "coordinates": [
+        138.64417,
+        -31.33833
+      ],
+      "note": "The Trezona Formation preserves sharp-crested stromatolites. Their shapes and sediment layers record microbial growth in deeper water between major Cryogenian glaciations.",
+      "coordinateKind": "evidence"
+    },
+    "ediacaran-lantian": {
+      "anchor": "Lantian core near Xiuning, Anhui",
+      "precision": "region",
+      "source": {
+        "title": "Yang et al., Lantian biota age, locality and fossils",
+        "url": "https://doi.org/10.1130/G49734.1"
+      },
+      "map": "present-day",
+      "coordinates": [
+        118.038,
+        29.952
+      ],
+      "note": "The Lantian shales preserve centimeter-scale algae with differentiated blades and holdfasts. Dating places this community near 602 million years ago.",
+      "coordinateKind": "evidence"
+    },
+    "ediacaran-shibantan": {
+      "anchor": "Wuhe village, Shibantan fossil beds, Yangtze Gorges",
+      "precision": "site",
+      "source": {
+        "title": "Chen et al., Yilingia body fossil and associated trace",
+        "url": "https://www.nature.com/articles/s41586-019-1522-7"
+      },
+      "map": "present-day",
+      "coordinates": [
+        111.0514,
+        30.7885
+      ],
+      "note": "Shibantan fossils preserve a segmented animal called Yilingia alongside the trail it made. The association places recognizable animal movement in the late Ediacaran.",
+      "coordinateKind": "evidence"
+    },
+    "cambrian-fortune-burrows": {
+      "anchor": "Fortune Head stratotype, Burin Peninsula",
+      "precision": "site",
+      "source": {
+        "title": "International Commission on Stratigraphy, Fortunian global boundary",
+        "url": "https://stratigraphy.org/gssps/fortunian"
+      },
+      "map": "paleomap-535ma",
+      "coordinates": [
+        -35.5829,
+        -85.2282
+      ],
+      "modernCoordinates": [
+        -55.831,
+        47.0762
+      ],
+      "plateId": 108,
+      "note": "Burrows including Treptichnus mark the earliest Cambrian beds at Fortune Head. Branching traces record behavior even where the animals that made them left no preserved bodies. The plate model moves the evidence location to 535 million years ago."
+    },
+    "cambrian-marjum-medusae": {
+      "anchor": "Sponge Gully, Marjum Formation, Utah",
+      "precision": "site",
+      "source": {
+        "title": "Lerosey-Aubril et al., Reinterpreting the Marjum fossils as stalked dinomischids",
+        "url": "https://doi.org/10.1080/14772019.2025.2545834"
+      },
+      "map": "paleomap-500ma",
+      "coordinates": [
+        -90.7598,
+        -1.8762
+      ],
+      "modernCoordinates": [
+        -113.30995,
+        39.26905
+      ],
+      "plateId": 132,
+      "note": "Marjum fossils once described as jellyfish have been reinterpreted as animals that lived attached to the seafloor. The fossil cups preserve rows of fine structures along their sides. The plate model moves the evidence location to 500 million years ago."
+    },
+    "ordovician-canelas-giants": {
+      "anchor": "Canelas Quarry, Arouca Geopark",
+      "precision": "site",
+      "source": {
+        "title": "International Union of Geological Sciences, Canelas trilobites and quarry coordinates",
+        "url": "https://iugs-geoheritage.org/geoheritage_sites/middle-ordovician-giant-trilobites-of-canelas-quarry/"
+      },
+      "map": "paleomap-465ma",
+      "coordinates": [
+        77.318,
+        -71.5642
+      ],
+      "modernCoordinates": [
+        -8.21778,
+        40.96528
+      ],
+      "plateId": 304,
+      "note": "Canelas fossils include some of the largest known trilobites. Many occur in groups, though the reasons they gathered are still being studied. The plate model moves the evidence location to 465 million years ago."
+    },
+    "ordovician-lockne-resurge": {
+      "anchor": "Lockne marine impact structure, Jämtland",
+      "precision": "region",
+      "source": {
+        "title": "Ormö et al., Lockne marine impact ejecta and ca. 458 Ma age",
+        "url": "https://doi.org/10.1029/2023JE007777"
+      },
+      "map": "paleomap-455ma",
+      "coordinates": [
+        -7.3171,
+        -28.6983
+      ],
+      "modernCoordinates": [
+        14.825,
+        63.00556
+      ],
+      "plateId": 301,
+      "note": "At Lockne, an asteroid struck an Ordovician sea. Rock fragments and eroded channels record seawater rushing back across the crater rim. The plate model moves the evidence location to 455 million years ago."
+    },
+    "silurian-dobs-graptolites": {
+      "anchor": "Dob’s Linn boundary section, Southern Uplands",
+      "precision": "site",
+      "source": {
+        "title": "International Commission on Stratigraphy, Rhuddanian boundary at Dob’s Linn",
+        "url": "https://stratigraphy.org/gssps/rhuddanian"
+      },
+      "map": "paleomap-440ma",
+      "coordinates": [
+        -22.2246,
+        -15.0879
+      ],
+      "modernCoordinates": [
+        -3.27172,
+        55.42983
+      ],
+      "plateId": 313,
+      "note": "The shale at Dob’s Linn preserves graptolites whose appearances help define the beginning of the Silurian. Living colonies of these animals drifted in the water column. The plate model moves the evidence location to 440 million years ago."
+    },
+    "silurian-ridgemount-eurypterid": {
+      "anchor": "Ridgemount Quarry, Niagara Peninsula, Ontario",
+      "precision": "site",
+      "source": {
+        "title": "Vrazo et al., Eurypterid swimming traces and Ridgemount coordinates",
+        "url": "https://doi.org/10.1111/pala.12336"
+      },
+      "map": "paleomap-420ma",
+      "coordinates": [
+        -40.1003,
+        -30.1785
+      ],
+      "modernCoordinates": [
+        -79.00977,
+        42.92117
+      ],
+      "plateId": 101,
+      "note": "At Ridgemount, paddle-shaped marks record how sea scorpions moved through shallow water near the bed. Fossils preserve the paddles themselves. The plate model moves the evidence location to 420 million years ago."
+    },
+    "devonian-orcadie-lake": {
+      "anchor": "Achanarras Quarry, Caithness",
+      "precision": "region",
+      "source": {
+        "title": "JNCC, Achanarras field locality and Lake Orcadie sediments",
+        "url": "https://jncc.gov.uk/jncc-assets/GCR/gcr-site-account-351.pdf"
+      },
+      "map": "paleomap-385ma",
+      "coordinates": [
+        -2.2927,
+        -18.7907
+      ],
+      "modernCoordinates": [
+        -3.45887,
+        58.46953
+      ],
+      "plateId": 303,
+      "note": "The Achanarras fish beds formed in a deep freshwater lake. Thin alternating layers record changes between wet and dry seasons. The plate model moves the evidence location to 385 million years ago."
+    },
+    "devonian-cleveland-dunkleosteus": {
+      "anchor": "Cleveland Shale outcrop area, Brandywine Creek and Cleveland",
+      "precision": "region",
+      "source": {
+        "title": "Cleveland Museum of Natural History, Cleveland Shale fish collection and habitat",
+        "url": "https://www.cmnh.org/science-conservation-collections/science/earth-sciences/projects/saving-a-lost-ecosystem"
+      },
+      "map": "paleomap-365ma",
+      "coordinates": [
+        -29.9147,
+        -30.3982
+      ],
+      "modernCoordinates": [
+        -81.53929,
+        41.27635
+      ],
+      "plateId": 101,
+      "note": "The Cleveland Shale preserves Dunkleosteus and many other fishes from a Late Devonian sea. Estimates of the armored predator’s body length depend on comparisons with related fishes. The plate model moves the evidence location to 365 million years ago."
+    },
+    "carboniferous-east-kirkton-lake": {
+      "anchor": "East Kirkton Quarry, Bathgate",
+      "precision": "site",
+      "source": {
+        "title": "JNCC, East Kirkton lake deposits, fossil fauna and grid reference",
+        "url": "https://geoguide.scottishgeologytrust.org/p/gcr16/gcr16_eastkirkton"
+      },
+      "map": "paleomap-340ma",
+      "coordinates": [
+        -0.5117,
+        -4.6331
+      ],
+      "modernCoordinates": [
+        -3.6169,
+        55.90465
+      ],
+      "plateId": 313,
+      "note": "Regional field evidence places local freshwater deposition on volcanic terrain. The global maximum-flooding reconstruction is too coarse to represent the lake. The plate model moves the evidence location to 340 million years ago."
+    },
+    "carboniferous-bear-gulch-falcatus": {
+      "anchor": "Bear Gulch Limestone type locality, Fergus County",
+      "precision": "region",
+      "source": {
+        "title": "Lund, Falcatus anatomy from Bear Gulch",
+        "url": "https://doi.org/10.1080/02724634.1985.10011842"
+      },
+      "map": "paleomap-325ma",
+      "coordinates": [
+        -36.0779,
+        4.6436
+      ],
+      "modernCoordinates": [
+        -109.05833,
+        46.95417
+      ],
+      "plateId": 101,
+      "note": "Bear Gulch limestone preserves an unusually diverse shallow-water fish community. In male Falcatus, a distinctive spine projected forward over the head. The plate model moves the evidence location to 325 million years ago."
+    },
+    "permian-irati-mesosaurs": {
+      "anchor": "Passo do São Borja outcrop, São Gabriel, Rio Grande do Sul, Brazil",
+      "precision": "site",
+      "source": {
+        "title": "Pazinato and colleagues, Passo do São Borja field coordinates and crustacean taphonomy",
+        "url": "https://doi.org/10.1111/pala.12260"
+      },
+      "map": "paleomap-275ma",
+      "coordinates": [
+        -29.9019,
+        -48.0002
+      ],
+      "modernCoordinates": [
+        -54.71686,
+        -30.45945
+      ],
+      "plateId": 202,
+      "note": "The Passo do São Borja beds preserve mesosaurs and small pygocephalomorph crustaceans on a shallow ramp in the restricted Irati–Whitehill sea. Dated ash beds constrain the formation's age. UTM 21J coordinates are given in the published outcrop study. The plate model moves the evidence location to 275 million years ago."
+    },
+    "permian-saiwan-shoal": {
+      "anchor": "Saiwan Formation type section, Haushi–Huqf region, Oman",
+      "precision": "site",
+      "source": {
+        "title": "Angiolini and colleagues, Gondwanan deglaciation and Saiwan marine transgression",
+        "url": "https://doi.org/10.1016/S0031-0182(03)00315-8"
+      },
+      "map": "paleomap-295ma",
+      "coordinates": [
+        54.0647,
+        -44.5697
+      ],
+      "modernCoordinates": [
+        57.60736,
+        20.87083
+      ],
+      "plateId": 503,
+      "note": "The Sakmarian Saiwan Formation records a marine transgression after deglaciation in interior Oman. Brachiopods and crinoids occupied the new shallow marine habitat. The point is the midpoint of the published coordinates for the type section. The plate model moves the evidence location to 295 million years ago."
+    },
+    "triassic-luoping": {
+      "anchor": "Dawazi section, Luoping, Yunnan, China",
+      "precision": "site",
+      "source": {
+        "title": "Hu and colleagues, field and ecological report on the Luoping Biota",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3119007/"
+      },
+      "map": "paleomap-245ma",
+      "coordinates": [
+        96.5665,
+        10.3906
+      ],
+      "modernCoordinates": [
+        104.31333,
+        24.76889
+      ],
+      "plateId": 611,
+      "note": "The Dawazi section of the Guanling Formation preserves abundant crustaceans and fishes with marine reptiles in the Anisian Luoping Biota. The mapped fossil succession dates to the recovery of marine ecosystems after the end-Permian mass extinction. The plate model moves the evidence location to 245 million years ago."
+    },
+    "triassic-burgersdorp-cynognathus": {
+      "anchor": "Burgersdorp Formation, Burgersdorp area, Eastern Cape, South Africa",
+      "precision": "region",
+      "source": {
+        "title": "Natural History Museum specimen PV R 3761, locality and subzone via iDigBio",
+        "url": "https://portal.idigbio.org/portal/records/1e870df9-0f63-4623-909f-1f1643a0468a"
+      },
+      "map": "paleomap-245ma",
+      "coordinates": [
+        -14.1419,
+        -66.3009
+      ],
+      "modernCoordinates": [
+        26.32897,
+        -30.99578
+      ],
+      "plateId": 701,
+      "note": "Natural History Museum specimen PV R 3761 is a Cynognathus from the Burgersdorp region in the Anisian Trirachodon–Kannemeyeria subzone. The marker represents the collection's stated area, with coordinate datum and exact fossil spot uncertain. The plate model moves the evidence location to 245 million years ago."
+    },
+    "jurassic-daxishan-anchiornis": {
+      "anchor": "Daxishan field section, Jianchang, Liaoning, China",
+      "precision": "site",
+      "source": {
+        "title": "Liu and colleagues, Daxishan fossil horizon dates and GPS",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0031018212000314"
+      },
+      "map": "paleomap-160ma",
+      "coordinates": [
+        123.1704,
+        42.1168
+      ],
+      "modernCoordinates": [
+        119.992,
+        40.86736
+      ],
+      "plateId": 604,
+      "note": "Ash dates at the fossil horizon give 160.5 and 161.0 million years. Daxishan preserves Anchiornis in finely laminated lake deposits. The point is the midpoint of the field section's published GPS endpoints and represents the source lake area. The plate model moves the evidence location to 160 million years ago."
+    },
+    "jurassic-slottsmoya-pliosaur": {
+      "anchor": "Southeast flank of Mount Knerten, Spitsbergen, Svalbard",
+      "precision": "site",
+      "source": {
+        "title": "Knutsen and colleagues, Pliosaurus funkei type locality and horizon",
+        "url": "https://njg.geologi.no/images/NJG_articles/NJG_2_3_2012_13_Knutsen_etal_Scr.pdf"
+      },
+      "map": "paleomap-150ma",
+      "coordinates": [
+        15.4786,
+        70.3346
+      ],
+      "modernCoordinates": [
+        16.18313,
+        78.31545
+      ],
+      "plateId": 309,
+      "note": "The type specimen of Pliosaurus funkei comes from the Slottsmøya Member on Mount Knerten. Dark shale records a high-latitude marine setting. The published UTM zone 33 position is converted here to geographic coordinates. The age is approximate within the Late Jurassic part of the member. The plate model moves the evidence location to 150 million years ago."
+    },
+    "cretaceous-kem-kem-spinosaur": {
+      "anchor": "Gara Sbaa and nearby Kem Kem exposures, southeastern Morocco",
+      "precision": "region",
+      "source": {
+        "title": "Ibrahim and colleagues, field geology and fauna of the Kem Kem Group",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7188693/"
+      },
+      "map": "paleomap-95ma",
+      "coordinates": [
+        -5.3264,
+        18.1352
+      ],
+      "modernCoordinates": [
+        -4.84276,
+        30.50789
+      ],
+      "plateId": 714,
+      "note": "Kem Kem sandstones preserve river and coastal plain deposits with spinosaurid material and a rich aquatic fauna. The published Gara Sbaa field coordinates anchor a representative regional view. Martill et al. and independent fossil-track studies give west longitude; the sign in one later summary table is inconsistent with its own map. The plate model moves the evidence location to 95 million years ago."
+    },
+    "cretaceous-dinosaur-cove": {
+      "anchor": "Slippery Rock, Dinosaur Cove, Victoria, Australia",
+      "precision": "site",
+      "source": {
+        "title": "Herne and colleagues, Slippery Rock field coordinates and fossil deposit sedimentology",
+        "url": "https://www.researchgate.net/publication/311715471_Sedimentological_reappraisal_of_the_Leaellynasaura_amicagraphica_Dinosauria_Ornithopoda_holotype_locality_in_the_Lower_Cretaceous_of_Victoria_Australia_with_taphonomic_implications_for_the_taxon"
+      },
+      "map": "paleomap-105ma",
+      "coordinates": [
+        127.2749,
+        -71.2555
+      ],
+      "modernCoordinates": [
+        143.4,
+        -38.76667
+      ],
+      "plateId": 801,
+      "note": "Dinosaur Cove exposes an Early Cretaceous channel deposit that contains small ornithopod fossils, including the type specimen of Leaellynasaura. The field study supplies Slippery Rock coordinates. The 105-million-year map is a younger Albian snapshot for broad coastline context. The plate model moves the evidence location to 105 million years ago."
+    },
+    "eocene-stenkul-swamp": {
+      "anchor": "Stenkul Fiord fossil beds, Ellesmere Island, Nunavut, Canada",
+      "precision": "region",
+      "source": {
+        "title": "Schubert and colleagues, Stenkul Fiord isotopes and the alligator and turtle fossils in the field section",
+        "url": "https://schubertlab.weebly.com/uploads/1/6/8/3/16833266/schubert_et_al_2012_geology.pdf"
+      },
+      "map": "paleomap-50ma",
+      "coordinates": [
+        -37.8957,
+        76.0608
+      ],
+      "modernCoordinates": [
+        -83.59,
+        77.35
+      ],
+      "plateId": 106,
+      "note": "Stenkul Fiord's early Eocene strata preserve fossil wood and pollen, soft-shelled turtles, and a small alligator. The coordinates come from the Arctic forest field synthesis. The area experienced a polar light cycle with a growing season warm enough for a diverse temperate swamp forest. The plate model moves the evidence location to 50 million years ago."
+    },
+    "eocene-sage-creek-brontothere": {
+      "anchor": "Sage Creek Wilderness and western Badlands, South Dakota, United States",
+      "precision": "region",
+      "source": {
+        "title": "Stoffer, USGS preliminary geology of Badlands National Park and Chadron chronology",
+        "url": "https://irma.nps.gov/DataStore/FileSource/Get/2206565?filename=Stoffer_2003_GeologyofBadlandsNationalParkAPreliminaryReport.pdf"
+      },
+      "map": "paleomap-35ma",
+      "coordinates": [
+        -94.236,
+        45.0325
+      ],
+      "modernCoordinates": [
+        -102.69,
+        43.755
+      ],
+      "plateId": 101,
+      "note": "The Chadron Formation in western Badlands National Park preserves large brontotheres and rivers, warm shallow ponds and floodplain deposits. The lower Chadron ash date of 37.2 ± 0.7 million years anchors the age estimate. The marker is the center of the published Western Badlands USGS geology map bounds. The plate model moves the evidence location to 35 million years ago."
+    },
+    "pleistocene-pukaki-ice": {
+      "anchor": "Pukaki terminal moraine belt, Southern Alps, New Zealand",
+      "precision": "region",
+      "source": {
+        "title": "Doughty and colleagues, dated Pukaki moraine belts, including 20.27 ± 0.60 ka",
+        "url": "https://pubs.geoscienceworld.org/gsa/geology/article-abstract/43/5/407/131837/Mismatch-of-glacier-extent-and-summer-insolation"
+      },
+      "map": "paleomist-22500-bp",
+      "coordinates": [
+        170.1678,
+        -44.1774
+      ],
+      "note": "Mapped moraines in the Pukaki basin date a full-glacial advance to about 20.27 thousand years ago. The marker lies in the mapped terminal moraine region. The global ice layer provides age context, and the local moraine reconstruction provides the valley geometry."
+    },
+    "pleistocene-mungo-lunette": {
+      "anchor": "Lake Mungo and the eastern lunette, Willandra Lakes, New South Wales, Australia",
+      "precision": "region",
+      "source": {
+        "title": "Willandra Lakes luminescence and radiocarbon reassessment, including Zanci Unit drying interval",
+        "url": "https://doi.org/10.1016/j.quageo.2025.101678"
+      },
+      "map": "paleomist-22500-bp",
+      "coordinates": [
+        143.083,
+        -33.75
+      ],
+      "note": "Zanci Unit sands and pelletal clays preserve a period of widespread drying in the Willandra Lakes from about 24.5 to 16 thousand years ago. The marker represents the Lake Mungo basin and adjacent eastern dune belt. Global coastlines cannot portray this inland lake level."
+    },
+    "holocene-takarkori-wetland": {
+      "anchor": "Takarkori wadi and rock shelter area, Tadrart Acacus, Libya",
+      "precision": "region",
+      "source": {
+        "title": "Van Neer and colleagues, Takarkori fish, Holocene hydrography and field map",
+        "url": "https://doi.org/10.1371/journal.pone.0228588"
+      },
+      "map": "coast-8500-bp",
+      "coordinates": [
+        10.51969,
+        24.53714
+      ],
+      "note": "Fish bones and pollen at Takarkori document aquatic habitats and a wetter early-Holocene landscape in the Acacus. The archaeology team's paper gives the present-day shelter coordinates. The wetland view represents the surrounding landscape rather than a known lake outline."
+    },
+    "holocene-one-tree-reef": {
+      "anchor": "One Tree Reef core transects, southern Great Barrier Reef, Australia",
+      "precision": "region",
+      "source": {
+        "title": "One Tree Reef core transects, coordinates and growth stages",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0037073819302088"
+      },
+      "map": "coast-6500-bp",
+      "coordinates": [
+        152.08751,
+        -23.50358
+      ],
+      "note": "Dated cores record shallow branching coral framework after about 7,000 years BP as the reef caught up with the sea surface. The position is from the study's core table. Modern reef and island outlines cannot be inferred from the global sea-level model."
+    },
+    "little-ice-age-glacier-bay": {
+      "anchor": "Glacier Bay mouth, Icy Strait, southeastern Alaska, United States",
+      "precision": "region",
+      "source": {
+        "title": "National Park Service, Glacier Bay glacial history and Lingít cultural memory",
+        "url": "https://www.nps.gov/glba/learn/nature/glacier-bay-s-glacial-history.htm"
+      },
+      "map": "present-day",
+      "coordinates": [
+        -135.99511,
+        58.41256
+      ],
+      "note": "The Little Ice Age glacier filled Glacier Bay and reached into Icy Strait near its maximum around 1750. The NPS marine survey's station at the bay mouth locates the area. Geological studies and Huna Tlingit oral histories inform the reconstruction. The map shows the modern coastline as a reference.",
+      "coordinateKind": "evidence"
+    },
+    "little-ice-age-franz-josef": {
+      "anchor": "Franz Josef Glacier/Kā Roimata o Hine Hukatere, Waiho Valley, New Zealand",
+      "precision": "region",
+      "source": {
+        "title": "McKinzey and colleagues, dated moraine chronology, survey map and glacier coordinates",
+        "url": "https://doi.org/10.1080/03014223.2004.9517774"
+      },
+      "map": "present-day",
+      "coordinates": [
+        170.16667,
+        -43.43333
+      ],
+      "note": "Tree ages and mapped moraines show that the glacier's Little Ice Age maximum culminated before 1600 CE. The source study provides the glacier coordinates and documents temperate rainforest on the lower slopes. The marker represents the valley, and the present-day coastline provides context.",
+      "coordinateKind": "evidence"
+    },
+    "war-bronze-kadesh": {
+      "map": "present-day",
+      "coordinates": [
+        36.52,
+        34.558
+      ],
+      "precision": "area",
+      "anchor": "Tell Nebi Mend, ancient Kadesh",
+      "source": {
+        "title": "ToposText, Laodicea ad Libanum/Kadesh at Tell Nebi Mend",
+        "url": "https://topostext.org/place/346365ULaL"
+      },
+      "note": "The mound anchors the battlefield area. The exact Egyptian camp position and Bronze Age riverbanks are uncertain."
+    },
+    "war-4bce-trapezus": {
+      "map": "present-day",
+      "coordinates": [
+        39.728,
+        41.006
+      ],
+      "precision": "area",
+      "anchor": "Ancient Trapezus, Trabzon",
+      "source": {
+        "title": "Digital Atlas of the Roman Empire, Trapezous WGS84 position",
+        "url": "https://imperium.ahlfeldt.se/places/21165.html"
+      },
+      "note": "Trapezus anchors the scene. Xenophon names nearby villages but does not give a recoverable market location."
+    },
+    "war-1c-jerusalem": {
+      "map": "present-day",
+      "coordinates": [
+        35.236,
+        31.773
+      ],
+      "precision": "area",
+      "anchor": "Lower city ridge south of the Temple Mount",
+      "source": {
+        "title": "Levantine Ceramics Project, Jerusalem, City of David/Ophel/Silwan coordinates",
+        "url": "https://www.levantineceramics.org/sites/2709-jerusalem-city-of-david-ophel-silwan"
+      },
+      "note": "The archaeological ridge is the setting. The doorway and people are representative reconstructions."
+    },
+    "war-2c-dacia": {
+      "map": "present-day",
+      "coordinates": [
+        23.308,
+        45.622
+      ],
+      "precision": "area",
+      "anchor": "Uplands around Sarmizegetusa Regia",
+      "source": {
+        "title": "Fonte et al., survey showing site coordinates and surrounding camps",
+        "url": "https://www.mdpi.com/2076-3263/11/1/17"
+      },
+      "note": "The published Dacian capital coordinate locates the surrounding campaign landscape. The scene represents one of several camp ridges."
+    },
+    "war-4c-coche": {
+      "map": "present-day",
+      "coordinates": [
+        44.554,
+        33.098
+      ],
+      "precision": "area",
+      "anchor": "Coche / Veh Ardashir archaeological area",
+      "source": {
+        "title": "Enrico Foietta, survey and GIS of Al-Mada'in, Table 1 coordinates",
+        "url": "https://cris.unibo.it/retrieve/ec403161-f360-435d-9a9b-1488453bb7c5/978-3-447-11873-6_Free%20Open%20Access%20Download_compressed.pdf"
+      },
+      "note": "Foietta’s Coche–Veh Ardashir coordinate locates the ancient urban area. The army’s camp and the nearest 363 riverbank are approximate."
+    },
+    "war-6c-rome": {
+      "map": "present-day",
+      "coordinates": [
+        12.471,
+        41.892
+      ],
+      "precision": "area",
+      "anchor": "Tiber reach near the former Pons Aurelius",
+      "source": {
+        "title": "Digital Atlas of the Roman Empire, Pons Aurelius and its WGS84 reference",
+        "url": "https://imperium.ahlfeldt.se/places/39600.html"
+      },
+      "note": "The modern Ponte Sisto marks a proposed ancient bridge location in the relevant Tiber reach. The individual mills' sites are unknown."
+    },
+    "war-8c-changan": {
+      "map": "present-day",
+      "coordinates": [
+        108.958,
+        34.296
+      ],
+      "precision": "area",
+      "anchor": "Tang Chang’an, referenced at Daming Palace",
+      "source": {
+        "title": "UNESCO, Silk Roads component 1442-003, Daming Palace coordinates",
+        "url": "https://whc.unesco.org/en/list/1442/maps/"
+      },
+      "note": "Daming Palace is a locator for the Tang capital. The street is a reconstruction based on the setting in the poem."
+    },
+    "war-9c-paris": {
+      "map": "present-day",
+      "coordinates": [
+        2.345,
+        48.855
+      ],
+      "precision": "area",
+      "anchor": "Île de la Cité, near the present Palais de Justice",
+      "source": {
+        "title": "French Ministry of Justice, location of the Palais de Justice on Île de la Cité",
+        "url": "https://www.cours-appel.justice.fr/sites/default/files/2025-02/livret%20palais%20de%20justice.pdf"
+      },
+      "note": "Modern reference point on the defended island. The ninth-century river edge and bridge positions differ from the present embankments."
+    },
+    "war-10c-maldon": {
+      "map": "present-day",
+      "coordinates": [
+        0.702,
+        51.718
+      ],
+      "precision": "area",
+      "anchor": "Northey Island crossing area, Blackwater Estuary",
+      "source": {
+        "title": "National Trust Heritage Records, MNA108882 historic grid reference",
+        "url": "https://heritagerecords.nationaltrust.org.uk/HBSMR/MonRecord.aspx?skin=printerfriendly&uid=MNA108882"
+      },
+      "note": "Converted from National Trust grid TL 8675 0557. The island and channel have changed shape and the battlefield identification is probable."
+    },
+    "war-12c-hattin": {
+      "map": "present-day",
+      "coordinates": [
+        35.459,
+        32.8
+      ],
+      "precision": "area",
+      "anchor": "Horns of Hattin battlefield area",
+      "source": {
+        "title": "Israel Nature and Parks Authority, Horns of Hattin park and mapped trail",
+        "url": "https://www.parks.org.il/trip/%D7%A7%D7%A6%D7%A8-%D7%95%D7%A7%D7%95%D7%9C%D7%A2-%D7%94%D7%99%D7%A1%D7%98%D7%95%D7%A8%D7%99%D7%94-%D7%AA%D7%A6%D7%A4%D7%99%D7%95%D7%AA-%D7%95%D7%A4%D7%A8%D7%99%D7%97%D7%95%D7%AA-%D7%91%D7%A7%D7%A8/"
+      },
+      "note": "The two hills anchor the battle area. The individual group and camera viewpoint are representative."
+    },
+    "war-13c-hakata": {
+      "map": "present-day",
+      "coordinates": [
+        130.352,
+        33.585
+      ],
+      "precision": "area",
+      "anchor": "Surviving Genkō Bōrui area, Nishijin, Hakata Bay",
+      "source": {
+        "title": "Fukuoka Prefecture, mapped Genko Wall sites, Nishijin map reference",
+        "url": "https://www.crossroadfukuoka.jp/en/spot/12574"
+      },
+      "note": "A surviving wall sector anchors the bay. The modern coastline lies farther out in this sector. The scroll does not locate a particular viewer or vessel at this point."
+    },
+    "war-15c-constantinople": {
+      "map": "present-day",
+      "coordinates": [
+        28.979,
+        41.021
+      ],
+      "precision": "area",
+      "anchor": "Mouth of the Golden Horn between the historic peninsula and Galata",
+      "source": {
+        "title": "UNESCO, historic peninsula and Golden Horn harbor setting",
+        "url": "https://whc.unesco.org/en/list/356/"
+      },
+      "note": "The marker locates the old harbor entrance. The 1453 shore, harbor boom and ship positions are approximate."
+    },
+    "war-17c-magdeburg": {
+      "map": "present-day",
+      "coordinates": [
+        11.641,
+        52.131
+      ],
+      "precision": "area",
+      "anchor": "Historic Magdeburg, near Johanniskirche",
+      "source": {
+        "title": "Kirchbau, Johanniskirche location and record of the 1631 destruction",
+        "url": "https://www.kirchbau.de/300_datenblatt.php?id=673"
+      },
+      "note": "Johanniskirche anchors the old town. The scene combines details from the account without assigning them to an individual surviving doorway."
+    },
+    "war-18c-quebec": {
+      "map": "present-day",
+      "coordinates": [
+        -71.2334,
+        46.8142
+      ],
+      "precision": "site",
+      "anchor": "Hôpital-Général de Québec Monastery",
+      "source": {
+        "title": "Québec Cultural Heritage Register entry 92547, latitude and longitude",
+        "url": "https://www.patrimoine-culturel.gouv.qc.ca/rpcq/detail.do?id=92547&methode=consulter&type=bien"
+      },
+      "note": "The provincial entry locates the surviving complex. The room and people represent the wartime use of the site."
+    },
+    "war-19c-balaklava": {
+      "map": "present-day",
+      "coordinates": [
+        33.598,
+        44.498
+      ],
+      "precision": "area",
+      "anchor": "Northern inner Balaklava Harbor",
+      "source": {
+        "title": "Sea-Seek Black Sea guide, Balaklava harbor map",
+        "url": "https://www.sea-seek.com/en/Balaklava"
+      },
+      "note": "The inner harbor marks the setting. The particular loading point and shoreline fittings are approximate."
+    },
+    "war-20c-aldwych": {
+      "map": "present-day",
+      "coordinates": [
+        -0.1159,
+        51.5119
+      ],
+      "precision": "site",
+      "anchor": "Aldwych Underground station, Strand/Surrey Street",
+      "source": {
+        "title": "Historic England 1401034, Aldwych Underground Station, TQ 30845 80901",
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1401034?section=official-list-entry"
+      },
+      "note": "Historic England’s station reference was transformed from the British National Grid. The marker represents the station above the underground shelter."
+    },
+    "war-contemporary-sarajevo": {
+      "map": "present-day",
+      "coordinates": [
+        18.4322,
+        43.8568
+      ],
+      "precision": "site",
+      "anchor": "Sarajevo Brewery, Franjevačka 15, Bistrik",
+      "source": {
+        "title": "Sarajevo Brewery map, mapped building at Franjevačka 15",
+        "url": "https://mapcarta.com/W27449006"
+      },
+      "note": "The building complex is the recorded water point. The scene does not assign the camera to a specific tap or depict the shell impact."
+    },
+    "life-4bce-pnyx": {
+      "map": "present-day",
+      "coordinates": [
+        23.719,
+        37.971
+      ],
+      "precision": "area",
+      "anchor": "Pnyx, Athens",
+      "source": {
+        "title": "American School of Classical Studies at Athens, Pnyx excavations",
+        "url": "https://www.ascsa.edu.gr/uploads/media/hesperia/148378.pdf"
+      },
+      "note": "The marker identifies the documented site or area for this reconstruction."
+    },
+    "life-1c-xuanquan": {
+      "map": "present-day",
+      "coordinates": [
+        95.32944,
+        40.26472
+      ],
+      "precision": "site",
+      "anchor": "Site of Xuanquan Posthouse, Gansu",
+      "source": {
+        "title": "UNESCO, Silk Roads component 1442-021",
+        "url": "https://whc.unesco.org/en/list/1442/maps/"
+      },
+      "note": "The marker identifies the archaeological remains of the relay station."
+    },
+    "life-2c-ostia": {
+      "map": "present-day",
+      "coordinates": [
+        12.289,
+        41.756
+      ],
+      "precision": "area",
+      "anchor": "Grandi Horrea, Ostia Antica",
+      "source": {
+        "title": "Ostia Antica Archaeological Park, Grandi Horrea",
+        "url": "https://ostiaantica.cultura.gov.it/en/educational-panels-and-maps/larea-del-teatro/grandi-horrea/"
+      },
+      "note": "The marker identifies the documented site or area for this reconstruction."
+    },
+    "life-4c-lateran": {
+      "map": "present-day",
+      "coordinates": [
+        12.506,
+        41.886
+      ],
+      "precision": "area",
+      "anchor": "Archbasilica of St. John Lateran, Rome",
+      "source": {
+        "title": "Vatican Museums, Excavations of St. John Lateran",
+        "url": "https://www.museivaticani.va/content/museivaticani/en/patrimonio-naturale-archeologico/aree-archeologiche/scavi-di-s--giovanni-in-laterano.html"
+      },
+      "note": "The marker identifies the documented site or area for this reconstruction."
+    },
+    "life-6c-hagia": {
+      "map": "present-day",
+      "coordinates": [
+        28.98,
+        41.009
+      ],
+      "precision": "area",
+      "anchor": "Hagia Sophia, Istanbul",
+      "source": {
+        "title": "UNESCO, Historic Areas of Istanbul",
+        "url": "https://whc.unesco.org/en/list/356/"
+      },
+      "note": "The marker identifies the documented site or area for this reconstruction."
+    },
+    "life-8c-nara": {
+      "map": "present-day",
+      "coordinates": [
+        135.84,
+        34.689
+      ],
+      "precision": "area",
+      "anchor": "Great Buddha Hall precinct, Tōdai-ji",
+      "source": {
+        "title": "Tōdai-ji, History of the temple in the eighth century",
+        "url": "https://www.todaiji.or.jp/en/history/narajidai/"
+      },
+      "note": "The marker identifies the documented site or area for this reconstruction."
+    },
+    "life-10c-azahara": {
+      "map": "present-day",
+      "coordinates": [
+        -4.868,
+        37.888
+      ],
+      "precision": "area",
+      "anchor": "Madinat al-Zahra archaeological site",
+      "source": {
+        "title": "UNESCO, Caliphate City of Medina Azahara nomination",
+        "url": "https://whc.unesco.org/en/documents/160487"
+      },
+      "note": "The marker identifies the documented site or area for this reconstruction."
+    },
+    "life-12c-angkor-stone": {
+      "map": "present-day",
+      "coordinates": [
+        103.867,
+        13.413
+      ],
+      "precision": "area",
+      "anchor": "Angkor Wat galleries",
+      "source": {
+        "title": "APSARA National Authority, Angkor Wat",
+        "url": "https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/"
+      },
+      "note": "The marker identifies the documented site or area for this reconstruction."
+    },
+    "life-13c-murano": {
+      "map": "present-day",
+      "coordinates": [
+        12.355,
+        45.458
+      ],
+      "precision": "area",
+      "anchor": "Murano, Venetian Lagoon",
+      "source": {
+        "title": "Murano Glass Museum, Rooms 1 and 2",
+        "url": "https://museovetro.visitmuve.it/wp-content/uploads/2020/09/SCHEDE-DI-SALA-Museo-del-Vetro-ENG-OK.pdf"
+      },
+      "note": "The marker identifies the documented site or area for this reconstruction."
+    },
+    "life-15c-mainz": {
+      "map": "present-day",
+      "coordinates": [
+        8.272,
+        49.999
+      ],
+      "precision": "area",
+      "anchor": "Historic center of Mainz",
+      "source": {
+        "title": "City of Mainz, Gutenberg and his time",
+        "url": "https://www.gutenberg.de/en/microsite/gutenberg/zeit/zeitleiste_gutenberg"
+      },
+      "note": "The marker identifies the documented site or area for this reconstruction."
+    },
+    "life-17c-padua": {
+      "map": "present-day",
+      "coordinates": [
+        11.876,
+        45.406
+      ],
+      "precision": "area",
+      "anchor": "Historic Padua",
+      "source": {
+        "title": "Museo Galileo, Sidereus Nuncius",
+        "url": "https://www2.museogalileo.it/en/library-and-research-institute/projects/meet-galileo/38-works/464-sidereus-nuncius-the-starry-messenger-1610.html"
+      },
+      "note": "The marker identifies the documented site or area for this reconstruction."
+    },
+    "life-18c-jaipur": {
+      "map": "present-day",
+      "coordinates": [
+        75.825,
+        26.925
+      ],
+      "precision": "area",
+      "anchor": "Jantar Mantar, Jaipur",
+      "source": {
+        "title": "UNESCO, The Jantar Mantar, Jaipur",
+        "url": "https://whc.unesco.org/en/list/1338/"
+      },
+      "note": "The marker identifies the documented site or area for this reconstruction."
+    },
+    "life-19c-valentia": {
+      "map": "present-day",
+      "coordinates": [
+        -10.333,
+        51.913
+      ],
+      "precision": "area",
+      "anchor": "Foilhommerum Bay, Valentia Island",
+      "source": {
+        "title": "Library of Congress, Laying the Atlantic Cable, Valentia Bay",
+        "url": "https://www.loc.gov/item/93504720/"
+      },
+      "note": "The marker identifies the documented site or area for this reconstruction."
+    },
+    "war-20c-pozieres": {
+      "map": "present-day",
+      "coordinates": [
+        2.73,
+        50.041
+      ],
+      "precision": "area",
+      "anchor": "Pozières battlefield area",
+      "source": {
+        "title": "Australian War Memorial, Fromelles and Pozières",
+        "url": "https://www.awm.gov.au/visit/exhibitions/anzac-voices/fromelles-pozieres"
+      },
+      "note": "The marker identifies the documented site or area for this reconstruction."
+    },
+    "stone-dmanisi-flaking": {
+      "map": "present-day",
+      "coordinates": [
+        44.343,
+        41.337
+      ],
+      "precision": "area",
+      "anchor": "Dmanisi paleoanthropological site",
+      "source": {
+        "title": "Ferring et al., Earliest human occupations at Dmanisi",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21646521/"
+      },
+      "note": "The marker identifies the documented archaeological area.",
+      "coordinateKind": "evidence"
+    },
+    "stone-boxgrove": {
+      "map": "present-day",
+      "coordinates": [
+        -0.711,
+        50.864
+      ],
+      "precision": "area",
+      "anchor": "Boxgrove archaeological area",
+      "source": {
+        "title": "UCL, The Horse Butchery Site at Boxgrove",
+        "url": "https://www.ucl.ac.uk/social-historical-sciences/publications/2020/aug/horse-butchery-site-lower-palaeolithic-hominin-behaviour-boxgrove-uk"
+      },
+      "note": "The marker identifies the documented archaeological area.",
+      "coordinateKind": "evidence"
+    },
+    "stone-lascaux-pigments": {
+      "map": "present-day",
+      "coordinates": [
+        1.168,
+        45.053
+      ],
+      "precision": "area",
+      "anchor": "Lascaux cave area, Montignac",
+      "source": {
+        "title": "French Ministry of Culture, Techniques at Lascaux",
+        "url": "https://archeologie.culture.gouv.fr/lascaux/en/techniques"
+      },
+      "note": "The marker identifies the documented archaeological area.",
+      "coordinateKind": "evidence"
+    },
+    "stone-jebel-sahaba": {
+      "map": "present-day",
+      "coordinates": [
+        31.35,
+        21.87
+      ],
+      "precision": "region",
+      "anchor": "Lower Nubian Nile Valley near Wadi Halfa, Sudan",
+      "source": {
+        "title": "Crevecoeur et al., Figure S1, Late Pleistocene sites in the Nile Valley",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8159958/"
+      },
+      "note": "The point locates the general area of Jebel Sahaba and Wadi Halfa. The shoreline shown today is not the Pleistocene riverbank.",
+      "coordinateKind": "evidence"
+    },
+    "stone-starcarr-antler": {
+      "map": "present-day",
+      "coordinates": [
+        -0.42,
+        54.215
+      ],
+      "precision": "area",
+      "anchor": "Star Carr settlement area",
+      "source": {
+        "title": "Star Carr Archaeology Project, Antler headdresses",
+        "url": "https://www.starcarr.com/headdress.html"
+      },
+      "note": "The marker identifies the documented archaeological area.",
+      "coordinateKind": "evidence"
+    },
+    "stone-tybrind-boat": {
+      "map": "present-day",
+      "coordinates": [
+        9.782,
+        55.399
+      ],
+      "precision": "area",
+      "anchor": "Tybrind Vig inlet, western Funen",
+      "source": {
+        "title": "Søren H. Andersen, Denmark: Mesolithic Coastal Landscapes Submerged",
+        "url": "https://doi.org/10.1007/978-3-030-37367-2_3"
+      },
+      "note": "The marker identifies the documented archaeological area.",
+      "coordinateKind": "evidence"
+    },
+    "stone-barnenez-building": {
+      "map": "present-day",
+      "coordinates": [
+        -3.859,
+        48.667
+      ],
+      "precision": "area",
+      "anchor": "Barnenez cairn, Plouezoc’h",
+      "source": {
+        "title": "French Ministry of Culture, Cairn de Barnenez",
+        "url": "https://www.culture.gouv.fr/rechercher-une-publication-du-ministere-de-la-culture/repertoire-des-informations-publiques/Monuments-nationaux/cairn-de-barnenez?step=288784"
+      },
+      "note": "The marker identifies the documented archaeological area.",
+      "coordinateKind": "evidence"
+    },
+    "stone-kilianstaedten": {
+      "map": "present-day",
+      "coordinates": [
+        8.836,
+        50.199
+      ],
+      "precision": "area",
+      "anchor": "Schöneck-Kilianstädten area, Hesse",
+      "source": {
+        "title": "Meyer et al., The massacre mass grave of Schöneck-Kilianstädten",
+        "url": "https://doi.org/10.1073/pnas.1504365112"
+      },
+      "note": "The marker identifies the documented archaeological area.",
+      "coordinateKind": "evidence"
+    },
+    "bronze-uluburun": {
+      "map": "present-day",
+      "coordinates": [
+        29.686,
+        36.133
+      ],
+      "precision": "area",
+      "anchor": "Uluburun headland and wreck area",
+      "source": {
+        "title": "Institute of Nautical Archaeology, Uluburun shipwreck excavation",
+        "url": "https://nauticalarch.org/projects/uluburun-late-bronze-age-shipwreck-excavation/"
+      },
+      "note": "The marker identifies the documented archaeological area.",
+      "coordinateKind": "evidence"
     }
   },
   "climates": {

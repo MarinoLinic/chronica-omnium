@@ -6,9 +6,9 @@
 | --- | --- |
 | ![Chronicle](docs/screenshots/desktop.png) | ![Timeline](docs/screenshots/detail.png) |
 
-| Period scenes | Present-day scene location |
+| 20th-century scenes | Present-day scene location |
 | --- | --- |
-| ![Devonian gallery with a period chooser and scene thumbnails](docs/screenshots/period-scenes.png) | ![A Devonian evidence site on the present-day coastline](docs/screenshots/period-scene-map.png) |
+| ![20th-century gallery showing the Pozières trench reconstruction](docs/screenshots/period-scenes.png) | ![A Devonian evidence site on the present-day coastline](docs/screenshots/period-scene-map.png) |
 
 ![Chronica Omnium workflow diagram](docs/overview.svg)
 

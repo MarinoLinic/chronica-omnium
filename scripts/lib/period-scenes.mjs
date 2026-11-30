@@ -5,11 +5,13 @@ import { imageExtension } from './wikimedia.mjs';
 
 const isId = value => typeof value === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(value);
 const isSource = source => typeof source?.title === 'string' && source.title.trim() && /^https:\/\//.test(source.url);
+const isCoordinate = point => Array.isArray(point) && point.length === 2 && point.every(Number.isFinite) &&
+  Math.abs(point[0]) <= 180 && Math.abs(point[1]) <= 90;
 
 async function validateLocations(scenes, periods) {
   const manifest = await json(at('data/reference/period-scene-locations.json'));
   const errors = [];
-  if (manifest.schemaVersion !== 1 || !manifest.maps || !manifest.locations) {
+  if (manifest.schemaVersion !== 1 || !manifest.maps?.['present-day'] || !manifest.locations) {
     return [{ id: 'period-scene-locations', message: 'Invalid scene location manifest' }];
   }
   for (const [id, map] of Object.entries(manifest.maps)) {
@@ -67,10 +69,10 @@ async function validateLocations(scenes, periods) {
     }
   }
   for (const [id, location] of Object.entries(manifest.locations)) {
-    const point = location?.coordinates;
     if (!Object.hasOwn(scenes, id) || !Object.hasOwn(manifest.maps, location?.map) ||
-        !Array.isArray(point) || point.length !== 2 || !point.every(Number.isFinite) ||
-        Math.abs(point[0]) > 180 || Math.abs(point[1]) > 90 || !['site', 'area', 'region'].includes(location.precision) ||
+        !isCoordinate(location.coordinates) ||
+        (location.modernCoordinates != null && !isCoordinate(location.modernCoordinates)) ||
+        !['site', 'area', 'region'].includes(location.precision) ||
         !isSource(location.source)) {
       errors.push({ id, message: 'Invalid scene location or basemap reference' });
     }

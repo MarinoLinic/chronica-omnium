@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect } from 'react';
+import { useEffect, useLayoutEffect, useRef } from 'react';
 import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import timeScales from '../generated/time-scales.json';
 import manifest from '../../data/reference/period-scenes.json';
@@ -130,6 +130,7 @@ function SceneIndex() {
 function SceneGallery({period, sceneId}) {
   const navigate = useNavigate();
   const { state, hash } = useLocation();
+  const thumbnails = useRef(null);
   const scenes = galleries[period.id] || [];
   const active = sceneId == null ? 0 : scenes.findIndex(scene => scene.id === sceneId);
   const scene = scenes[active];
@@ -145,6 +146,16 @@ function SceneGallery({period, sceneId}) {
     else window.scrollTo({ top: 0, behavior: 'instant' });
     // Switching photos or selecting a map preserves the gallery position.
   }, [period.id]);
+  useLayoutEffect(() => {
+    const list = thumbnails.current;
+    if (!list || list.scrollWidth <= list.clientWidth) return;
+    const selected = list.children[active];
+    if (!selected) return;
+    const frame = list.getBoundingClientRect();
+    const item = selected.getBoundingClientRect();
+    if (item.left < frame.left) list.scrollLeft += item.left - frame.left;
+    else if (item.right > frame.right) list.scrollLeft += item.right - frame.right;
+  }, [period.id, active]);
   const step = direction => {
     const next = scenes[active + direction];
     if (next) navigate(pathFor(period, next) + hash, { replace: true, state });
@@ -188,7 +199,7 @@ function SceneGallery({period, sceneId}) {
                 <button type="button" aria-label="Next scene" onClick={() => step(1)} disabled={active === scenes.length - 1}>→</button>
               </div>
             </div>
-            <ol>
+            <ol ref={thumbnails}>
               {scenes.map((option, index) => (
                 <li key={option.id}>
                   <Link to={pathFor(period, option) + hash} state={state} replace aria-current={index === active ? 'true' : undefined} aria-label={option.title}>
