@@ -19,6 +19,7 @@ import PriorityFilter from "./PriorityFilter";
 import { preloadEvent } from "../utils/event-loader";
 import EventLink from "./EventLink";
 import { geographyOptions } from "../utils/geography";
+import { useReaderPosition } from "../utils/reader-position";
 
 const viewerYear = new Date().getFullYear();
 const presets = [
@@ -64,6 +65,7 @@ export default function Timeline() {
   }, [start, end, location.key]);
   const svgRef = useRef(null),
     scroller = useRef(null);
+  useReaderPosition("/timeline", location.search, scroller);
   const [exported, setExported] = useState(null);
   useEffect(
     () => () => {

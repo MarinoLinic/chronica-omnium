@@ -6,9 +6,9 @@
 | --- | --- |
 | ![Chronicle](docs/screenshots/desktop.png) | ![Timeline](docs/screenshots/detail.png) |
 
-| Period scenes | Reconstructed scene location |
+| Period scenes | Present-day scene location |
 | --- | --- |
-| ![Devonian scene with six photo choices](docs/screenshots/period-scenes.png) | ![The Devonian scene on a reconstructed coastline map](docs/screenshots/period-scene-map.png) |
+| ![Devonian gallery with a period chooser and scene thumbnails](docs/screenshots/period-scenes.png) | ![A Devonian evidence site on the present-day coastline](docs/screenshots/period-scene-map.png) |
 
 ![Chronica Omnium workflow diagram](docs/overview.svg)
 

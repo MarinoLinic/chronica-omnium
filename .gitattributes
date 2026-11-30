@@ -1,6 +1,8 @@
 # Canonical authoring files use LF on every platform. Do not renormalize the
 # preserved spreadsheet-era archive under src/resources/.
 data/** text eol=lf
+# These published map bytes are checked against the scene location manifest.
+public/media/period-maps/*.json text eol=lf
 scripts/** text eol=lf
 tests/** text eol=lf
 src/*.jsx text eol=lf
@@ -13,5 +15,6 @@ legacy/designs/**/*.jsx text eol=lf
 legacy/designs/**/*.css text eol=lf
 legacy/designs/*.html text eol=lf
 docs/** text eol=lf
+docs/screenshots/*.png binary
 package*.json text eol=lf
 *.md text eol=lf

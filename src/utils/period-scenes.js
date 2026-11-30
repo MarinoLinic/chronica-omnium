@@ -36,4 +36,15 @@ export function scenePeriods(scales, viewerYear = new Date().getFullYear()) {
   return [...named, ...centuries];
 }
 
+export function focusedScenePeriods(periods, year) {
+  const human = periods.filter(period => ['century', 'anthropologic', 'archeological'].includes(period.kind));
+  if (human.length && year >= FIRST_GUIDE_CENTURY_YEAR) {
+    const named = human.filter(period => period.kind === 'anthropologic');
+    const depth = Math.max(...named.map(period => period.depth));
+    return human.filter(period => period.kind !== 'anthropologic' || period.depth === depth);
+  }
+  const geologicalDepth = Math.max(...periods.filter(period => period.kind === 'geologic').map(period => period.depth));
+  return periods.filter(period => period.kind !== 'geologic' || period.depth === geologicalDepth);
+}
+
 export const sceneImageUrl = (scene, width) => `/media/period-scenes/${scene.id}-${width}.webp`;

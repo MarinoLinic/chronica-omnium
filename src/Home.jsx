@@ -1,4 +1,4 @@
-import { useState, useMemo, useRef, useEffect } from "react";
+import { useState, useMemo, useRef, useEffect, useLayoutEffect } from "react";
 import { GroupedVirtuoso } from "react-virtuoso";
 import data from "./data";
 import timeScales from "./generated/time-scales.json";
@@ -11,18 +11,39 @@ import { periodLabel, eraForYear } from "./utils/time-scales";
 import { matchesGeography } from "./utils/geography";
 import GeographyFilters from "./components/GeographyFilters";
 import PriorityFilter from "./components/PriorityFilter";
+import { readReaderState, writeReaderState } from "./utils/reader-position";
 export default function Home() {
+  const [saved] = useState(() => readReaderState("chronicle"));
+  const restored = useRef(saved);
+  const position = useRef(null);
   const allData = useMemo(() => filterData(data), []),
     virtuoso = useRef(null), toolbar = useRef(null);
-  const [query, setQuery] = useState(""),
-    [type, setType] = useState(""),
-    [field, setField] = useState(""),
-    [geography, setGeography] = useState({}),
-    [priority, setPriority] = useState(5),
-    [filters, setFilters] = useState(false),
-    [current, setCurrent] = useState(0),
-    [visibleIndex, setVisibleIndex] = useState(0),
+  const [query, setQuery] = useState(saved.query || ""),
+    [type, setType] = useState(saved.type || ""),
+    [field, setField] = useState(saved.field || ""),
+    [geography, setGeography] = useState(saved.geography || {}),
+    [priority, setPriority] = useState(saved.priority ?? 5),
+    [filters, setFilters] = useState(saved.filters || false),
+    [current, setCurrent] = useState(saved.current || 0),
+    [visibleIndex, setVisibleIndex] = useState(saved.index || 0),
     [toolbarHeight,setToolbarHeight] = useState(60);
+  const listKey = JSON.stringify([query,type,field,geography,priority]);
+  const initial = restored.current?.listKey === listKey ? restored.current : null;
+  useLayoutEffect(() => {
+    if (saved.top == null) window.scrollTo({ top: 0, behavior: "instant" });
+  }, [saved]);
+  useLayoutEffect(() => {
+    if (restored.current?.listKey !== listKey) restored.current = null;
+    const save = () => writeReaderState("chronicle", {
+      query, type, field, geography, priority, filters, listKey,
+      ...(position.current?.listKey === listKey ? position.current : null),
+    });
+    window.addEventListener("pagehide", save);
+    return () => {
+      save();
+      window.removeEventListener("pagehide", save);
+    };
+  }, [query, type, field, geography, priority, filters, listKey]);
   useEffect(()=>{
     const observer = new ResizeObserver(([entry])=>setToolbarHeight(entry.target.getBoundingClientRect().height));
     if(toolbar.current)observer.observe(toolbar.current);
@@ -80,8 +101,13 @@ export default function Home() {
           return visibleHeight >= Math.min(80,rect.height/2);
         });
         if (visible) {
-          setCurrent(Number(visible.dataset.periodIndex));
-          setVisibleIndex(Number(visible.dataset.eventIndex));
+          const current = Number(visible.dataset.periodIndex);
+          const index = Number(visible.dataset.eventIndex);
+          setCurrent(current);
+          setVisibleIndex(index);
+          const top = window.scrollY ? visible.getBoundingClientRect().top : null;
+          const headerHeight = document.querySelector(".period-divider")?.getBoundingClientRect().height || 0;
+          position.current = { top, headerHeight, index, current, listKey, width: window.innerWidth };
         }
       });
     };
@@ -93,7 +119,7 @@ export default function Home() {
       window.removeEventListener("resize", update);
       cancelAnimationFrame(frame);
     };
-  }, [records]);
+  }, [records, listKey]);
   const active = Math.min(current, Math.max(0, groups.length - 1));
   const jump = (i) => {
     const next = Math.min(Math.max(0, i), groups.length - 1);
@@ -109,7 +135,9 @@ export default function Home() {
     const rail = window.innerWidth <= 760 ? document.querySelector(".period-rail")?.getBoundingClientRect().height || 0 : 0;
     virtuoso.current?.scrollToIndex({index,align:"start",behavior:"auto",offset:-(toolbar+rail+30)});
   };
-  useEffect(() => { setCurrent(0); setVisibleIndex(0); }, [query,type,field,geography,priority]);
+  useEffect(() => {
+    if (!restored.current) { setCurrent(0); setVisibleIndex(0); }
+  }, [listKey]);
   const top = () => {setCurrent(0);setVisibleIndex(0);};
   const bottom = () => {
     if (!records.length) return;
@@ -119,6 +147,12 @@ export default function Home() {
     virtuoso.current?.scrollToIndex({index:records.length - 1,align:"end",behavior:"auto",offset:tail});
   };
   const era = eraForYear(records[Math.min(visibleIndex,records.length-1)]?.start, timeScales);
+  const initialStory = initial?.top != null && initial.index < records.length ? {
+    index: initial.index,
+    align: "start",
+    // GroupedVirtuoso already offsets a start-aligned story by its sticky heading.
+    offset: initial.width === window.innerWidth ? initial.headerHeight - initial.top : -(toolbarHeight + 32),
+  } : undefined;
   return (
     <div className="chronicle" style={{'--toolbar-size':`${toolbarHeight}px`,'--era-color':era?.color || 'var(--accent)'}}>
       <SiteHeader />
@@ -233,9 +267,10 @@ export default function Home() {
         <main className="chronicle-list">
           {records.length ? (
             <GroupedVirtuoso
-              key={JSON.stringify([query,type,field,geography,priority])}
+              key={listKey}
               ref={virtuoso}
               useWindowScroll
+              initialTopMostItemIndex={initialStory}
               increaseViewportBy={400}
               groupCounts={counts}
               groupContent={(i) => (

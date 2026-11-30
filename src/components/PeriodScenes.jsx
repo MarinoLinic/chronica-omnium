@@ -1,10 +1,11 @@
-import { useEffect, useState } from 'react';
-import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { useEffect, useLayoutEffect } from 'react';
+import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import timeScales from '../generated/time-scales.json';
 import manifest from '../../data/reference/period-scenes.json';
 import geography from '../../data/reference/period-scene-locations.json';
 import { formatYear } from '../utils/dates.js';
-import { sceneImageUrl, scenePeriodGroups, scenePeriods } from '../utils/period-scenes.js';
+import { focusedScenePeriods, sceneImageUrl, scenePeriodGroups, scenePeriods } from '../utils/period-scenes.js';
+import { resumeReaderUrl, useReaderPosition } from '../utils/reader-position.js';
 import SiteHeader from './SiteHeader.jsx';
 import PeriodSceneMap from './PeriodSceneMap.jsx';
 import '../styles/period-scenes.css';
@@ -14,6 +15,8 @@ const galleries = Object.fromEntries(Object.entries(manifest.galleries).map(([pe
   [periodId, scenes.map(id => ({ id, ...manifest.scenes[id] }))]
 ));
 const groupName = Object.fromEntries(scenePeriodGroups);
+const chronological = (a, b) => a.start - b.start || a.end - b.end || a.name.localeCompare(b.name);
+const browsablePeriods = periods.filter(period => galleries[period.id]?.length).sort(chronological);
 const pathFor = (period, scene) => `/scenes/${period.id}${scene ? `/${scene.id}` : ''}`;
 const countLabel = count => `${count} ${count === 1 ? 'scene' : 'scenes'}`;
 
@@ -29,16 +32,20 @@ function periodRange(period) {
 
 function SceneIndex() {
   const [params, setParams] = useSearchParams();
-  const [query, setQuery] = useState('');
+  const { search } = useLocation();
+  useReaderPosition('/scenes', search);
+  const indexState = { indexUrl: '/scenes' + search };
+  const query = params.get('q') || '';
   const showAll = params.get('view') === 'all';
   const year = Number(params.get('year'));
   const hasYear = Number.isSafeInteger(year) && year !== 0;
   const filter = query.trim().toLocaleLowerCase();
-  const matching = periods.filter(period =>
+  const candidates = periods.filter(period =>
     (!hasYear || (year >= period.start && year <= period.end)) &&
     (showAll || galleries[period.id]?.length) &&
     [period.name, period.alt_name, groupName[period.kind]].some(text => text?.toLocaleLowerCase().includes(filter))
   );
+  const matching = hasYear && !showAll && !filter ? focusedScenePeriods(candidates, year) : candidates;
   const cards = showAll ? [] : matching.filter(period =>
     filter || hasYear || galleries[period.id].some(scene => scene.primaryPeriod === period.id)
   );
@@ -60,7 +67,7 @@ function SceneIndex() {
         <p>Photographic reconstructions of past landscapes and everyday life.</p>
       </div>
       <div className="scene-filters">
-        <input type="search" aria-label="Find a period" placeholder="Find a period…" value={query} onChange={event => setQuery(event.target.value)} />
+        <input type="search" aria-label="Find a period" placeholder="Find a period…" value={query} onChange={event => setParam('q', event.target.value)} />
         <div className="scene-filter-modes" aria-label="Period coverage">
           <button type="button" aria-pressed={!showAll} onClick={() => setParam('view', null)}>With scenes</button>
           <button type="button" aria-pressed={showAll} onClick={() => setParam('view', 'all')}>All periods</button>
@@ -77,7 +84,7 @@ function SceneIndex() {
             const [cover] = galleries[period.id];
             return (
               <li key={period.id}>
-                <Link className="scene-card" to={pathFor(period)}>
+                <Link className="scene-card" to={pathFor(period)} state={indexState}>
                   <img
                     src={sceneImageUrl(cover, 640)}
                     srcSet={`${sceneImageUrl(cover, 240)} 240w, ${sceneImageUrl(cover, 640)} 640w`}
@@ -87,6 +94,7 @@ function SceneIndex() {
                   <span className="scene-card-label">
                     <strong>{period.name}</strong>
                     <small>{countLabel(galleries[period.id].length)}</small>
+                    <span className="scene-card-range">{periodRange(period)}</span>
                   </span>
                 </Link>
               </li>
@@ -104,8 +112,11 @@ function SceneIndex() {
             <ul>
               {group.map(period => (
                 <li key={period.id} style={{ '--period-depth': Math.min(period.depth, 3) }}>
-                  <Link to={pathFor(period)}>{period.name}</Link>
-                  <small>{galleries[period.id]?.length ? countLabel(galleries[period.id].length) : period.speculative ? 'Speculative' : 'No scenes yet'}</small>
+                  <Link to={pathFor(period)} state={indexState}>
+                    <strong>{period.name}</strong>
+                    <small>{periodRange(period)}</small>
+                  </Link>
+                  <small>{galleries[period.id]?.length ? countLabel(galleries[period.id].length) : 'No scenes yet'}</small>
                 </li>
               ))}
             </ul>
@@ -118,14 +129,25 @@ function SceneIndex() {
 
 function SceneGallery({period, sceneId}) {
   const navigate = useNavigate();
+  const { state, hash } = useLocation();
   const scenes = galleries[period.id] || [];
   const active = sceneId == null ? 0 : scenes.findIndex(scene => scene.id === sceneId);
   const scene = scenes[active];
   const location = geography.locations[scene?.id];
   const map = geography.maps[location?.map];
+  const options = scenes.length ? browsablePeriods : [...browsablePeriods, period].sort(chronological);
+  const periodIndex = options.indexOf(period);
+  const previous = options[periodIndex - 1];
+  const next = options[periodIndex + 1];
+  useLayoutEffect(() => {
+    const target = hash && document.getElementById(hash.slice(1));
+    if (target) target.scrollIntoView();
+    else window.scrollTo({ top: 0, behavior: 'instant' });
+    // Switching photos or selecting a map preserves the gallery position.
+  }, [period.id]);
   const step = direction => {
     const next = scenes[active + direction];
-    if (next) navigate(pathFor(period, next), { replace: true });
+    if (next) navigate(pathFor(period, next) + hash, { replace: true, state });
   };
   function stepWithKeys(event) {
     const direction = event.key === 'ArrowLeft' ? -1 : event.key === 'ArrowRight' ? 1 : 0;
@@ -137,14 +159,25 @@ function SceneGallery({period, sceneId}) {
 
   return (
     <>
-      <Link className="scene-back" to="/scenes">← Browse periods</Link>
+      <Link className="scene-back" to={state?.indexUrl || resumeReaderUrl('/scenes')}>← All scenes</Link>
       <div className="scene-heading scene-period-heading">
         <h1>{period.name}</h1>
-        <p>{periodRange(period)}{map && <> <a className="scene-map-link" href="#scene-location">View on map ↓</a></>}</p>
+        <p>{periodRange(period)}{scene && <> <a className="scene-map-link" href="#scene-location">View on map ↓</a></>}</p>
       </div>
+      <nav className="scene-period-nav" aria-label="Browse scene periods">
+        {previous ? <Link to={pathFor(previous)} state={state} aria-label={`Previous period: ${previous.name}`}><span aria-hidden="true">←</span><span>{previous.name}</span></Link> : <span />}
+        <select
+          aria-label="Choose a period"
+          value={period.id}
+          onChange={event => navigate(`/scenes/${event.target.value}`, { state })}
+        >
+          {options.map(option => <option key={option.id} value={option.id}>{option.name}</option>)}
+        </select>
+        {next ? <Link to={pathFor(next)} state={state} aria-label={`Next period: ${next.name}`}><span>{next.name}</span><span aria-hidden="true">→</span></Link> : <span />}
+      </nav>
       {!scene ? <p role="status" className="scene-empty">
         {sceneId ? 'This scene could not be found.' : period.speculative ? 'This period refers to a speculative future.' : 'No scenes for this period yet.'}
-        {sceneId && scenes.length > 0 && <> <Link to={pathFor(period)}>Open the gallery</Link></>}
+        {sceneId && scenes.length > 0 && <> <Link to={pathFor(period)} state={state}>Open the gallery</Link></>}
       </p> : (
         <div className="scene-viewer">
           <section className="scene-picker" aria-label="Choose a scene" onKeyDown={stepWithKeys}>
@@ -158,7 +191,7 @@ function SceneGallery({period, sceneId}) {
             <ol>
               {scenes.map((option, index) => (
                 <li key={option.id}>
-                  <Link to={pathFor(period, option)} replace aria-current={index === active ? 'true' : undefined} aria-label={option.title}>
+                  <Link to={pathFor(period, option) + hash} state={state} replace aria-current={index === active ? 'true' : undefined} aria-label={option.title}>
                     <img src={sceneImageUrl(option, 240)} alt="" width="240" height="160" loading="lazy" />
                     <span>{option.title}</span>
                   </Link>
@@ -184,15 +217,16 @@ function SceneGallery({period, sceneId}) {
                 <a href={scene.source.url} target="_blank" rel="noreferrer">{scene.source.title} ↗</a>
               </details>
             </figcaption>
-            {map && <PeriodSceneMap
+            <PeriodSceneMap
               key={period.id}
-              mapId={location.map}
+              mapId={location?.map}
               map={map}
+              present={geography.maps['present-day']}
               location={location}
               place={scene.place}
               climate={geography.climates?.[period.id]}
               overview={geography.overviews?.[period.id]}
-            />}
+            />
           </figure>
         </div>
       )}
@@ -205,9 +239,6 @@ export default function PeriodScenes() {
   const period = periods.find(item => item.id === periodId);
   useEffect(() => {
     document.title = `${period?.name || 'Scenes through time'} | Chronica Omnium`;
-    const map = window.location.hash === '#scene-location' && document.getElementById('scene-location');
-    if (map) map.scrollIntoView();
-    else window.scrollTo(0, 0);
     return () => { document.title = 'Chronica Omnium'; };
   }, [period]);
 
@@ -216,7 +247,7 @@ export default function PeriodScenes() {
       <SiteHeader />
       <main className="scene-page">
         {period ? <SceneGallery period={period} sceneId={sceneId} /> :
-          periodId ? <><h1>Period not found</h1><Link className="scene-back" to="/scenes">← Browse periods</Link></> :
+          periodId ? <><h1>Period not found</h1><Link className="scene-back" to={resumeReaderUrl('/scenes')}>← All scenes</Link></> :
           <SceneIndex />}
       </main>
     </>

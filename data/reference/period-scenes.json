@@ -199,6 +199,8 @@
       "pleistocene-sangiran"
     ],
     "geologic-hadean": [
+      "hadean-meteors",
+      "hadean-impact-plume",
       "hadean-lava",
       "hadean-shore",
       "hadean-acasta",
@@ -276,6 +278,8 @@
       "cambrian-siberia"
     ],
     "geologic-carboniferous": [
+      "carboniferous-arthropleura",
+      "carboniferous-hylonomus",
       "carboniferous-joggins",
       "carboniferous-mendip",
       "carboniferous-mazon",
@@ -367,6 +371,8 @@
       "ediacaran-urals"
     ],
     "geologic-cryogenian": [
+      "cryogenian-tropical-glacier",
+      "cryogenian-sea-glacier",
       "cryogenian-garvellach",
       "cryogenian-elatina",
       "cryogenian-namibia",
@@ -427,6 +433,14 @@
       "ediacaran-mistaken",
       "ediacaran-nilpena",
       "ediacaran-nama"
+    ],
+    "18th-century": [
+      "18c-iron-bridge",
+      "18c-nihonbashi"
+    ],
+    "20th-century": [
+      "20c-nyc-subway",
+      "20c-berlin-airlift"
     ]
   },
   "scenes": {
@@ -4288,6 +4302,276 @@
         "1440": {
           "bytes": 266064,
           "sha256": "b978db59166262dfd8ebd00ad6f03dbead0a22c10eb32e87ec04885fd9a5e620"
+        }
+      }
+    },
+    "hadean-meteors": {
+      "title": "Meteors over a dark shore",
+      "place": "An unknown Hadean coast",
+      "date": "About 4.1 billion years ago",
+      "year": -4100000000,
+      "alt": "Three thin meteor streaks above dark waves and a volcanic shoreline at dusk.",
+      "caption": "Asteroid impacts helped reshape the Hadean crust. The shore and the simultaneous meteor trails are imagined. Impact models cannot establish how often a sky like this would have been visible.",
+      "primaryPeriod": "geologic-hadean",
+      "source": {
+        "title": "Marchi et al., Widespread mixing and burial of Earth’s Hadean crust by asteroid impacts",
+        "url": "https://www.nature.com/articles/nature13539"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 2596,
+          "sha256": "fc416d4e2813102130b6de74874ae1e55e961d70ccbc0325714c9a783b295578"
+        },
+        "640": {
+          "bytes": 19744,
+          "sha256": "5aa55371e819a0f5443db986c57d8392c8af1b67392f3d7f44496cd701462a8e"
+        },
+        "1440": {
+          "bytes": 102476,
+          "sha256": "e30ee903d9979551b5a51eb7723eb4ac5640a8f830c70f896d2c919d5973c8e6"
+        }
+      }
+    },
+    "hadean-impact-plume": {
+      "title": "An impact plume offshore",
+      "place": "An unknown Hadean coast",
+      "date": "About 4.1 billion years ago",
+      "year": -4100000000,
+      "alt": "A broad gray-brown plume rises beyond dark open water.",
+      "caption": "This is an imagined view shortly after an offshore impact. Modeling suggests that impacts repeatedly melted, mixed, and buried parts of the early crust. The location and size of this depicted impact are unknown.",
+      "primaryPeriod": "geologic-hadean",
+      "source": {
+        "title": "Marchi et al., Widespread mixing and burial of Earth’s Hadean crust by asteroid impacts",
+        "url": "https://www.nature.com/articles/nature13539"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 4054,
+          "sha256": "aa03ec4d74686c294fd46db9feb41759a5405bddbcc0e9354ef0200c1e77f564"
+        },
+        "640": {
+          "bytes": 35208,
+          "sha256": "bb6e66ba5ec7338b7c652c4fc6a8f30f25fa91faf9718eb37a0ca927117d6a5c"
+        },
+        "1440": {
+          "bytes": 184114,
+          "sha256": "629f8657875326fc44ef7e99c98d1d7100d5328c8d800a6aa2be83103e453e91"
+        }
+      }
+    },
+    "cryogenian-tropical-glacier": {
+      "title": "A glacier near the equator",
+      "place": "What is now South Australia",
+      "date": "About 636 million years ago",
+      "year": -636000000,
+      "alt": "A snow-covered glacier slopes toward a gray inlet, with rocks exposed at the ice margin.",
+      "caption": "Glacial deposits in South Australia record grounded ice near sea level at tropical latitudes during the Marinoan glaciation. Permafrost features and water-laid sediments also point to variation in conditions near the ice margin.",
+      "primaryPeriod": "geologic-cryogenian",
+      "source": {
+        "title": "Williams et al., The Elatina glaciation in South Australia",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0301926807003063"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 5864,
+          "sha256": "3d839d0ceba84edffb969e0f4ae752d566c93c0fabf92c9a674c85b2e518374b"
+        },
+        "640": {
+          "bytes": 50220,
+          "sha256": "0bc1d64a5ba4a4038ed4f987e84d68fbdbd3c5a178fcc910d4fae8200e265c47"
+        },
+        "1440": {
+          "bytes": 250350,
+          "sha256": "4f5a66109e2e5469136ea69e197de5bfbba5cffa803cf1b0b4fa703c155adc47"
+        }
+      }
+    },
+    "cryogenian-sea-glacier": {
+      "title": "Across the sea ice",
+      "place": "What is now Kunene, Namibia",
+      "date": "About 700 million years ago",
+      "year": -700000000,
+      "alt": "Wind-scoured ice reaches the horizon beyond a dark rocky headland.",
+      "caption": "Chuos Formation sediments preserve evidence of glaciers that reached the sea. An almost continuous frozen ocean is a Snowball Earth model of peak glaciation. Its exact extent remains uncertain, and some land likely remained exposed.",
+      "primaryPeriod": "geologic-cryogenian",
+      "source": {
+        "title": "Lechte et al., Subglacial meltwater supported aerobic marine habitats during Snowball Earth",
+        "url": "https://doi.org/10.1073/pnas.1909165116"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 2810,
+          "sha256": "f0cc293ac6ddde46e3f308d0465614bd44c944da8b42f5bd1527373df6f953b7"
+        },
+        "640": {
+          "bytes": 24144,
+          "sha256": "65e70c44c8be8583d5871b8c56baa03762bc80b953e446e6a4d04f1b9b60b05e"
+        },
+        "1440": {
+          "bytes": 124878,
+          "sha256": "ba26e507ee4a266d42b2f6ae1388638797cab7c938679c9c0cf5b94c535ba09c"
+        }
+      }
+    },
+    "carboniferous-arthropleura": {
+      "title": "Arthropleura on a river delta",
+      "place": "What is now Howick Bay, Northumberland",
+      "date": "About 326 million years ago",
+      "year": -326000000,
+      "alt": "A long, flat-backed arthropod crosses damp sand beside a stand of spore-bearing plants.",
+      "caption": "A sandstone block at Howick Bay yielded the partial exoskeleton of a giant millipede relative. The deposits record a low delta plain with open woodland near the equator. Its color and the details of its gait are reconstructed.",
+      "primaryPeriod": "geologic-carboniferous",
+      "source": {
+        "title": "Davies et al., Arthropleura remains from the Stainmore Formation",
+        "url": "https://www.repository.cam.ac.uk/items/030d9d3f-4689-46e8-8a00-e64fc31d9c89"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 8336,
+          "sha256": "e27e9bf3f0442d884632b42c599c57e83aa314b12db149c801758af1f0b7debb"
+        },
+        "640": {
+          "bytes": 74180,
+          "sha256": "6f541c4d95c17dad0977cfdf6ceaf3de1b6b575380b7398ac9e3d5af1c72aa2c"
+        },
+        "1440": {
+          "bytes": 331614,
+          "sha256": "4de1ca6ff2e0d5497821fda1c6c50797ab09f330bed02812a9a2aede4ea56d86"
+        }
+      }
+    },
+    "carboniferous-hylonomus": {
+      "title": "A small reptile at Joggins",
+      "place": "What is now Joggins, Nova Scotia",
+      "date": "About 315 million years ago",
+      "year": -315000000,
+      "alt": "A small brown reptile crosses a damp trunk near a hollow in the wood.",
+      "caption": "Hylonomus is one of the earliest known reptiles. Fossils at Joggins occur inside hollows of upright lycopsid trunks. How the animals came to be in the hollows remains debated.",
+      "primaryPeriod": "geologic-carboniferous",
+      "source": {
+        "title": "Grey and Finkel, The Joggins Fossil Cliffs",
+        "url": "https://journals.lib.unb.ca/index.php/ag/article/download/atlgeol.2011.009/atlgeol.2011.009html?inline=1"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 10166,
+          "sha256": "a873c8a2d59b640afa63b520eaa523549b72c61ebdd464182bf0bb489f87471c"
+        },
+        "640": {
+          "bytes": 85582,
+          "sha256": "ab022c9acbcd7c04d162d244cd53e3625ec4938a159a939ccf2972ce68998fc7"
+        },
+        "1440": {
+          "bytes": 362432,
+          "sha256": "6e7f0abd581d288304701a60a2dac7bf6d15a827fba1443b15bfd0bb3cd2b828"
+        }
+      }
+    },
+    "18c-iron-bridge": {
+      "title": "Cast iron over the Severn",
+      "place": "Ironbridge, Shropshire, England",
+      "date": "1781",
+      "year": 1781,
+      "alt": "A red-brown iron arch spans a quiet river below leafless trees.",
+      "caption": "The Iron Bridge opened in 1781. Its cast-iron arch crossed the Severn at the heart of the ironmaking district around Coalbrookdale.",
+      "primaryPeriod": "18th-century",
+      "source": {
+        "title": "Ironbridge Gorge Museum Trust, The Iron Bridge and Tollhouse",
+        "url": "https://www.ironbridge.org.uk/media/w30ozhgj/a4-ibth-access-guide.pdf"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 7784,
+          "sha256": "66ff2592565847f6f9175215caa26c0536c50ba7938eee9ebdf6987272201f53"
+        },
+        "640": {
+          "bytes": 74128,
+          "sha256": "e028125187d3b48847c79e2f5766c0493da6f7274807b1e8b781c248e40b8a80"
+        },
+        "1440": {
+          "bytes": 406854,
+          "sha256": "bd605901a415e014c3eaffb0f4646754cfa7d7242e062f9606ebb60d0e7d0abb"
+        }
+      }
+    },
+    "18c-nihonbashi": {
+      "title": "Fish market at Nihonbashi",
+      "place": "Edo, Japan",
+      "date": "About 1780",
+      "year": 1780,
+      "alt": "Fishmongers sort their catch beside a canal and a wooden bridge.",
+      "caption": "Edo’s fish market grew around Nihonbashi in the early 1600s. The riverside market supplied the city for generations before fish trading moved to Tsukiji in the twentieth century.",
+      "primaryPeriod": "18th-century",
+      "source": {
+        "title": "Japan Ministry of Land, Infrastructure, Transport and Tourism, History of the Tokyo Fish Market",
+        "url": "https://www.mlit.go.jp/tagengo-db/common/001566242.pdf"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 8164,
+          "sha256": "ab9900313c138193e5f11579a3a4c4100ee804fb23fc2e7b301f2237840f0685"
+        },
+        "640": {
+          "bytes": 64586,
+          "sha256": "c38366d7606bcde1d210a72803d3446fb7df7eb243a315a74cd97ffa6ced5cab"
+        },
+        "1440": {
+          "bytes": 281092,
+          "sha256": "c31ac9ebaf590ab60de3eebdf6de69a63786487de47f4ed4c85092558bd843ee"
+        }
+      }
+    },
+    "20c-nyc-subway": {
+      "title": "Under City Hall",
+      "place": "New York City, United States",
+      "date": "About 1905",
+      "year": 1905,
+      "alt": "Passengers in wool coats wait next to a subway car beneath the tiled vaults of City Hall station.",
+      "caption": "New York’s first subway opened in 1904. The City Hall station marked the southern end of the original route and stood out for its tiled arches, skylights, and curved platform.",
+      "primaryPeriod": "20th-century",
+      "source": {
+        "title": "New York Transit Museum, Subway Day",
+        "url": "https://www.nytransitmuseum.org/subway-day/"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 5744,
+          "sha256": "ff521d341b499b353c30df3179a049133a052eea094cd2f2c8d8b9cd519a4f33"
+        },
+        "640": {
+          "bytes": 49572,
+          "sha256": "92ee5d63d0245c1e6a10feb4b11d7525eaa794542e4874f70db81598ded8eec8"
+        },
+        "1440": {
+          "bytes": 235712,
+          "sha256": "45648f3a7a56e0b46e9c2b0d9232b780caa20fa5d2bb1c28886c820c22d1eec1"
+        }
+      }
+    },
+    "20c-berlin-airlift": {
+      "title": "Coal at Tempelhof",
+      "place": "West Berlin, Germany",
+      "date": "Winter 1949",
+      "year": 1949,
+      "alt": "Workers handle sacks on the slushy apron as an aircraft approaches the airport.",
+      "caption": "When West Berlin was cut off from land supplies in 1948, Allied aircrews flew in food, fuel, and other necessities. Coal made up much of the cargo carried by the larger aircraft.",
+      "primaryPeriod": "20th-century",
+      "source": {
+        "title": "Smithsonian National Air and Space Museum, Supplying a City by Air",
+        "url": "https://airandspace.si.edu/stories/editorial/supplying-city-air-berlin-airlift"
+      },
+      "sizes": {
+        "240": {
+          "bytes": 5812,
+          "sha256": "9d82b0e766a933892963f55174c4b292961e2dc1b0765bb66b720887d46674b1"
+        },
+        "640": {
+          "bytes": 45744,
+          "sha256": "4a2259cd6aacb7cf6399d5d86f2d4ef874be0cc54aedc0f69e953f8894be3c6f"
+        },
+        "1440": {
+          "bytes": 220324,
+          "sha256": "3572b2c5e6f6f14392d4523c3f2f05f642654964d81bb37c6f3754eb23f69318"
         }
       }
     }

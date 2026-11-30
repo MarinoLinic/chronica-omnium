@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { readFile } from 'node:fs/promises';
-import { scenePeriods } from '../src/utils/period-scenes.js';
+import { focusedScenePeriods, scenePeriods } from '../src/utils/period-scenes.js';
 
 const scales = JSON.parse(await readFile(new URL('../data/reference/time-scales.json', import.meta.url), 'utf8'));
 
@@ -24,4 +24,20 @@ test('the scene index includes nested periods, speculative bins and contiguous g
   assert.equal(names.get('1st-century').end, 100);
   assert.equal(names.get('17th-century').start, 1601);
   assert.equal(names.get('17th-century').end, 1700);
+});
+
+test('date-linked galleries favor human history or the deepest available geological period', () => {
+  const periods = scenePeriods(scales, 2026);
+  const at = year => periods.filter(period => year >= period.start && year <= period.end);
+  const modern = focusedScenePeriods(at(1781), 1781).map(period => period.id);
+  assert.ok(modern.includes('18th-century'));
+  assert.ok(modern.includes('anthropologic-early-modern-period'));
+  assert.ok(!modern.includes('anthropologic-recorded-history'));
+  assert.ok(!modern.includes('geologic-phanerozoic'));
+  assert.ok(!modern.includes('geologic-holocene'));
+
+  const deep = focusedScenePeriods(at(-385_000_000), -385_000_000).map(period => period.id);
+  assert.ok(deep.includes('geologic-devonian'));
+  assert.ok(!deep.includes('geologic-paleozoic'));
+  assert.ok(!deep.includes('geologic-phanerozoic'));
 });

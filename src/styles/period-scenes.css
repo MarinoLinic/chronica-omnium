@@ -96,6 +96,12 @@
   font: 400 clamp(20px, 2.6vw, 31px)/1.08 var(--serif);
 }
 
+.scene-card-range {
+  flex-basis: 100%;
+  font-size: 13px;
+  color: #d6ded9;
+}
+
 .scene-card:hover .scene-card-label strong { text-decoration: underline; }
 .scene-related-heading { margin: 42px 0 0; font: 400 36px/1.1 var(--serif); }
 
@@ -128,11 +134,15 @@
 }
 
 .scene-period-group a {
+  display: grid;
+  gap: 2px;
   padding: 11px 0;
 }
 
-.scene-period-group a:hover { text-decoration: underline; }
+.scene-period-group a strong { font-weight: 500; }
+.scene-period-group a:hover strong { text-decoration: underline; }
 .scene-period-group small { color: var(--muted); text-align: right; }
+.scene-period-group a small { text-align: left; }
 
 .scene-back {
   display: inline-block;
@@ -146,6 +156,34 @@
 
 .scene-period-heading { margin-bottom: 22px; }
 .scene-period-heading p { font-size: 14px; }
+
+.scene-period-nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(160px, 220px) minmax(0, 1fr);
+  gap: 8px;
+  align-items: stretch;
+  margin-bottom: 18px;
+}
+
+.scene-period-nav a, .scene-period-nav select {
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 7px 12px;
+  font-size: 14px;
+}
+
+.scene-period-nav a {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  justify-self: start;
+  color: var(--accent);
+}
+
+.scene-period-nav a:last-child { justify-self: end; text-align: right; }
+.scene-period-nav a:hover, .scene-period-nav select { background: var(--age-earth); }
+.scene-period-nav select { width: 100%; color: var(--ink); cursor: pointer; }
 
 .scene-viewer {
   display: grid;
@@ -288,6 +326,7 @@
 
 .scene-map-modes {
   display: flex;
+  flex-wrap: wrap;
   gap: 5px;
   margin-bottom: 10px;
 }
@@ -330,9 +369,13 @@
   .scene-page { padding: 22px 18px 45px; }
   .scene-heading { margin-bottom: 16px; }
   .scene-card-label { padding: 10px 10px 12px; }
+  .scene-card-range { font-size: 12px; }
   .scene-cards { gap: 12px; }
   .scene-period-group ul { grid-template-columns: minmax(0, 1fr); }
   .scene-back { margin-bottom: 10px; }
+  .scene-period-nav { grid-template-columns: 44px minmax(0, 1fr) 44px; }
+  .scene-period-nav a { width: 44px; justify-content: center; font-size: 18px; }
+  .scene-period-nav a span:not([aria-hidden]) { display: none; }
   .scene-viewer { grid-template-columns: minmax(0, 1fr); row-gap: 12px; }
   .scene-picker { grid-column: 1; position: static; }
   .scene-photo { grid-row: 2; }

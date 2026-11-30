@@ -10,7 +10,7 @@
         "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/"
       },
       "note": "The present-day coastline provides a geographic reference. Historical shorelines and waterways may differ.",
-      "sha256": "7e7c96be00d8a13f29dc5b018a6380c75f7db8d6b127653bb57123f69f594ca2"
+      "sha256": "bf03a6619fdadf42d8193a12c48c56a3136506b6fb440b32e79f44293fd00ca0"
     },
     "coast-8500-bp": {
       "ageKa": 8.5,
@@ -25,7 +25,7 @@
         "sourceMd5": "179e24bba8673a7197cbdf3bac4361c5"
       },
       "note": "Global sea-level model. The outline estimates land exposure, including land beneath ice. It does not show ice margins, river courses, or detailed local shores. BP is measured from 1950.",
-      "sha256": "bb1b3d626bacf80d9681e5452043bb0560195715fd4192adc77eeb05317fcfbd"
+      "sha256": "e286fbccbba8b85060dd3b70d3180a882b2e213c990a14c73853d565bf28ea4a"
     },
     "coast-4500-bp": {
       "ageKa": 4.5,
@@ -40,7 +40,7 @@
         "sourceMd5": "179e24bba8673a7197cbdf3bac4361c5"
       },
       "note": "Global sea-level model. The outline estimates land exposure, including land beneath ice. It does not show ice margins, river courses, or detailed local shores. BP is measured from 1950.",
-      "sha256": "07b8505445534765a3c50f4c8620872e4675bdec16fd556d4365b0210fcada9c"
+      "sha256": "04c226ff29192eb7c9c9df29a344fb6a60673fe2891856f821a9a768bfe9d89b"
     },
     "coast-7500-bp": {
       "ageKa": 7.5,
@@ -55,7 +55,7 @@
         "sourceMd5": "179e24bba8673a7197cbdf3bac4361c5"
       },
       "note": "Global sea-level model. The outline estimates land exposure, including land beneath ice. It does not show ice margins, river courses, or detailed local shores. BP is measured from 1950.",
-      "sha256": "ff41b46bc935297072a690fcb99afdd3c9e3f6cfd58a7c90bd234bacd3f58324"
+      "sha256": "c345c2f5db32ed4f50d5219aabd395c66325c822d0ac27f9255e6984e7aca36c"
     },
     "coast-6500-bp": {
       "ageKa": 6.5,
@@ -70,7 +70,7 @@
         "sourceMd5": "179e24bba8673a7197cbdf3bac4361c5"
       },
       "note": "Global sea-level model. The outline estimates land exposure, including land beneath ice. It does not show ice margins, river courses, or detailed local shores. BP is measured from 1950.",
-      "sha256": "3a0776c597412225245e55ed2462cc0d2aed82c305f6ce56eb9a125c3c7acd86"
+      "sha256": "1b98e9b979316babe7ac00d023a83a31b571f0aed1a08696fce45c8f51852583"
     },
     "coast-10500-bp": {
       "ageKa": 10.5,
@@ -85,10 +85,10 @@
         "sourceMd5": "179e24bba8673a7197cbdf3bac4361c5"
       },
       "note": "Global sea-level model. The outline estimates land exposure, including land beneath ice. It does not show ice margins, river courses, or detailed local shores. BP is measured from 1950.",
-      "sha256": "29dc99069a7edecb05415b310a727016c3cb0e3016c5621f3a75c48d959d73a3"
+      "sha256": "d8072901a77e97d11b254a313d97ef35e2c34d28e67441d0cc637209dece1a74"
     },
     "coast-8000-bp": {
-      "ageKa": 8.0,
+      "ageKa": 8,
       "source": {
         "title": "De Groeve et al., Historic coastline age raster (AGE 2021)",
         "url": "https://doi.org/10.21942/uva.20029304.v1",
@@ -100,10 +100,10 @@
         "sourceMd5": "179e24bba8673a7197cbdf3bac4361c5"
       },
       "note": "Global sea-level model. The outline estimates land exposure, including land beneath ice. It does not show ice margins, river courses, or detailed local shores. BP is measured from 1950.",
-      "sha256": "b2ab40d7bd8d7eecbdfa05458954aef5034f690a5e856385966dd9348527527a"
+      "sha256": "30c8f4c5c9702d4f0a5510c014c04ad6f9a913d4bbf69884f0b144298a054b8d"
     },
     "coast-7000-bp": {
-      "ageKa": 7.0,
+      "ageKa": 7,
       "source": {
         "title": "De Groeve et al., Historic coastline age raster (AGE 2021)",
         "url": "https://doi.org/10.21942/uva.20029304.v1",
@@ -115,7 +115,7 @@
         "sourceMd5": "179e24bba8673a7197cbdf3bac4361c5"
       },
       "note": "Global sea-level model. The outline estimates land exposure, including land beneath ice. It does not show ice margins, river courses, or detailed local shores. BP is measured from 1950.",
-      "sha256": "fdb063cac2ee43c6bcac5190ad41e0650d1f377c8203b6cda62ab97288c4bcc1"
+      "sha256": "9cac998e8a5f01f2bb8f8426745ef4e43734b478c4ae9350395a870c155863b3"
     },
     "paleomap-515ma": {
       "ageMa": 515,
@@ -130,7 +130,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "b690357c00a8c2446ca6dcda4a1aae82d614114f3996376fb4d83bb4818f04b3"
+      "sha256": "f5f1b692676741a02512d1a18b25ef00da008831d5fd3ba0f44768cd3c1ae195"
     },
     "paleomap-505ma": {
       "ageMa": 505,
@@ -145,7 +145,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "ace47fe38ca412dc035d05f87c93927f91f33488195d483ffc55e86dc284715f"
+      "sha256": "48b4da4a880f9b79d0eada3b1d1b3079a661864eb97f795be267e9d4819b058c"
     },
     "paleomap-490ma": {
       "ageMa": 490,
@@ -160,7 +160,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "394c51d8500dda5c34c61cc56da278c4925f80bdc3069802d358b1b9c4f3c56c"
+      "sha256": "ff04636b276cf4846b0d97144d15d8fe0d10f48cbd360adc4307835be4065c8a"
     },
     "paleomap-320ma": {
       "ageMa": 320,
@@ -175,7 +175,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "5d527a2bcbe586cb8d0f3a4b1ebfa2bc2a0b30c50081c167c443d92637f64571"
+      "sha256": "ab71a16381b7af93d1f7a6ef6f8a7db5831fbc389b905e2b71068661d3724a7b"
     },
     "paleomap-340ma": {
       "ageMa": 340,
@@ -190,7 +190,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "acaf76e881d4c2c2fad50bdd21ee3de9a1fcf8af656f10367773a70890bc2ee0"
+      "sha256": "2e1c9cf4fa7e2b5a0771ed8580c87a096626ccb780d4f80eb12c3ca924ea9cd9"
     },
     "paleomap-310ma": {
       "ageMa": 310,
@@ -205,7 +205,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "c0f470d51c58152aa2e84888473ebe3d33c24db6d8e35208c9ccca24454ca6ed"
+      "sha256": "9ea1c5e964ad42cb0a7e8686aa4716003e9711cb18b946312e2ce89db30b8f0c"
     },
     "paleomap-45ma": {
       "ageMa": 45,
@@ -220,7 +220,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "dc2d711d2f81eff492c56034bc619b5f01b5bfdef723229fe3e1371b4311aa2f"
+      "sha256": "e304316b5acc50ce89b487d9d0538a805933a7e87fe8418319f693a91583a2e2"
     },
     "paleomap-35ma": {
       "ageMa": 35,
@@ -235,7 +235,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "4798fe8d629a83418b1dc88e0b2961d2cb3a013751d53038b655334b6971ad9b"
+      "sha256": "89d08873c37cf8d74a42a75074c9c85d3d08a2aaf4a16458f689ac1481e625b0"
     },
     "paleomap-50ma": {
       "ageMa": 50,
@@ -250,7 +250,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "2ebbf5a0d8f567adaed8f1f2ea7171dbc827113965fa143767eb90a7e2d40f22"
+      "sha256": "924cfe1b9af3029dff8e34010de53e72fbe85ff44b47351e34e4e4a6abb65364"
     },
     "paleomap-375ma": {
       "ageMa": 375,
@@ -265,7 +265,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "2f46983249c97c3b5b238bb0cb453c40b0f80e9e2b451d5e05e200944987cc7f"
+      "sha256": "0ae36d6f5954a3e329149532d69aca5f2d0021a4e768c922383560e103392ea9"
     },
     "paleomap-410ma": {
       "ageMa": 410,
@@ -280,7 +280,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "8ec16c1b0dc83c51953da718539e086583303b7750a8e7ddb6c58fed9bca1c6c"
+      "sha256": "2ab656793f57f9153162d211e94d4cab41c995d9940e18ce936d0adcce03d3eb"
     },
     "paleomap-365ma": {
       "ageMa": 365,
@@ -295,7 +295,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "56dbc20df99fb8d12203a701dd4adcfc23297dacf9b90d2c0facca2805611848"
+      "sha256": "f87c4b2a21dfa612086ee97cccc44a696a14db5d49f1b7ea4f7879dd5e9b98a8"
     },
     "paleomap-150ma": {
       "ageMa": 150,
@@ -310,7 +310,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "f428fa41e3436aebb8d426bedb578124bb1ceb481314733b23ad01278ce1e5cd"
+      "sha256": "5ab593fe7129c72369f25003e83449937ab29b81752b4003f55a04fb1bfddf83"
     },
     "paleomap-195ma": {
       "ageMa": 195,
@@ -325,7 +325,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "f09ca834cb54e67e4bd767000fbab40f6c1ef939101ee234220da206e83ecb2b"
+      "sha256": "dd0bd1e0073d0daf0b4cf1a9cc35b8fe46a0cc9bc78d9ee1376301385e8e96ae"
     },
     "paleomap-165ma": {
       "ageMa": 165,
@@ -340,7 +340,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "c893f2fb5287a933d32fc618597e48c03ea4bebae4baf73f728140e29de6113d"
+      "sha256": "e84f7230e554da47ffe18f51f49ecd014558cb4e7713960d95f4d1946aacf9d7"
     },
     "paleomap-70ma": {
       "ageMa": 70,
@@ -355,7 +355,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "e0428e7db41dfb6ce55727614db19b59bee35fc030bacb1b3d24d3c53af62f35"
+      "sha256": "8610ed7086c30ecda1455b35c6ee7f12bc81b0072a7a11960859f029bf1f90b2"
     },
     "paleomap-125ma": {
       "ageMa": 125,
@@ -370,7 +370,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "16df328ac2b5b9ac2088008fee8a90df6863672d11bb29f57297535f314a2473"
+      "sha256": "cad1cfd7f2a0fa1aa29a0e01679a0226319c64d157d89ac3ab4b2775b9ed6870"
     },
     "paleomap-85ma": {
       "ageMa": 85,
@@ -385,7 +385,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "8ddd791146787ad79a1d9020fe5659eaedb94a3878e8f7cd4f599c6a68da99ea"
+      "sha256": "49c94783cd7f352602715efd05f002888d1e6c5fd7b24d4ae578f83fb74f673a"
     },
     "paleomap-80ma": {
       "ageMa": 80,
@@ -400,7 +400,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "6d45f1d8ad7b16ef7762294ec775d0aee4a291c3b66bbdbeaa8f40a1548b08ec"
+      "sha256": "d953c9f73f4b4df0fdac644db4c0a3b20a0e551e544c32e6e747ee6a1a790a47"
     },
     "paleomap-90ma": {
       "ageMa": 90,
@@ -415,7 +415,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "6005eba88ac52c28dbb658bca3b6649923ee452cacd289bf9da3dfc2df4d3843"
+      "sha256": "154c37ba677167204465d4c4cca255493f95ed4234282510a313f426e76f059b"
     },
     "paleomap-475ma": {
       "ageMa": 475,
@@ -430,7 +430,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "5ebdbaa41287be13745bb93055cd6b12983457f3ff5c0fcaf9b7bdd1f028e18b"
+      "sha256": "9712180f5759ebf6c0e9b27b7c71ac437f882b496970b2de14ba8f5c90de0efb"
     },
     "paleomap-450ma": {
       "ageMa": 450,
@@ -445,7 +445,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "5aea0fc2ad42ecaa35ac495caceaeda59e3e475152ac0e590192c12e1cbc6b4d"
+      "sha256": "c29f0b03beac067ae99e65ecfd3d500d37153e9e415818feb1239751b5d49fe5"
     },
     "paleomap-455ma": {
       "ageMa": 455,
@@ -460,7 +460,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "decdbf682ab7ef910999cbd9e571bfba460f6002baa33142c89d37cf0d235f20"
+      "sha256": "d33fd594ebd8e44773c6dd0776f9049b495d96b57f3a0ebac76590a235c8af97"
     },
     "paleomap-445ma": {
       "ageMa": 445,
@@ -475,7 +475,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "016e6811a63fb4fb924917b5aac930836a717d8bf21a727c20510ed9dac456ba"
+      "sha256": "635c805fad4639bc89d6865faf31ed5e3f259433be413b6084b924f0014cf0ad"
     },
     "paleomap-265ma": {
       "ageMa": 265,
@@ -490,7 +490,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "865b7cb6b7bbac248adf55554d5ccec29b425d065bd191b86d6b8f9d3ec7d2a8"
+      "sha256": "9f31d19b03d075804c351e22725cc49f6feb05bc0228a81c873f962592657dc7"
     },
     "paleomap-295ma": {
       "ageMa": 295,
@@ -505,7 +505,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "28cc048b59b515f27d705787d827f98db341fe3bf4a1ce084a5d1576b6ce44e8"
+      "sha256": "ce9f4b696746e27c754d9f305da785828ac748ee43fbd43cc9dfe32c7688fb2f"
     },
     "paleomap-255ma": {
       "ageMa": 255,
@@ -520,7 +520,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "4df9a4fc1dd1fd90e4af9f98837e56d97bc328eae65b8be260e4c641733aa6cf"
+      "sha256": "219718d438037980e1d8e081d19ec0e2adf5263e6c3d432f7537fdcb7b689a11"
     },
     "paleomap-425ma": {
       "ageMa": 425,
@@ -535,7 +535,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "65c5b301a9289125beae2dc494d23bf0ea33f582197fb6d84e3e0c0190aeaa9f"
+      "sha256": "fd78666ad035fb10bda10dac84afc51cff545ba0c7bba7d90df86e908953888c"
     },
     "paleomap-435ma": {
       "ageMa": 435,
@@ -550,7 +550,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "aaf188a5061ace68130ec8c2bc29dfb89397002363a42ebf474a37ebb4353354"
+      "sha256": "5c697cf65cea5561ca391261891f0227ca48a1f462f197b02a4222c51ac62102"
     },
     "paleomap-430ma": {
       "ageMa": 430,
@@ -565,7 +565,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "4c77b14b4a612f98be111d06d38cc3248f8f21bf416ef714179fddd9cc3b3354"
+      "sha256": "f3f780b4585c73863ff74f3d21d141f5dbd3d019318add2fb74ac16cee992db2"
     },
     "paleomap-400ma": {
       "ageMa": 400,
@@ -580,7 +580,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "5421726c7a5d8c5e6f567d1c2bf54870643a0bee2e27aa0b33ab7de754b2344d"
+      "sha256": "f0a2df6c71c510c12e3e4e2add23c706e0e6d2d4125c0dac8a524eac9c762596"
     },
     "paleomap-180ma": {
       "ageMa": 180,
@@ -595,7 +595,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "7f51f7ebddcbd0b815a2b1b1a9b43aab2a62f72a87aeb1b407224a878429d902"
+      "sha256": "7f912f0e05639f55928e3075a01e111a7d8149af6ca65f6a516e70fad6ee9791"
     },
     "paleomap-525ma": {
       "ageMa": 525,
@@ -610,7 +610,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "b2955075f20ed45bf4c5511291e070652baf2893fef83c7e6c136affe042deb2"
+      "sha256": "8c7b96d40d1be102d536251bf748550a9d57e4883f475bb2c656178f8f109142"
     },
     "paleomap-305ma": {
       "ageMa": 305,
@@ -625,7 +625,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "3f7e0dd177fcacd842a831c45676f5b0fc1bed3b278dfffbd7c69d69fe15ffd1"
+      "sha256": "b0f99be22a525b2d546d0ed26f79bd57e7b4e081ff3a3b7aba6b716ed5ae881c"
     },
     "paleomap-220ma": {
       "ageMa": 220,
@@ -640,7 +640,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "763ac814d62c02049d7147f7a2ff86c54ecbe8cbeb8ab2880e1a389bf2bf3de0"
+      "sha256": "f94b9f2a98ad2a7388dd89ac37366714951f566765c6c7d0413c5f40dc99fbe8"
     },
     "paleomap-230ma": {
       "ageMa": 230,
@@ -655,7 +655,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "c94f318a0cf9c54a157e6f1589d2e3aa30348df5edd45bf9651d4c3c06b32d3a"
+      "sha256": "56317b58b507164aea8deba69cdcb5d736062d238297bce499a3c23c64fcdb2a"
     },
     "paleomap-240ma": {
       "ageMa": 240,
@@ -670,7 +670,7 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "d56433cd0e9289385a87cfefbeb658ec99ab122365f53c5715f5ca2342777126"
+      "sha256": "046cb59601f03b9e9a55774db5974cdcf472d3d728d2e24710750e71b73db656"
     },
     "paleomap-205ma": {
       "ageMa": 205,
@@ -685,10 +685,10 @@
       },
       "note": "Coasts show stage-level estimates of maximum marine flooding. The lighter band marks reconstructed continental margins. Source polygons were merged, simplified, and projected to a world map.",
       "model": "PALEOMAP v19o_r1c, anchor plate 0",
-      "sha256": "0a8bd9f4344ee0644ddcc75166d963dd476529a5afefd17981055c65dfad40cd"
+      "sha256": "05d7eb620700c53989df1940977aad7edbaaf3ae1acd49f1f20a1fa8756a7500"
     },
     "paleomist-30000-bp": {
-      "ageKa": 30.0,
+      "ageKa": 30,
       "source": {
         "title": "Gowan, PaleoMIST 1.0 global ice sheet reconstruction",
         "url": "https://doi.pangaea.de/10.1594/PANGAEA.905800",
@@ -701,10 +701,10 @@
         "sourceSha256": "ab6f74541339f5be44dd630dfb9c41189a6c1dfaf58fce6fc3c356430b539037"
       },
       "note": "A coarse global ice-sheet model. Ice shows approximate grounded ice. Rivers, local coastlines, and small islands may be absent. BP is measured from 1950.",
-      "sha256": "4c516f903754ed3710a9efb7946237b82b3daddb05c7db5181f19201706595b2"
+      "sha256": "1fcdb5f66ed90475a3b2e84bdf6afa8a4cc16fc3ef9634d1a9f0ee26edc3a346"
     },
     "paleomist-25000-bp": {
-      "ageKa": 25.0,
+      "ageKa": 25,
       "source": {
         "title": "Gowan, PaleoMIST 1.0 global ice sheet reconstruction",
         "url": "https://doi.pangaea.de/10.1594/PANGAEA.905800",
@@ -717,10 +717,10 @@
         "sourceSha256": "ab6f74541339f5be44dd630dfb9c41189a6c1dfaf58fce6fc3c356430b539037"
       },
       "note": "A coarse global ice-sheet model. Ice shows approximate grounded ice. Rivers, local coastlines, and small islands may be absent. BP is measured from 1950.",
-      "sha256": "97e89c90c920d4a4a6d31f4732294bcfa2502fb509b87f6af4ea6e132b9141e0"
+      "sha256": "962a35e32bf662fb90942696244d9b1149005595ec8b2fa29663ed2d361c9c74"
     },
     "paleomist-50000-bp": {
-      "ageKa": 50.0,
+      "ageKa": 50,
       "source": {
         "title": "Gowan, PaleoMIST 1.0 global ice sheet reconstruction",
         "url": "https://doi.pangaea.de/10.1594/PANGAEA.905800",
@@ -733,7 +733,7 @@
         "sourceSha256": "ab6f74541339f5be44dd630dfb9c41189a6c1dfaf58fce6fc3c356430b539037"
       },
       "note": "A coarse global ice-sheet model. Ice shows approximate grounded ice. Rivers, local coastlines, and small islands may be absent. BP is measured from 1950.",
-      "sha256": "a70eb1d7d9aaed0dc596bae509035ee416ece1375f189eb92ae4c741f09341d9"
+      "sha256": "1683aebef6979add16b0ae6058c869825621fb89002d00cb856e187a84ef038f"
     },
     "paleomist-22500-bp": {
       "ageKa": 22.5,
@@ -749,10 +749,10 @@
         "sourceSha256": "ab6f74541339f5be44dd630dfb9c41189a6c1dfaf58fce6fc3c356430b539037"
       },
       "note": "A coarse global ice-sheet model. Ice shows approximate grounded ice. Rivers, local coastlines, and small islands may be absent. BP is measured from 1950.",
-      "sha256": "59093009346cdd839e22c9ec60458fcd152deaa0f90f0daca68839f950a26db8"
+      "sha256": "9b0a653b9b9be78311c920a66bd4332abc80ba6cccaac313a359b30feef8e824"
     },
     "dated1-22000-bp": {
-      "ageKa": 22.0,
+      "ageKa": 22,
       "source": {
         "title": "De Groeve et al., Historic coastline age raster (AGE 2021)",
         "url": "https://doi.org/10.21942/uva.20029304.v1",
@@ -775,7 +775,7 @@
       },
       "iceScope": "Eurasian ice",
       "note": "Global land outline with the DATED-1 most credible Eurasian ice estimate. Ice outside Eurasia is not shown. The global outline does not resolve local river courses or the exact ice margin. BP is measured from 1950.",
-      "sha256": "ea7f2c8208bf6b63d45a672aff60b50aa93523f08a3e837a8f0d31927b22fcab"
+      "sha256": "08bb5577361a05c1dd5becef9aaf8071b981b8bb2b54462367d1da301fb3caa5"
     }
   },
   "locations": {
@@ -3001,6 +3001,130 @@
       },
       "note": "Regional point on the northern distribution of Witwatersrand deposits, plotted on published present-day maps. Braided river and basin environments are inferred from sedimentary facies. No exact Archean location or shoreline is shown.",
       "coordinateKind": "evidence"
+    },
+    "cryogenian-tropical-glacier": {
+      "map": "present-day",
+      "coordinates": [
+        137.14723,
+        -31.44378
+      ],
+      "precision": "site",
+      "anchor": "Cattle Grid, Mount Gunson, South Australia",
+      "source": {
+        "title": "South Australian Geodata, Cattle Grid deposit coordinates",
+        "url": "https://minerals.sarig.sa.gov.au/MineralDepositDetails.aspx?DEPOSIT_NO=3051"
+      },
+      "note": "Cattle Grid at Mount Gunson preserves permafrost features from the Elatina glaciation. It anchors this regional reconstruction. The exact relationship of the foreground ice to the ancient coast is interpretive.",
+      "coordinateKind": "evidence"
+    },
+    "cryogenian-sea-glacier": {
+      "map": "present-day",
+      "coordinates": [
+        15.43675,
+        -20.32634
+      ],
+      "precision": "site",
+      "anchor": "Landeck, Chuos Formation, Kunene",
+      "source": {
+        "title": "Geological Survey of Namibia, Khorixas–Gaseneirob traverses, locality 2.40",
+        "url": "https://www.mme.gov.na/files/publications/9ba_Miller%202021_Khorixas-Gaseneirob%20Thrust%20traverses.pdf"
+      },
+      "note": "The marker identifies a published Chuos Formation exposure at Landeck. Its UTM zone 33 south coordinates are converted to WGS84. The scene depicts a modeled marine ice cover across the wider margin.",
+      "coordinateKind": "evidence"
+    },
+    "carboniferous-arthropleura": {
+      "map": "paleomap-320ma",
+      "coordinates": [
+        6.699,
+        0.9753
+      ],
+      "precision": "site",
+      "anchor": "Howick Bay fossil locality, Northumberland",
+      "modernCoordinates": [
+        -1.592333,
+        55.455333
+      ],
+      "plateId": 313,
+      "source": {
+        "title": "Davies et al., Howick Bay Arthropleura specimen coordinates",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/f0759595-04cf-4ee2-856e-f1e904ec4ca5/content"
+      },
+      "note": "The published Howick Bay specimen locality reconstructs to the delta coast on the nearest available published map at 320 million years ago. The scene is dated about six million years earlier."
+    },
+    "carboniferous-hylonomus": {
+      "map": "paleomap-320ma",
+      "coordinates": [
+        -8.1375,
+        -9.109
+      ],
+      "precision": "site",
+      "anchor": "Joggins Fossil Cliffs, Nova Scotia",
+      "modernCoordinates": [
+        -64.4358,
+        45.7097
+      ],
+      "plateId": 108,
+      "source": {
+        "title": "Natural Resources Canada, Joggins Fossil Cliffs",
+        "url": "https://geonames.nrcan.gc.ca/search-place-names/unique?id=CBVNP"
+      },
+      "note": "The same Joggins Fossil Cliffs anchoring the forest scene preserve Hylonomus fossils in lycopsid trunks. The nearest available map shows the evidence locality at 320 million years ago."
+    },
+    "18c-iron-bridge": {
+      "map": "present-day",
+      "coordinates": [
+        -2.485,
+        52.627
+      ],
+      "precision": "site",
+      "anchor": "The Iron Bridge, Shropshire",
+      "source": {
+        "title": "Historic England, The Iron Bridge, Heritage Gateway",
+        "url": "https://historicengland.org.uk/listing/heritage-gateway/results/record/2f000900-da89-446c-af1a-55ae6fb05a9d/MSA776"
+      },
+      "note": "The marker identifies the bridge site. The view from the bank and small details are interpreted."
+    },
+    "18c-nihonbashi": {
+      "map": "present-day",
+      "coordinates": [
+        139.77447,
+        35.68404
+      ],
+      "precision": "area",
+      "anchor": "Nihonbashi Bridge area, Tokyo",
+      "source": {
+        "title": "Tokyo Metropolitan Government, Nihonbashi area map",
+        "url": "https://www.bousai.metro.tokyo.lg.jp/_res/projects/default_project/_page_/001/030/934/048.pdf"
+      },
+      "note": "The modern bridge locates the former market area at the foot of the Edo bridge. The marker is a reference point for the market district."
+    },
+    "20c-nyc-subway": {
+      "map": "present-day",
+      "coordinates": [
+        -74.006,
+        40.713
+      ],
+      "precision": "area",
+      "anchor": "Old City Hall Station, Manhattan",
+      "source": {
+        "title": "New York City Landmarks Preservation Commission, City Hall Park map, figure 20",
+        "url": "https://s-media.nyc.gov/agencies/lpc/lp/1901.pdf"
+      },
+      "note": "The landmark map shows the old underground station just south of City Hall. The point locates that area."
+    },
+    "20c-berlin-airlift": {
+      "map": "present-day",
+      "coordinates": [
+        13.403,
+        52.475
+      ],
+      "precision": "area",
+      "anchor": "Tempelhof Airport, Berlin",
+      "source": {
+        "title": "Flughafen Tempelhof, Airlift history",
+        "url": "https://www.thf-berlin.de/en/history-of-location/symbol-of-freedom/airlift"
+      },
+      "note": "The point locates the airfield where crews unloaded Airlift supplies. The apron view is representative."
     }
   },
   "climates": {
@@ -3080,7 +3204,7 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
       },
       "note": "The simulation uses 2.81° by 1.41° grid cells and a separate reconstruction of land and water. The desert color indicates a modeled climate. Polar colors indicate a temperature class.",
-      "sha256": "4b29e9dff1c19088ce731a619cde54be99ab5dbaea40568d2ee926e2f5794b6c"
+      "sha256": "d38ae865986cea29d8cd035b99745d2119f7a215be2c62680df35fcd1c72f6bf"
     },
     "geologic-jurassic": {
       "assetId": "climate-160ma",
@@ -3158,7 +3282,7 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
       },
       "note": "The simulation uses 2.81° by 1.41° grid cells and a separate reconstruction of land and water. The desert color indicates a modeled climate. Polar colors indicate a temperature class.",
-      "sha256": "9edcbd1568ee08daa7b231367476063be1576388e9df721b13a137ba189f853f"
+      "sha256": "b1fd8afaaf41993d7e022d0ae8e31b15f5deb7816168abe668cc8dbb7ad4497b"
     },
     "geologic-cretaceous": {
       "assetId": "climate-80ma",
@@ -3236,7 +3360,7 @@
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
       },
       "note": "The simulation uses 2.81° by 1.41° grid cells and a separate reconstruction of land and water. The desert color indicates a modeled climate. Polar colors indicate a temperature class. The authors expect their model to be too cold over the most recent 80 million years.",
-      "sha256": "82929b2bdd59a37fd72ce42f6a9498cba545aa81eda0656f197af81147893a38"
+      "sha256": "20be2f16046ede72f51369799223c211475b151adec061129d5dfb0d88096cc9"
     }
   },
   "overviews": {

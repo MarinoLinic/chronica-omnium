@@ -1,5 +1,7 @@
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink, useLocation } from "react-router-dom";
+import { resumeReaderUrl } from "../utils/reader-position";
 export default function SiteHeader({ children }) {
+  const { pathname, search } = useLocation();
   return (
     <header className="site-header">
       <nav aria-label="Main navigation">
@@ -8,8 +10,8 @@ export default function SiteHeader({ children }) {
         </Link>
         <div className="site-links">
           <Link to="/">Chronicle</Link>
-          <Link to="/timeline">Timeline</Link>
-          <NavLink to="/scenes">Scenes</NavLink>
+          <Link to={pathname === "/timeline" ? pathname + search : resumeReaderUrl("/timeline")}>Timeline</Link>
+          <NavLink to={pathname === "/scenes" ? pathname + search : resumeReaderUrl("/scenes")}>Scenes</NavLink>
           <details className="tools-menu">
             <summary>Tools</summary>
             <div>
