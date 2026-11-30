@@ -6,6 +6,10 @@
 | --- | --- |
 | ![Chronicle](docs/screenshots/desktop.png) | ![Timeline](docs/screenshots/detail.png) |
 
+| Period scenes | Reconstructed scene location |
+| --- | --- |
+| ![Devonian scene with six photo choices](docs/screenshots/period-scenes.png) | ![The Devonian scene on a reconstructed coastline map](docs/screenshots/period-scene-map.png) |
+
 ![Chronica Omnium workflow diagram](docs/overview.svg)
 
 A history of the world, from deep time to the present. A static React reader is built from ordinary local JSON records, attributed article snapshots, and an image cache. Research tools stay under **Tools → Local catalog** (`/catalog`).
@@ -28,6 +32,8 @@ The chronicle has a compact period picker, previous/next period controls, search
 The list is virtualized and images load lazily in reserved spaces. Hovering, focusing or touching an event link prepares its route, article and selected image in a shared bounded cache. Dates show elapsed years and approximate generations ago, using 25 years per generation; the calculation is explained in Sources. Dates earlier than 10,000 BCE say “human generations” to clarify the comparison. Positive years omit CE; negative years retain BCE. Back to top and Go to bottom work with the virtual list.
 
 The left-hand time guide follows the visible story through geological units, broad archaeological and historical ages, and centuries. It folds away on mobile. The reference JSON supplies the guide colors, chronicle line color and exported vertical age bands. Event backgrounds keep the shared paper color. “About these ages” retains the scope and regional qualifications.
+
+**Scenes** (`/scenes`) lets you browse photographic reconstructions by period. Open a scene with the thumbnail strip, arrow buttons, or a direct link. The time guide can narrow the directory to the visible story’s date. Where a scene has a reviewed location, its map identifies the approximate site or region and gives the model year, source, and license. The directory lists periods that are still awaiting scenes.
 
 [Twenty major additions](docs/MAJOR-ADDITIONS.md) fill gaps in migration, religious traditions, decolonization, international institutions, medicine and technology. The review explains each choice, its evidence and its priority.
 

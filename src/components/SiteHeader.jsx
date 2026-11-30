@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 export default function SiteHeader({ children }) {
   return (
     <header className="site-header">
@@ -9,6 +9,7 @@ export default function SiteHeader({ children }) {
         <div className="site-links">
           <Link to="/">Chronicle</Link>
           <Link to="/timeline">Timeline</Link>
+          <NavLink to="/scenes">Scenes</NavLink>
           <details className="tools-menu">
             <summary>Tools</summary>
             <div>

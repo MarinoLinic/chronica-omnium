@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { formatYear } from '../utils/dates';
 import { guideForYear } from '../utils/time-scales';
 
@@ -30,6 +31,7 @@ export default function TimeGuide({year,scales,records,onJump}) {
           </div>;
         })}
       </section>;})}
+      <Link className="time-guide-scenes" to={`/scenes?year=${year}`}>Explore scenes for this date <span aria-hidden="true">↗</span></Link>
       <details className="time-guide-sources"><summary>About these ages</summary>
         <p>Geological ages follow a rounded scheme checked against the ICS chart. Medieval and modern labels follow the familiar European convention.</p>
         {scales.metadata?.sources?.[0]?.url && <a href={scales.metadata.sources[0].url} target="_blank" rel="noreferrer">Geological reference ↗</a>}

@@ -4,11 +4,13 @@ import { withCatalogLock } from './lib/lock.mjs'
 import { validateContent } from './lib/catalog.mjs'
 import { imageExtension } from './lib/wikimedia.mjs'
 import { mediaAudit } from './lib/media-audit.mjs'
+import { validatePeriodScenes } from './lib/period-scenes.mjs'
 import { at, json, writeJson, loadCatalog, loadReferences, compileRecord, audit, hash } from './lib/catalog.mjs'
 
 export async function buildData() {
 const entries = await loadCatalog(), refs = await loadReferences()
 const report = audit(entries, refs)
+report.errors.push(...await validatePeriodScenes(refs.scales))
 const contents = new Map()
 for (const file of await readdir(at('data/content'))) {
   if (!file.endsWith('.json')) continue

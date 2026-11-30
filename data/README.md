@@ -2,6 +2,8 @@
 
 The source files here replace the spreadsheet/formula/CSV conversion chain. They are ordinary UTF-8 JSON, readable in a text editor, reviewable in Git, and usable by an agent without spreadsheet access.
 
+Period scene captions, image checksums, and gallery membership are in `reference/period-scenes.json`. Scene locations and map provenance are in `reference/period-scene-locations.json`. The [period scenes handoff](../docs/HANDOFF.md#period-scene-galleries-and-maps) covers the offline asset workflow and model boundaries.
+
 ## Everyday work
 
 Run `npm ci` once, then `npm run dev`. Open the printed local URL and choose **Catalog & unfinished records**. **Edit locally** opens a form for an existing record. A save validates the complete catalog, backs up the original file under `.local/history/`, saves the source atomically, and rebuilds the public data. The catalog refreshes after saving. Preview opens a new tab; refresh other already-open pages to update their navigation data. The form retains unsaved changes in the current tab's session storage, while a source hash prevents stale saves. Reload from disk explicitly discards the draft.

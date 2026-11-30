@@ -5,11 +5,12 @@ export function ordinal(n) {
   return `${n}${({1:'st',2:'nd',3:'rd'})[n % 10] || 'th'}`;
 }
 export const centuryLabel = year => !Number.isFinite(year) || year === 0 ? 'Undated' : `${ordinal(Math.ceil(Math.abs(year) / 100))} century${year < 0 ? ' BCE' : ''}`;
-export function scaleNodes(scales, kind, viewerYear = new Date().getFullYear()) {
+export const FIRST_GUIDE_CENTURY_YEAR = -10000;
+export function scaleNodes(scales, kind, viewerYear = new Date().getFullYear(), { includeSpeculative = false } = {}) {
   const result = [];
   const visit = (nodes, depth = 0) => {
     for (const node of nodes || []) {
-      if (node.speculative) continue;
+      if (node.speculative && !includeSpeculative) continue;
       const end = node.ongoing ? viewerYear : node.end;
       result.push({...node, end, depth, kind, key:`${kind}:${node.name}`});
       visit(node.sub, depth + 1);
@@ -31,7 +32,7 @@ export function guideForYear(year, scales, viewerYear) {
   else groups.push({label:year > (viewerYear ?? new Date().getFullYear()) ? 'Future' : 'Before Earth',nodes:[]});
   if (archaeological.length) groups.push({label:'Archaeological ages',nodes:archaeological});
   if (human.length) groups.push({label:'Human periods',nodes:human});
-  if (year >= -10000) groups.push({label:'Century',nodes:[{name:centuryLabel(year),key:`century:${year < 0 ? '-' : ''}${Math.ceil(Math.abs(year)/100)}`,depth:0}]});
+  if (year >= FIRST_GUIDE_CENTURY_YEAR) groups.push({label:'Century',nodes:[{name:centuryLabel(year),key:`century:${year < 0 ? '-' : ''}${Math.ceil(Math.abs(year)/100)}`,depth:0}]});
   return groups;
 }
 export function periodLabel(year, scales) {
