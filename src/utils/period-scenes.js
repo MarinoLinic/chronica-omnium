@@ -47,4 +47,18 @@ export function focusedScenePeriods(periods, year) {
   return periods.filter(period => period.kind !== 'geologic' || period.depth === geologicalDepth);
 }
 
-export const sceneImageUrl = (scene, width) => `/media/period-scenes/${scene.id}-${width}.webp`;
+export function sceneCollections({ galleries, scenes }) {
+  return Object.fromEntries(Object.entries(galleries).map(([periodId, ids]) => {
+    const own = [], related = [];
+    for (const id of ids) {
+      const scene = { id, ...scenes[id] };
+      (scene.primaryPeriod === periodId ? own : related).push(scene);
+    }
+    return [periodId, { own, related }];
+  }));
+}
+
+export const sceneWidths = [120, 240, 640, 960, 1440];
+export const sceneImagePath = (id, width) => `/media/period-scenes/${id}-${width}.webp`;
+export const sceneImageUrl = (scene, width) => `${sceneImagePath(scene.id, width)}?v=${scene.imageVersion}`;
+export const sceneImageSet = (scene, widths) => widths.map(width => `${sceneImageUrl(scene, width)} ${width}w`).join(', ');

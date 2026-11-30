@@ -75,6 +75,12 @@
   color: var(--paper);
 }
 
+.scene-card-cover {
+  display: block;
+  aspect-ratio: 3 / 2;
+  background: var(--age-earth);
+}
+
 .scene-card img {
   display: block;
   width: 100%;
@@ -143,6 +149,38 @@
 .scene-period-group a:hover strong { text-decoration: underline; }
 .scene-period-group small { color: var(--muted); text-align: right; }
 .scene-period-group a small { text-align: left; }
+
+.scene-crosslinks {
+  margin-top: 24px;
+  padding: 13px 0;
+  border-top: 1px solid var(--line);
+}
+
+.scene-crosslinks summary {
+  min-height: 36px;
+  cursor: pointer;
+  font: 400 22px/1.25 var(--serif);
+}
+
+.scene-crosslinks ul {
+  padding: 0;
+  margin: 0;
+  max-width: 650px;
+  list-style: none;
+}
+
+.scene-crosslinks li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2px 12px;
+  border-bottom: 1px solid var(--line);
+  padding: 7px 0;
+}
+
+.scene-crosslinks a { color: var(--accent); }
+.scene-crosslinks a:hover { text-decoration: underline; }
+.scene-crosslinks small { color: var(--muted); }
 
 .scene-back {
   display: inline-block;

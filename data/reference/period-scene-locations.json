@@ -4401,21 +4401,6 @@
       "note": "The marker identifies the documented archaeological area.",
       "coordinateKind": "evidence"
     },
-    "stone-boxgrove": {
-      "map": "present-day",
-      "coordinates": [
-        -0.711,
-        50.864
-      ],
-      "precision": "area",
-      "anchor": "Boxgrove archaeological area",
-      "source": {
-        "title": "UCL, The Horse Butchery Site at Boxgrove",
-        "url": "https://www.ucl.ac.uk/social-historical-sciences/publications/2020/aug/horse-butchery-site-lower-palaeolithic-hominin-behaviour-boxgrove-uk"
-      },
-      "note": "The marker identifies the documented archaeological area.",
-      "coordinateKind": "evidence"
-    },
     "stone-lascaux-pigments": {
       "map": "present-day",
       "coordinates": [
@@ -4429,21 +4414,6 @@
         "url": "https://archeologie.culture.gouv.fr/lascaux/en/techniques"
       },
       "note": "The marker identifies the documented archaeological area.",
-      "coordinateKind": "evidence"
-    },
-    "stone-jebel-sahaba": {
-      "map": "present-day",
-      "coordinates": [
-        31.35,
-        21.87
-      ],
-      "precision": "region",
-      "anchor": "Lower Nubian Nile Valley near Wadi Halfa, Sudan",
-      "source": {
-        "title": "Crevecoeur et al., Figure S1, Late Pleistocene sites in the Nile Valley",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8159958/"
-      },
-      "note": "The point locates the general area of Jebel Sahaba and Wadi Halfa. The shoreline shown today is not the Pleistocene riverbank.",
       "coordinateKind": "evidence"
     },
     "stone-starcarr-antler": {
@@ -4520,6 +4490,34 @@
       },
       "note": "The marker identifies the documented archaeological area.",
       "coordinateKind": "evidence"
+    },
+    "stone-spadzista-mammoth": {
+      "map": "paleomist-30000-bp",
+      "coordinates": [
+        19.91,
+        50.05
+      ],
+      "precision": "area",
+      "anchor": "Kraków Spadzista excavation area",
+      "source": {
+        "title": "Wojtal et al., Kraków Spadzista field excavations",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2352409X25003530"
+      },
+      "note": "The marker shows the approximate evidence area in Kraków. The global ice map shows a nearby age, about 30,000 years before 1950."
+    },
+    "glacial-maximum-green-bay-lobe": {
+      "map": "paleomist-22500-bp",
+      "coordinates": [
+        -89.73,
+        43.43
+      ],
+      "precision": "area",
+      "anchor": "Baraboo Hills ice margin near Devil’s Lake, Wisconsin",
+      "source": {
+        "title": "Wisconsin Geological and Natural History Survey, Glacial landscapes of the southern Green Bay Lobe",
+        "url": "https://data.wgnhs.wisc.edu/pubshare/WOFR2019-02.pdf"
+      },
+      "note": "The marker locates the Baraboo Hills area. The published global ice map shows conditions about 22,500 years before 1950."
     }
   },
   "climates": {

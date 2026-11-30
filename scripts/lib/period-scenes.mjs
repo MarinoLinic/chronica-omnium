@@ -1,5 +1,5 @@
 import { readFile } from 'node:fs/promises';
-import { sceneImageUrl, scenePeriods } from '../../src/utils/period-scenes.js';
+import { sceneImagePath, scenePeriods, sceneWidths } from '../../src/utils/period-scenes.js';
 import { at, hash, json } from './catalog.mjs';
 import { imageExtension } from './wikimedia.mjs';
 
@@ -80,13 +80,24 @@ async function validateLocations(scenes, periods) {
   return errors;
 }
 
-export async function validatePeriodScenes(scales) {
-  const manifest = await json(at('data/reference/period-scenes.json'));
+export function compilePeriodScenes(manifest) {
+  const scenes = Object.fromEntries(Object.entries(manifest.scenes).map(([id, { sizes, ...scene }]) => [
+    id, { ...scene, imageVersion: hash(sceneWidths.map(width => sizes[width].sha256).join('')).slice(0, 12) },
+  ]));
+  return { galleries: manifest.galleries, scenes, replacements: manifest.replacements || {} };
+}
+
+export async function validatePeriodScenes(scales, manifest) {
   const periods = new Map(scenePeriods(scales).map(period => [period.id, period]));
   const errors = [];
   const error = (id, message) => { errors.push({ id, message }); };
   if (manifest.schemaVersion !== 1 || !manifest.galleries || !manifest.scenes) {
     return [{ id: 'period-scenes', message: 'Invalid period scene manifest' }];
+  }
+  for (const [from, to] of Object.entries(manifest.replacements || {})) {
+    if (!isId(from) || Object.hasOwn(manifest.scenes, from) || !Object.hasOwn(manifest.scenes, to)) {
+      error(from, 'Scene replacement must link a retired ID to a published scene');
+    }
   }
   const used = new Set();
   for (const [id, sceneIds] of Object.entries(manifest.galleries)) {
@@ -113,10 +124,10 @@ export async function validatePeriodScenes(scales) {
         !isSource(scene.source)) {
       error(id, 'Scene needs a year, caption, image description and a source');
     }
-    for (const width of [240, 640, 1440]) {
+    for (const width of sceneWidths) {
       const expected = scene.sizes?.[width];
       try {
-        const bytes = await readFile(at('public', sceneImageUrl({ id }, width).slice(1)));
+        const bytes = await readFile(at('public', sceneImagePath(id, width).slice(1)));
         if (imageExtension(bytes) !== 'webp' || bytes.length !== expected?.bytes || hash(bytes) !== expected?.sha256) {
           error(id, `Invalid ${width}px scene image, size or checksum`);
         }

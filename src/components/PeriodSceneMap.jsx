@@ -1,9 +1,11 @@
 import { useEffect, useState } from 'react';
+import { useNearViewport } from '../utils/near-viewport.js';
 
 const longitudeLines = [-120, -60, 0, 60, 120];
 const latitudeLines = [-60, -30, 0, 30, 60];
 
 export default function PeriodSceneMap({mapId, map, present, location, place, climate, overview}) {
+  const [section, nearby] = useNearViewport('0px');
   const [result, setResult] = useState(null);
   const [view, setView] = useState(overview ? 'overview' : 'location');
   const hasReconstruction = Boolean(mapId && mapId !== 'present-day');
@@ -15,7 +17,7 @@ export default function PeriodSceneMap({mapId, map, present, location, place, cl
   const activeMap = showReconstruction ? map : present;
   const assetId = showOverview ? null : showClimate ? climate.assetId : showReconstruction ? mapId : 'present-day';
   useEffect(() => {
-    if (!assetId) return;
+    if (!nearby || !assetId) return;
     const controller = new AbortController();
     fetch(`/media/period-maps/${assetId}.json`, { signal: controller.signal })
       .then(response => {
@@ -27,7 +29,7 @@ export default function PeriodSceneMap({mapId, map, present, location, place, cl
         if (error.name !== 'AbortError') setResult({ assetId, geometry: null });
       });
     return () => controller.abort();
-  }, [assetId]);
+  }, [assetId, nearby]);
   const active = result?.assetId === assetId ? result : null;
   const geometry = active?.geometry;
   const coordinates = showReconstruction ? location.coordinates : showPresent ?
@@ -46,7 +48,7 @@ export default function PeriodSceneMap({mapId, map, present, location, place, cl
   const title = showOverview ? 'Ancient Earth' : showClimate ? 'Regional climate' : showPresent ? 'Location today' : 'Ancient location';
 
   return (
-    <section className="scene-map" id="scene-location" aria-labelledby="scene-map-title">
+    <section ref={section} className="scene-map" id="scene-location" aria-labelledby="scene-map-title">
       <div className="scene-map-heading">
         <h2 id="scene-map-title">{title}</h2>
         <span>{mapLabel}</span>
@@ -58,7 +60,7 @@ export default function PeriodSceneMap({mapId, map, present, location, place, cl
         {climate && <button type="button" aria-pressed={Boolean(showClimate)} onClick={() => setView('climate')}>Climate</button>}
       </div>}
       <div className="scene-map-frame" style={showClimate ? {background: climate.legend[0].color} : undefined}>
-        {showOverview ? (
+        {!nearby ? null : showOverview ? (
           <img src={`/media/period-maps/${overview.assetId}.webp`} width={overview.width} height={overview.height}
             alt={`${overview.title}, ${overview.ageMa} million years ago.`} loading="lazy" />
         ) : geometry ? (

@@ -6,9 +6,9 @@
 | --- | --- |
 | ![Chronicle](docs/screenshots/desktop.png) | ![Timeline](docs/screenshots/detail.png) |
 
-| 20th-century scenes | Present-day scene location |
+| Upper Paleolithic scenes | Present-day scene location |
 | --- | --- |
-| ![20th-century gallery showing the Pozières trench reconstruction](docs/screenshots/period-scenes.png) | ![A Devonian evidence site on the present-day coastline](docs/screenshots/period-scene-map.png) |
+| ![Upper Paleolithic gallery showing hunters approaching a mammoth](docs/screenshots/period-scenes.png) | ![The Baraboo Hills Ice Age scene on the present-day coastline](docs/screenshots/period-scene-map.png) |
 
 ![Chronica Omnium workflow diagram](docs/overview.svg)
 
@@ -33,7 +33,7 @@ The list is virtualized and images load lazily in reserved spaces. Hovering, foc
 
 The left-hand time guide follows the visible story through geological units, broad archaeological and historical ages, and centuries. It folds away on mobile. The reference JSON supplies the guide colors, chronicle line color and exported vertical age bands. Event backgrounds keep the shared paper color. “About these ages” retains the scope and regional qualifications.
 
-**Scenes** (`/scenes`) lets you browse photographic reconstructions by period. Open a scene with the thumbnail strip, arrow buttons, or a direct link. The time guide can narrow the directory to the visible story’s date. Where a scene has a reviewed location, its map identifies the approximate site or region and gives the model year, source, and license. The directory lists periods that are still awaiting scenes.
+**Scenes** (`/scenes`) lets you browse photographic reconstructions by period. Each photo has one home gallery. Overlapping periods link to related scenes there. The time guide can narrow the directory to the visible story’s date. Where a scene has a reviewed location, its map identifies the approximate site or region and gives the model year, source, and license. Search for **Ice Age** to find the glacier and mammoth-hunting scenes.
 
 [Twenty major additions](docs/MAJOR-ADDITIONS.md) fill gaps in migration, religious traditions, decolonization, international institutions, medicine and technology. The review explains each choice, its evidence and its priority.
 

@@ -1,24 +1,44 @@
 import { useEffect, useLayoutEffect, useRef } from 'react';
-import { Link, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { Link, Navigate, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import timeScales from '../generated/time-scales.json';
-import manifest from '../../data/reference/period-scenes.json';
+import manifest from '../generated/period-scenes.json';
 import geography from '../../data/reference/period-scene-locations.json';
 import { formatYear } from '../utils/dates.js';
-import { focusedScenePeriods, sceneImageUrl, scenePeriodGroups, scenePeriods } from '../utils/period-scenes.js';
+import { focusedScenePeriods, sceneCollections, sceneImageSet, sceneImageUrl, scenePeriodGroups, scenePeriods } from '../utils/period-scenes.js';
+import { useNearViewport } from '../utils/near-viewport.js';
 import { resumeReaderUrl, useReaderPosition } from '../utils/reader-position.js';
 import SiteHeader from './SiteHeader.jsx';
 import PeriodSceneMap from './PeriodSceneMap.jsx';
 import '../styles/period-scenes.css';
 
 const periods = scenePeriods(timeScales);
-const galleries = Object.fromEntries(Object.entries(manifest.galleries).map(([periodId, scenes]) =>
-  [periodId, scenes.map(id => ({ id, ...manifest.scenes[id] }))]
-));
+const periodsById = new Map(periods.map(period => [period.id, period]));
+const galleries = sceneCollections(manifest);
 const groupName = Object.fromEntries(scenePeriodGroups);
 const chronological = (a, b) => a.start - b.start || a.end - b.end || a.name.localeCompare(b.name);
-const browsablePeriods = periods.filter(period => galleries[period.id]?.length).sort(chronological);
+const browsablePeriods = periods.filter(period => galleries[period.id]?.own.length).sort(chronological);
 const pathFor = (period, scene) => `/scenes/${period.id}${scene ? `/${scene.id}` : ''}`;
 const countLabel = count => `${count} ${count === 1 ? 'scene' : 'scenes'}`;
+const iceAgeOrder = new Map([
+  ['climatic-last-glacial-maximum', 0],
+  ['archeological-upper-paleolithic', 1],
+  ['geologic-pleistocene', 2],
+  ['climatic-last-glacial-period', 3],
+]);
+
+function SceneCover({ scene }) {
+  const [ref, nearby] = useNearViewport('180px');
+  return (
+    <span ref={ref} className="scene-card-cover">
+      {nearby && <img
+        src={sceneImageUrl(scene, 640)}
+        srcSet={sceneImageSet(scene, [240, 640])}
+        sizes="(max-width: 760px) calc(50vw - 24px), (max-width: 1200px) calc(50vw - 46px), 554px"
+        width="640" height="427" alt=""
+      />}
+    </span>
+  );
+}
 
 function periodRange(period) {
   if (period.speculative) return 'Speculative';
@@ -42,13 +62,15 @@ function SceneIndex() {
   const filter = query.trim().toLocaleLowerCase();
   const candidates = periods.filter(period =>
     (!hasYear || (year >= period.start && year <= period.end)) &&
-    (showAll || galleries[period.id]?.length) &&
-    [period.name, period.alt_name, groupName[period.kind]].some(text => text?.toLocaleLowerCase().includes(filter))
+    (showAll || galleries[period.id]) &&
+    [period.name, period.alt_name, groupName[period.kind], iceAgeOrder.has(period.id) ? 'Ice Age' : null]
+      .some(text => text?.toLocaleLowerCase().includes(filter))
+  );
+  if (filter === 'ice age') candidates.sort((a, b) =>
+    (iceAgeOrder.get(a.id) ?? iceAgeOrder.size) - (iceAgeOrder.get(b.id) ?? iceAgeOrder.size)
   );
   const matching = hasYear && !showAll && !filter ? focusedScenePeriods(candidates, year) : candidates;
-  const cards = showAll ? [] : matching.filter(period =>
-    filter || hasYear || galleries[period.id].some(scene => scene.primaryPeriod === period.id)
-  );
+  const cards = showAll ? [] : matching.filter(period => galleries[period.id]?.own.length);
   const related = matching.filter(period => !cards.includes(period));
 
   function setParam(name, value) {
@@ -81,19 +103,14 @@ function SceneIndex() {
       {cards.length > 0 && (
         <ul className="scene-cards">
           {cards.map(period => {
-            const [cover] = galleries[period.id];
+            const { own } = galleries[period.id];
             return (
               <li key={period.id}>
                 <Link className="scene-card" to={pathFor(period)} state={indexState}>
-                  <img
-                    src={sceneImageUrl(cover, 640)}
-                    srcSet={`${sceneImageUrl(cover, 240)} 240w, ${sceneImageUrl(cover, 640)} 640w`}
-                    sizes="(max-width: 760px) calc(50vw - 24px), (max-width: 1200px) calc(50vw - 46px), 554px"
-                    width="640" height="427" alt="" loading="lazy"
-                  />
+                  <SceneCover scene={own[0]} />
                   <span className="scene-card-label">
                     <strong>{period.name}</strong>
-                    <small>{countLabel(galleries[period.id].length)}</small>
+                    <small>{countLabel(own.length)}</small>
                     <span className="scene-card-range">{periodRange(period)}</span>
                   </span>
                 </Link>
@@ -116,7 +133,8 @@ function SceneIndex() {
                     <strong>{period.name}</strong>
                     <small>{periodRange(period)}</small>
                   </Link>
-                  <small>{galleries[period.id]?.length ? countLabel(galleries[period.id].length) : 'No scenes yet'}</small>
+                  <small>{galleries[period.id]?.own.length ? countLabel(galleries[period.id].own.length) :
+                    galleries[period.id]?.related.length ? 'Related scenes' : 'No scenes yet'}</small>
                 </li>
               ))}
             </ul>
@@ -127,11 +145,27 @@ function SceneIndex() {
   );
 }
 
+function RelatedScenes({ scenes, state, expanded }) {
+  if (!scenes.length) return null;
+  return (
+    <details className="scene-crosslinks" open={expanded} key={expanded}>
+      <summary>Related scenes in other periods</summary>
+      <ul>
+        {scenes.map(scene => {
+          const parent = periodsById.get(scene.primaryPeriod);
+          return <li key={scene.id}><Link to={pathFor(parent, scene)} state={state}>{scene.title}</Link>
+            <small>{parent.name}</small></li>;
+        })}
+      </ul>
+    </details>
+  );
+}
+
 function SceneGallery({period, sceneId}) {
   const navigate = useNavigate();
   const { state, hash } = useLocation();
   const thumbnails = useRef(null);
-  const scenes = galleries[period.id] || [];
+  const { own: scenes = [], related = [] } = galleries[period.id] || {};
   const active = sceneId == null ? 0 : scenes.findIndex(scene => scene.id === sceneId);
   const scene = scenes[active];
   const location = geography.locations[scene?.id];
@@ -186,12 +220,12 @@ function SceneGallery({period, sceneId}) {
         </select>
         {next ? <Link to={pathFor(next)} state={state} aria-label={`Next period: ${next.name}`}><span>{next.name}</span><span aria-hidden="true">→</span></Link> : <span />}
       </nav>
-      {!scene ? <p role="status" className="scene-empty">
+      {!scene ? (sceneId || !related.length) && <p role="status" className="scene-empty">
         {sceneId ? 'This scene could not be found.' : period.speculative ? 'This period refers to a speculative future.' : 'No scenes for this period yet.'}
         {sceneId && scenes.length > 0 && <> <Link to={pathFor(period)} state={state}>Open the gallery</Link></>}
       </p> : (
         <div className="scene-viewer">
-          <section className="scene-picker" aria-label="Choose a scene" onKeyDown={stepWithKeys}>
+          {scenes.length > 1 && <section className="scene-picker" aria-label="Choose a scene" onKeyDown={stepWithKeys}>
             <div className="scene-picker-controls">
               <span aria-live="polite">{active + 1} / {scenes.length}</span>
               <div>
@@ -203,18 +237,19 @@ function SceneGallery({period, sceneId}) {
               {scenes.map((option, index) => (
                 <li key={option.id}>
                   <Link to={pathFor(period, option) + hash} state={state} replace aria-current={index === active ? 'true' : undefined} aria-label={option.title}>
-                    <img src={sceneImageUrl(option, 240)} alt="" width="240" height="160" loading="lazy" />
+                    <img src={sceneImageUrl(option, 120)} srcSet={sceneImageSet(option, [120, 240])}
+                      sizes="auto, 76px" alt="" width="120" height="80" loading="lazy" />
                     <span>{option.title}</span>
                   </Link>
                 </li>
               ))}
             </ol>
-          </section>
+          </section>}
           <figure className="scene-photo">
             <img
               key={scene.id}
               src={sceneImageUrl(scene, 640)}
-              srcSet={`${sceneImageUrl(scene, 640)} 640w, ${sceneImageUrl(scene, 1440)} 1440w`}
+              srcSet={sceneImageSet(scene, [640, 960, 1440])}
               sizes="(max-width: 760px) calc(100vw - 36px), (max-width: 1200px) calc(100vw - 306px), 894px"
               width="1440" height="960" alt={scene.alt} fetchPriority="high"
             />
@@ -228,6 +263,7 @@ function SceneGallery({period, sceneId}) {
                 <a href={scene.source.url} target="_blank" rel="noreferrer">{scene.source.title} ↗</a>
               </details>
             </figcaption>
+            <RelatedScenes key={period.id} scenes={related} state={state} expanded={false} />
             <PeriodSceneMap
               key={period.id}
               mapId={location?.map}
@@ -241,17 +277,26 @@ function SceneGallery({period, sceneId}) {
           </figure>
         </div>
       )}
+      {!scene && <RelatedScenes key={period.id} scenes={related} state={state} expanded />}
     </>
   );
 }
 
 export default function PeriodScenes() {
   const { periodId, sceneId } = useParams();
-  const period = periods.find(item => item.id === periodId);
+  const { hash, state } = useLocation();
+  const period = periodsById.get(periodId);
   useEffect(() => {
     document.title = `${period?.name || 'Scenes through time'} | Chronica Omnium`;
     return () => { document.title = 'Chronica Omnium'; };
   }, [period]);
+  const replacement = Object.hasOwn(manifest.replacements, sceneId) ? manifest.replacements[sceneId] : null;
+  if (period && (replacement || manifest.galleries[periodId]?.includes(sceneId))) {
+    const scene = manifest.scenes[replacement || sceneId];
+    if (scene.primaryPeriod !== periodId || replacement) {
+      return <Navigate replace state={state} to={`/scenes/${scene.primaryPeriod}/${replacement || sceneId}${hash}`} />;
+    }
+  }
 
   return (
     <>
