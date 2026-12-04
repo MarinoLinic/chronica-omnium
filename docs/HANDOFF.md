@@ -107,7 +107,7 @@ npm run sources:sync -- --all --images --images-only
 npm run data:build
 ```
 
-Use Node 24 LTS or newer. `.nvmrc` and Linux CI select 24; the machine’s global Node was not changed. Current checked direct dependencies include React 19.3.1, React Router 7.18.4, React Virtuoso 4.18.19, Tailwind 4.3.3, and Vite 8.3.5. All direct dependencies were checked against npm’s latest stable versions; `npm outdated --json` returned `{}` and `npm audit` reported zero vulnerabilities. ECharts was removed because the required charts are now small native SVG components.
+Use Node 24 LTS or newer. `.nvmrc` and Linux CI select 24. Install the versions recorded in `package-lock.json` with `npm ci`, then use `npm run check` to validate the catalog and build the site. Charts use native SVG components.
 
 All supplied writers share `.local/catalog.lock`. Do not overlap editor saves, source sync, data builds, production builds, or manual record edits. A live lock is never removed based on age. Exited-process locks are archived before recovery. Use `npm run build`, not a direct Vite invocation. Refresh existing reader tabs after authored changes; saves do not promise a cross-tab live reload.
 
