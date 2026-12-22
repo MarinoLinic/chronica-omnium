@@ -48,13 +48,11 @@ from urllib.parse import unquote, urlparse
 
 import requests
 
-# --- Config ---------------------------------------------------------------
-
 HERE = os.path.dirname(os.path.abspath(__file__))
 JSON_PATH = os.path.normpath(os.path.join(HERE, "..", "src", "resources", "World_History.json"))
 
-THUMB_SM = 320  # width for img_sm
-THUMB_MD = 640  # width for img_md
+THUMB_SM = 320
+THUMB_MD = 640
 
 WIKI_API = "https://en.wikipedia.org/w/api.php"
 COMMONS_API = "https://commons.wikimedia.org/w/api.php"
@@ -66,10 +64,8 @@ HEADERS = {
 SESSION = requests.Session()
 SESSION.headers.update(HEADERS)
 
-REQUEST_PAUSE = 0.1  # be polite to the APIs
+REQUEST_PAUSE = 0.1
 
-
-# --- URL helpers ----------------------------------------------------------
 
 def url_ok(url: str, timeout: int = 10) -> bool:
     """Return True if the URL responds with a 2xx status."""
@@ -107,8 +103,6 @@ def title_from_source(source: str) -> str | None:
     title = title.split("#", 1)[0].split("?", 1)[0]
     return unquote(title)
 
-
-# --- API lookups ----------------------------------------------------------
 
 def imageinfo_thumb(filename: str, width: int) -> tuple[str | None, str | None]:
     """
@@ -174,8 +168,6 @@ def page_lead_image(title: str) -> tuple[str | None, str | None]:
     return None, None
 
 
-# --- Core processing ------------------------------------------------------
-
 def process_event(event: dict) -> dict:
     """Inspect one event and return a report dict with any suggested fixes."""
     name = event.get("name")
@@ -191,7 +183,6 @@ def process_event(event: dict) -> dict:
         "changes": {},
     }
 
-    # Case 1: no main image at all -> try to find one from the article.
     if not image:
         title = title_from_source(source)
         original, thumb_md = page_lead_image(title)
@@ -210,18 +201,15 @@ def process_event(event: dict) -> dict:
             report["status"] = "no_image_found"
         return report
 
-    # Case 2: have a main image -> validate / regenerate thumbnails.
     filename = commons_filename_from_url(image)
     changes = {}
 
-    # Validate the main image; if broken, try to recover via imageinfo.
     if not url_ok(image):
         _, original = imageinfo_thumb(filename, THUMB_MD)
         if original and url_ok(original):
             changes["image"] = original
             filename = commons_filename_from_url(original)
 
-    # Validate / regenerate thumbnails.
     if not url_ok(img_md):
         new_md, _ = imageinfo_thumb(filename, THUMB_MD)
         if new_md:
