@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import data from '../data'
+import { loadCatalogRows } from '../utils/catalog'
 import { periodKinds } from '../utils/periods'
 import EventLink from './EventLink'
 import { loadEvent } from '../utils/event-loader'
@@ -70,8 +71,21 @@ function Editor({ id, places, onSaved, onDirty }) {
 export default function Catalog() {
   const [params, setParams] = useSearchParams(), [query, setQuery] = useState(''), [status, setStatus] = useState('all'), [places, setPlaces] = useState([]), [catalog,setCatalog] = useState(data), [dirty,setDirty] = useState(false), [name,setName] = useState(''), [creating,setCreating] = useState(false), [message,setMessage] = useState('')
   const editing = params.get('edit')
-  const refresh = async () => { try { const response = await fetch('/data/catalog.json',{cache:'no-store'}); if (!response.ok) throw new Error('Could not reload catalog'); setCatalog(await response.json()) } catch(e) {setMessage(e.message)} }
-  useEffect(() => { if (dev) { refresh(); fetch('/_local/catalog').then(r => r.json()).then(r => setPlaces(r.places || [])).catch(e=>setMessage(e.message)) } }, [])
+  const refresh = async () => {
+    try { setCatalog(await loadCatalogRows()) }
+    catch (error) { setMessage(error.message) }
+  }
+  useEffect(() => {
+    if (!dev) return
+    refresh()
+    fetch('/_local/catalog/places')
+      .then(response => {
+        if (!response.ok) throw new Error('Could not load catalog places')
+        return response.json()
+      })
+      .then(({ places }) => setPlaces(places))
+      .catch(error => setMessage(error.message))
+  }, [])
   const mayLeave = () => !dirty || window.confirm('Discard unsaved form changes?')
   const create = async e => {
     e.preventDefault(); if (!mayLeave()) return

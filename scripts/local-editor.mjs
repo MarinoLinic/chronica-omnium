@@ -1,5 +1,5 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
-import { at, loadCatalog, loadReferences, recordFile, hash, writeJson, audit, newRecord, eventKeys } from './lib/catalog.mjs'
+import { at, json, loadCatalog, loadReferences, recordFile, hash, writeJson, audit, newRecord, eventKeys } from './lib/catalog.mjs'
 import { buildData } from './build-data.mjs'
 import { withCatalogLock } from './lib/lock.mjs'
 const editable = eventKeys.filter(k => !['schemaVersion','id','id_num','legacy','slug'].includes(k))
@@ -30,8 +30,11 @@ export function localEditor() {
           if (!loopback(req.socket.remoteAddress) || !['localhost','127.0.0.1','[::1]'].includes(host.hostname)) return send(403, { error: 'Local editor accepts loopback requests only.' })
           const id = req.url.split('?')[0].replace(/^\//, '')
           if (req.method === 'GET') {
-            const refs = await loadReferences()
-            if (!id) return send(200, { records: (await loadCatalog()).map(e => e.record), places: refs.places.places })
+            if (!id || id === 'places') {
+              const { places } = await json(at('data/reference/places.json'))
+              if (id === 'places') return send(200, { places })
+              return send(200, { records: (await loadCatalog()).map(e => e.record), places })
+            }
             const raw = await readFile(recordFile(id), 'utf8')
             return send(200, { record: JSON.parse(raw), version: hash(raw) })
           }
@@ -39,10 +42,14 @@ export function localEditor() {
           // The browser must be on this exact local origin; no cross-site writes.
           if (req.headers.origin !== `http://${req.headers.host}` || !req.headers['content-type']?.startsWith('application/json')) return send(403, { error: 'Same-origin JSON request required.' })
           await withCatalogLock('local editor save', async () => {
-            let body = ''
+            const chunks = []
             let bytes = 0
-            for await (const chunk of req) { bytes += chunk.length; if (bytes > 1024 * 1024) return send(413, { error: 'Record exceeds 1 MB.' }); body += chunk }
-            const payload = JSON.parse(body)
+            for await (const chunk of req) {
+              bytes += chunk.length
+              if (bytes > 1024 * 1024) return send(413, { error: 'Record exceeds 1 MB.' })
+              chunks.push(chunk)
+            }
+            const payload = JSON.parse(Buffer.concat(chunks, bytes).toString('utf8'))
             if (req.method === 'POST') {
               if (id || (payload.name !== null && typeof payload.name !== 'string')) return send(400, {error:'Create accepts a title or null at the collection URL.'})
               const entries = await loadCatalog(), refs = await loadReferences(), record = newRecord(entries, payload.name?.trim() || null)

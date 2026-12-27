@@ -121,6 +121,8 @@ Atomic JSON replacement allows a bounded roughly nine-second retry for short Win
 
 Vite watches generated imports again, so a CLI data build can refresh its catalog module without restarting the server. The compiler publishes these imports only after all public detail files have been written. Canonical data, public outputs, media and ignored working storage remain excluded from file watching to avoid redundant reloads.
 
+The local catalog uses the same date preparation on initial load and after refresh, including saves and creates. The editor picker reads `GET /_local/catalog/places`. The collection endpoint still serves the full catalog, and single-record reads compute the version directly from the authored JSON. Editor writes decode UTF-8 after collecting the bounded request body. `npm test` exercises these paths with an isolated catalog fixture.
+
 ## Public reader completed
 
 - The original large title, animated gradient and percentage-based Back to Top are preserved as exact source copies in `legacy/designs/`, with provenance and a standalone preview. The current header reuses the original gradient/timing with current typography and reduced-motion support. Detail images keep their reserved dimensions without the coloured frame. The current instant Back to Top behaviour remains in use.
