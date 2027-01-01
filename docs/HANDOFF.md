@@ -2,7 +2,7 @@
 
 Updated November 30, 2026. The reader, dated scene galleries, and map views are implemented. Catalog source review remains ongoing.
 
-Workspace: `C:\Users\marin\OneDrive\Documents\My Programs\chronica-omnium`
+Workspace: `C:\dev\chronica-omnium`
 
 This continuation started from commit `46fc4bf` (`Sol updates`), which already contained the previous overhaul. The earlier handoff is preserved in [archive/HANDOFF-2026-10-24-baseline.md](archive/HANDOFF-2026-10-24-baseline.md); the original interrupted handoff remains in the archive too. Commit `2ff06b9` (`Big update`) contains the broader overhaul; `70d2940` (`One line descriptions`) records the summary/accessibility follow-up. These commits appeared while work was underway. The latest design archive, animated header and image-frame edits remain uncommitted at this check; inspect Git before continuing. The agent did not commit, push, deploy, restart the migration, reset, renumber, delete user material, change accounts or add a backend. Original files under `src/resources/` are unchanged.
 
